@@ -2,6 +2,10 @@
 
 **Early supply chain disruption intelligence using temporal risk analytics, explainable machine learning and Power BI.**
 
+▶ **[Demo video (2:50)](https://github.com/Adityabairagi21/supplyrisk-360/releases/download/v1.0/SupplyRisk360_demo.mp4)** · 📊 **[Power BI report (zip)](https://github.com/Adityabairagi21/supplyrisk-360/releases/download/v1.0/SupplyRisk360_PowerBI_Project.zip)** · [Release v1.0](https://github.com/Adityabairagi21/supplyrisk-360/releases/tag/v1.0)
+
+![Executive Risk Overview](reports/figures/powerbi_preview_01_overview.png)
+
 SupplyRisk 360 has two parts:
 
 * **A Python ML system.** Eight executable Jupyter notebooks plus a reusable `supplyrisk` package. They cover three separate prediction tasks with leakage-safe temporal features, chronological validation, three model families, imbalance handling and SHAP explanations.
