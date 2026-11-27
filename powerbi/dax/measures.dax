@@ -1,0 +1,216 @@
+// =============================================================================
+// SUPPLYRISK 360 · DAX measures
+// Create a blank table named  _Measures  (Home › Enter data › OK) and add each
+// measure below to it (Modeling › New measure). Display folders are noted per block.
+// Table names = CSV file names in powerbi/exports/ (Power BI uses them on import).
+// =============================================================================
+
+
+// ---------------------------------------------------------------- 01 · Global shipments
+Total Shipments = COUNTROWS ( global_shipments )
+
+Disrupted Shipments =
+CALCULATE ( COUNTROWS ( global_shipments ), global_shipments[Disrupted] = 1 )
+
+Disruption Rate = DIVIDE ( [Disrupted Shipments], [Total Shipments] )
+
+// reference line: rate across everything, ignoring slicers on the page
+Overall Disruption Rate =
+CALCULATE ( [Disruption Rate], REMOVEFILTERS ( global_shipments ) )
+
+// same-length window immediately before the selected period
+Previous Period Disruption Rate =
+VAR _min = MIN ( global_shipments[Date] )
+VAR _max = MAX ( global_shipments[Date] )
+VAR _span = INT ( _max - _min ) + 1
+RETURN
+    CALCULATE (
+        [Disruption Rate],
+        REMOVEFILTERS ( global_shipments[Date] ),
+        global_shipments[Date] >= _min - _span,
+        global_shipments[Date] < _min
+    )
+
+Disruption Rate Change pts =
+VAR _prev = [Previous Period Disruption Rate]
+RETURN IF ( NOT ISBLANK ( _prev ), ( [Disruption Rate] - _prev ) * 100 )
+
+Disruption Rate Change Label =
+VAR _d = [Disruption Rate Change pts]
+RETURN IF ( ISBLANK ( _d ), "Full period selected", FORMAT ( _d, "+0.0;-0.0" ) & " pts vs previous period" )
+
+QoQ Change pts =
+VAR _q = SELECTEDVALUE ( global_shipments[QuarterIndex] )
+VAR _cur = [Disruption Rate]
+VAR _prev =
+    CALCULATE ( [Disruption Rate], REMOVEFILTERS ( global_shipments[Quarter], global_shipments[QuarterIndex] ),
+                global_shipments[QuarterIndex] = _q - 1 )
+RETURN IF ( NOT ISBLANK ( _prev ), ( _cur - _prev ) * 100 )
+
+
+// ---------------------------------------------------------------- 01/04/06 · Model scores (test period)
+Scored Shipments = COUNTROWS ( global_predictions )
+
+High-Risk Shipments =
+CALCULATE ( COUNTROWS ( global_predictions ), global_predictions[RiskTier] = "High" )
+
+High-Risk Share = DIVIDE ( [High-Risk Shipments], [Scored Shipments] )
+
+Avg Predicted Risk = AVERAGE ( global_predictions[Probability] )
+
+High-Risk KPI Subtitle =
+"of " & FORMAT ( [Scored Shipments], "#,0" ) & " scored test shipments (" & FORMAT ( [High-Risk Share], "0%" ) & ")"
+
+
+// ---------------------------------------------------------------- 02 · Rolling rates (global_daily)
+Daily Rate = AVERAGE ( global_daily[Rate] )
+Rolling 7d Rate = AVERAGE ( global_daily[Roll7Rate] )      // blank where window < 20 shipments
+Rolling 30d Rate = AVERAGE ( global_daily[Roll30Rate] )
+
+
+// ---------------------------------------------------------------- 02/04 · DataCo
+Order Lines Shipped =
+CALCULATE ( COUNTROWS ( dataco_orders ), dataco_orders[IsCancelled] = FALSE () )
+
+Late Order Lines =
+CALCULATE ( COUNTROWS ( dataco_orders ), dataco_orders[IsCancelled] = FALSE (), dataco_orders[Late] = 1 )
+
+Late Rate = DIVIDE ( [Late Order Lines], [Order Lines Shipped] )
+
+Overall Late Rate = CALCULATE ( [Late Rate], REMOVEFILTERS ( dataco_orders ) )
+
+Cancelled Order Lines =
+CALCULATE ( COUNTROWS ( dataco_orders ), dataco_orders[IsCancelled] = TRUE () )
+
+
+// ---------------------------------------------------------------- 03 · CaSRA suppliers (SIMULATED)
+Supplier Mean Risk = AVERAGE ( casra_supplier_daily[RiskScore] )
+Supplier Mean Risk 7d = AVERAGE ( casra_supplier_daily[RiskScore7d] )
+Alert Day Share = AVERAGE ( casra_indicators[Active] )
+Supplier Downtime Hours = SUM ( casra_supplier_daily[DowntimeHours] )
+
+
+// ---------------------------------------------------------------- 05 · ML performance (filtered by dim_task slicer)
+Selected Model =
+CALCULATE ( SELECTEDVALUE ( ml_experiments[Model] ), ml_experiments[Selected] = TRUE () )
+
+Selected Model Detail =
+CALCULATE (
+    SELECTEDVALUE ( ml_experiments[FeatureSet] ) & " features · " &
+        SUBSTITUTE ( SELECTEDVALUE ( ml_experiments[Strategy] ), "_", " " ),
+    ml_experiments[Selected] = TRUE ()
+)
+
+Selected ROC-AUC = CALCULATE ( MAX ( ml_experiments[TestROCAUC] ), ml_experiments[Selected] = TRUE () )
+Selected ROC-AUC CI =
+"95% CI " &
+FORMAT ( CALCULATE ( MAX ( ml_experiments[TestROCAUC_CI_Low] ), ml_experiments[Selected] = TRUE () ), "0.000" ) & " – " &
+FORMAT ( CALCULATE ( MAX ( ml_experiments[TestROCAUC_CI_High] ), ml_experiments[Selected] = TRUE () ), "0.000" )
+
+Selected PR-AUC = CALCULATE ( MAX ( ml_experiments[TestPRAUC] ), ml_experiments[Selected] = TRUE () )
+Base Rate PR-AUC =
+CALCULATE ( MAX ( ml_metrics[Value] ), ml_metrics[Model] = "Majority baseline", ml_metrics[Metric] = "PR-AUC" )
+PR-AUC Lift = DIVIDE ( [Selected PR-AUC], [Base Rate PR-AUC] )
+PR-AUC Subtitle = "Base rate " & FORMAT ( [Base Rate PR-AUC], "0.000" ) & " · lift ×" & FORMAT ( [PR-AUC Lift], "0.00" )
+
+Selected Recall = CALCULATE ( MAX ( ml_experiments[TestRecall] ), ml_experiments[Selected] = TRUE () )
+Selected Precision = CALCULATE ( MAX ( ml_experiments[TestPrecision] ), ml_experiments[Selected] = TRUE () )
+Selected Threshold = CALCULATE ( MAX ( ml_experiments[Threshold] ), ml_experiments[Selected] = TRUE () )
+
+// Confusion matrix and probability histogram of the task's selected model.
+// [Selected Model] is read from ml_experiments (filtered by the dim_task slicer).
+Confusion Count (Selected) =
+VAR _m = [Selected Model]
+RETURN CALCULATE ( SUM ( ml_confusion[Count] ), ml_confusion[Model] = _m )
+
+Actual Negative (Selected) =
+VAR _m = [Selected Model]
+RETURN CALCULATE ( SUM ( ml_probability_distribution[ActualNegative] ), ml_probability_distribution[Model] = _m )
+
+Actual Positive (Selected) =
+VAR _m = [Selected Model]
+RETURN CALCULATE ( SUM ( ml_probability_distribution[ActualPositive] ), ml_probability_distribution[Model] = _m )
+
+Metric Value = SUM ( ml_metrics[Value] )
+
+
+// ---------------------------------------------------------------- 06 · Explainable AI
+Mean |SHAP| pts = SUM ( xai_importance[MeanAbsShapPts] )
+Attribution Share = SUM ( xai_importance[Share] )
+SHAP pts = SUM ( xai_contributions[ShapPts] )
+Explained Record = SELECTEDVALUE ( xai_contributions[RecordId], "Select a record" )
+
+
+// ---------------------------------------------------------------- Formatting helpers
+// Conditional formatting › Field value. Red / amber / green are used ONLY for risk tiers.
+Risk Tier Color =
+SWITCH (
+    SELECTEDVALUE ( global_predictions[RiskTier] ),
+    "High", "#F04452",
+    "Medium", "#F5A623",
+    "Low", "#22C55E",
+    "#94A3B8"
+)
+
+Supplier Tier Color =
+SWITCH ( SELECTEDVALUE ( casra_supplier_summary[RiskTier] ),
+    "High", "#F04452", "Medium", "#F5A623", "Low", "#22C55E", "#94A3B8" )
+
+XAI Tier Color =
+SWITCH ( SELECTEDVALUE ( xai_high_risk[RiskTier] ),
+    "High", "#F04452", "Medium", "#F5A623", "Low", "#22C55E", "#94A3B8" )
+
+SHAP Bar Color = IF ( [SHAP pts] >= 0, "#F04452", "#22C55E" )   // raises risk / lowers risk
+
+Momentum Color =
+SWITCH ( SELECTEDVALUE ( risk_momentum[Signal] ), "Increasing", "#F04452", "Decreasing", "#22C55E", "#64748B" )
+
+
+// ---------------------------------------------------------------- Header text (card visuals on the header band)
+Global Period = LOOKUPVALUE ( meta_report[Value], meta_report[Key], "GlobalPeriod" )
+DataCo Period = LOOKUPVALUE ( meta_report[Value], meta_report[Key], "DataCoPeriod" )
+CaSRA Period = LOOKUPVALUE ( meta_report[Value], meta_report[Key], "CaSRAPeriod" )
+Refreshed = "Refreshed " & LOOKUPVALUE ( meta_report[Value], meta_report[Key], "RefreshTimestamp" )
+Header Global = [Global Period] & "   ·   " & [Refreshed]
+Header CaSRA = [CaSRA Period] & "   ·   " & [Refreshed]
+Header Models = "Test period per task   ·   " & [Refreshed]
+
+
+// ---------------------------------------------------------------- Visual helpers used by the generated report
+Period Label =
+FORMAT ( MIN ( global_shipments[Date] ), "mmm yyyy" ) & " – " & FORMAT ( MAX ( global_shipments[Date] ), "mmm yyyy" )
+
+Delivered Label =
+FORMAT ( [Total Shipments] - [Disrupted Shipments], "#,0" ) & " delivered without disruption"
+
+Recall Subtitle =
+"Precision " & FORMAT ( [Selected Precision], "0%" ) & " · threshold " & FORMAT ( [Selected Threshold], "0.00" )
+
+ROC TPR = AVERAGE ( ml_roc[TPR] )
+PR Precision = AVERAGE ( ml_pr[Precision] )
+DataCo Roll30 Rate = AVERAGE ( dataco_daily_by_mode[Roll30Rate] )
+
+// imbalance comparison on the selected configuration's feature set
+Imbalance PR-AUC =
+VAR _fs = CALCULATE ( SELECTEDVALUE ( ml_experiments[FeatureSet] ), ml_experiments[Selected] = TRUE () )
+RETURN CALCULATE ( AVERAGE ( ml_imbalance[TestPRAUC] ), ml_imbalance[FeatureSet] = _fs )
+
+// default to the task's highest-risk explained record when no record is picked
+Default Record =
+VAR _t = TOPN ( 1, xai_high_risk, xai_high_risk[Probability], DESC )
+RETURN MAXX ( _t, xai_high_risk[RecordId] )
+
+SHAP pts (Explained) =
+IF (
+    ISFILTERED ( xai_contributions[RecordId] ),
+    [SHAP pts],
+    VAR _r = [Default Record]
+    RETURN CALCULATE ( [SHAP pts], xai_contributions[RecordId] = _r )
+)
+
+SHAP Bar Color (Explained) = IF ( [SHAP pts (Explained)] >= 0, "#F04452", "#22C55E" )
+
+Explained Record Label =
+"Record " & IF ( ISFILTERED ( xai_contributions[RecordId] ), SELECTEDVALUE ( xai_contributions[RecordId] ), [Default Record] & " (highest risk)" )
+
+Avg Predicted Risk (n≥5) = IF ( [Scored Shipments] >= 5, [Avg Predicted Risk] )

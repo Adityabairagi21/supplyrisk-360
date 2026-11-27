@@ -1,0 +1,181 @@
+task,model,bin_start,bin_end,actual_negative,actual_positive
+global,Logistic Regression,0.0,0.05,0,0
+global,Logistic Regression,0.05,0.1,2,0
+global,Logistic Regression,0.1,0.15000000000000002,29,5
+global,Logistic Regression,0.15000000000000002,0.2,31,8
+global,Logistic Regression,0.2,0.25,25,11
+global,Logistic Regression,0.25,0.30000000000000004,37,22
+global,Logistic Regression,0.30000000000000004,0.35000000000000003,26,25
+global,Logistic Regression,0.35000000000000003,0.4,25,17
+global,Logistic Regression,0.4,0.45,22,22
+global,Logistic Regression,0.45,0.5,17,28
+global,Logistic Regression,0.5,0.55,23,21
+global,Logistic Regression,0.55,0.6000000000000001,15,25
+global,Logistic Regression,0.6000000000000001,0.65,12,25
+global,Logistic Regression,0.65,0.7000000000000001,12,20
+global,Logistic Regression,0.7000000000000001,0.75,7,12
+global,Logistic Regression,0.75,0.8,6,13
+global,Logistic Regression,0.8,0.8500000000000001,6,17
+global,Logistic Regression,0.8500000000000001,0.9,2,37
+global,Logistic Regression,0.9,0.9500000000000001,0,49
+global,Logistic Regression,0.9500000000000001,1.0,0,96
+global,Random Forest,0.0,0.05,0,0
+global,Random Forest,0.05,0.1,0,0
+global,Random Forest,0.1,0.15000000000000002,0,0
+global,Random Forest,0.15000000000000002,0.2,3,0
+global,Random Forest,0.2,0.25,28,5
+global,Random Forest,0.25,0.30000000000000004,35,9
+global,Random Forest,0.30000000000000004,0.35000000000000003,38,20
+global,Random Forest,0.35000000000000003,0.4,56,40
+global,Random Forest,0.4,0.45,48,46
+global,Random Forest,0.45,0.5,35,44
+global,Random Forest,0.5,0.55,17,34
+global,Random Forest,0.55,0.6000000000000001,11,21
+global,Random Forest,0.6000000000000001,0.65,5,8
+global,Random Forest,0.65,0.7000000000000001,4,7
+global,Random Forest,0.7000000000000001,0.75,8,28
+global,Random Forest,0.75,0.8,5,27
+global,Random Forest,0.8,0.8500000000000001,4,17
+global,Random Forest,0.8500000000000001,0.9,0,20
+global,Random Forest,0.9,0.9500000000000001,0,126
+global,Random Forest,0.9500000000000001,1.0,0,1
+global,XGBoost,0.0,0.05,0,0
+global,XGBoost,0.05,0.1,6,0
+global,XGBoost,0.1,0.15000000000000002,17,4
+global,XGBoost,0.15000000000000002,0.2,16,5
+global,XGBoost,0.2,0.25,14,5
+global,XGBoost,0.25,0.30000000000000004,18,3
+global,XGBoost,0.30000000000000004,0.35000000000000003,31,12
+global,XGBoost,0.35000000000000003,0.4,22,20
+global,XGBoost,0.4,0.45,32,22
+global,XGBoost,0.45,0.5,24,31
+global,XGBoost,0.5,0.55,17,21
+global,XGBoost,0.55,0.6000000000000001,20,24
+global,XGBoost,0.6000000000000001,0.65,18,29
+global,XGBoost,0.65,0.7000000000000001,13,21
+global,XGBoost,0.7000000000000001,0.75,15,18
+global,XGBoost,0.75,0.8,13,14
+global,XGBoost,0.8,0.8500000000000001,8,10
+global,XGBoost,0.8500000000000001,0.9,6,17
+global,XGBoost,0.9,0.9500000000000001,6,33
+global,XGBoost,0.9500000000000001,1.0,1,164
+dataco,Logistic Regression,0.0,0.05,0,0
+dataco,Logistic Regression,0.05,0.1,0,0
+dataco,Logistic Regression,0.1,0.15000000000000002,0,0
+dataco,Logistic Regression,0.15000000000000002,0.2,42,18
+dataco,Logistic Regression,0.2,0.25,127,76
+dataco,Logistic Regression,0.25,0.30000000000000004,158,106
+dataco,Logistic Regression,0.30000000000000004,0.35000000000000003,1555,973
+dataco,Logistic Regression,0.35000000000000003,0.4,4142,2605
+dataco,Logistic Regression,0.4,0.45,3307,2146
+dataco,Logistic Regression,0.45,0.5,679,819
+dataco,Logistic Regression,0.5,0.55,9,177
+dataco,Logistic Regression,0.55,0.6000000000000001,1,14
+dataco,Logistic Regression,0.6000000000000001,0.65,6,22
+dataco,Logistic Regression,0.65,0.7000000000000001,6,30
+dataco,Logistic Regression,0.7000000000000001,0.75,64,314
+dataco,Logistic Regression,0.75,0.8,488,2073
+dataco,Logistic Regression,0.8,0.8500000000000001,458,1722
+dataco,Logistic Regression,0.8500000000000001,0.9,0,5
+dataco,Logistic Regression,0.9,0.9500000000000001,0,0
+dataco,Logistic Regression,0.9500000000000001,1.0,0,3950
+dataco,Random Forest,0.0,0.05,0,0
+dataco,Random Forest,0.05,0.1,3,0
+dataco,Random Forest,0.1,0.15000000000000002,157,0
+dataco,Random Forest,0.15000000000000002,0.2,268,0
+dataco,Random Forest,0.2,0.25,152,0
+dataco,Random Forest,0.25,0.30000000000000004,69,27
+dataco,Random Forest,0.30000000000000004,0.35000000000000003,4405,2749
+dataco,Random Forest,0.35000000000000003,0.4,4519,3006
+dataco,Random Forest,0.4,0.45,414,315
+dataco,Random Forest,0.45,0.5,31,21
+dataco,Random Forest,0.5,0.55,1,0
+dataco,Random Forest,0.55,0.6000000000000001,0,0
+dataco,Random Forest,0.6000000000000001,0.65,6,28
+dataco,Random Forest,0.65,0.7000000000000001,124,427
+dataco,Random Forest,0.7000000000000001,0.75,514,2242
+dataco,Random Forest,0.75,0.8,366,1920
+dataco,Random Forest,0.8,0.8500000000000001,13,360
+dataco,Random Forest,0.8500000000000001,0.9,0,5
+dataco,Random Forest,0.9,0.9500000000000001,0,32
+dataco,Random Forest,0.9500000000000001,1.0,0,3918
+dataco,XGBoost,0.0,0.05,37,0
+dataco,XGBoost,0.05,0.1,499,0
+dataco,XGBoost,0.1,0.15000000000000002,86,0
+dataco,XGBoost,0.15000000000000002,0.2,14,0
+dataco,XGBoost,0.2,0.25,3,0
+dataco,XGBoost,0.25,0.30000000000000004,41,25
+dataco,XGBoost,0.30000000000000004,0.35000000000000003,1882,1149
+dataco,XGBoost,0.35000000000000003,0.4,5897,3903
+dataco,XGBoost,0.4,0.45,1421,955
+dataco,XGBoost,0.45,0.5,126,77
+dataco,XGBoost,0.5,0.55,13,9
+dataco,XGBoost,0.55,0.6000000000000001,0,0
+dataco,XGBoost,0.6000000000000001,0.65,0,0
+dataco,XGBoost,0.65,0.7000000000000001,3,12
+dataco,XGBoost,0.7000000000000001,0.75,147,592
+dataco,XGBoost,0.75,0.8,656,2718
+dataco,XGBoost,0.8,0.8500000000000001,211,837
+dataco,XGBoost,0.8500000000000001,0.9,6,226
+dataco,XGBoost,0.9,0.9500000000000001,0,557
+dataco,XGBoost,0.9500000000000001,1.0,0,3990
+casra,Logistic Regression,0.0,0.05,6,0
+casra,Logistic Regression,0.05,0.1,9,1
+casra,Logistic Regression,0.1,0.15000000000000002,3,2
+casra,Logistic Regression,0.15000000000000002,0.2,4,1
+casra,Logistic Regression,0.2,0.25,7,1
+casra,Logistic Regression,0.25,0.30000000000000004,4,0
+casra,Logistic Regression,0.30000000000000004,0.35000000000000003,3,1
+casra,Logistic Regression,0.35000000000000003,0.4,3,2
+casra,Logistic Regression,0.4,0.45,3,3
+casra,Logistic Regression,0.45,0.5,4,3
+casra,Logistic Regression,0.5,0.55,3,4
+casra,Logistic Regression,0.55,0.6000000000000001,4,3
+casra,Logistic Regression,0.6000000000000001,0.65,0,7
+casra,Logistic Regression,0.65,0.7000000000000001,0,2
+casra,Logistic Regression,0.7000000000000001,0.75,3,2
+casra,Logistic Regression,0.75,0.8,0,0
+casra,Logistic Regression,0.8,0.8500000000000001,0,1
+casra,Logistic Regression,0.8500000000000001,0.9,1,0
+casra,Logistic Regression,0.9,0.9500000000000001,0,0
+casra,Logistic Regression,0.9500000000000001,1.0,0,0
+casra,Random Forest,0.0,0.05,11,3
+casra,Random Forest,0.05,0.1,11,1
+casra,Random Forest,0.1,0.15000000000000002,2,0
+casra,Random Forest,0.15000000000000002,0.2,7,2
+casra,Random Forest,0.2,0.25,6,5
+casra,Random Forest,0.25,0.30000000000000004,6,4
+casra,Random Forest,0.30000000000000004,0.35000000000000003,3,3
+casra,Random Forest,0.35000000000000003,0.4,2,3
+casra,Random Forest,0.4,0.45,2,3
+casra,Random Forest,0.45,0.5,6,3
+casra,Random Forest,0.5,0.55,1,6
+casra,Random Forest,0.55,0.6000000000000001,0,0
+casra,Random Forest,0.6000000000000001,0.65,0,0
+casra,Random Forest,0.65,0.7000000000000001,0,0
+casra,Random Forest,0.7000000000000001,0.75,0,0
+casra,Random Forest,0.75,0.8,0,0
+casra,Random Forest,0.8,0.8500000000000001,0,0
+casra,Random Forest,0.8500000000000001,0.9,0,0
+casra,Random Forest,0.9,0.9500000000000001,0,0
+casra,Random Forest,0.9500000000000001,1.0,0,0
+casra,XGBoost,0.0,0.05,24,3
+casra,XGBoost,0.05,0.1,6,8
+casra,XGBoost,0.1,0.15000000000000002,3,2
+casra,XGBoost,0.15000000000000002,0.2,2,0
+casra,XGBoost,0.2,0.25,2,1
+casra,XGBoost,0.25,0.30000000000000004,4,0
+casra,XGBoost,0.30000000000000004,0.35000000000000003,1,1
+casra,XGBoost,0.35000000000000003,0.4,0,2
+casra,XGBoost,0.4,0.45,1,0
+casra,XGBoost,0.45,0.5,2,1
+casra,XGBoost,0.5,0.55,1,1
+casra,XGBoost,0.55,0.6000000000000001,0,1
+casra,XGBoost,0.6000000000000001,0.65,0,0
+casra,XGBoost,0.65,0.7000000000000001,2,1
+casra,XGBoost,0.7000000000000001,0.75,2,0
+casra,XGBoost,0.75,0.8,1,3
+casra,XGBoost,0.8,0.8500000000000001,2,4
+casra,XGBoost,0.8500000000000001,0.9,1,1
+casra,XGBoost,0.9,0.9500000000000001,1,1
+casra,XGBoost,0.9500000000000001,1.0,2,3

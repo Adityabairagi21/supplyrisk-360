@@ -1,0 +1,85 @@
+TaskKey,Dataset,Model,FeatureSet,Strategy,Metric,Value,Selected,MetricOrder
+global,Global Supply Chain Risk & Logistics (2024–2026),Logistic Regression,baseline,class_weight,Accuracy,0.710667,True,0
+global,Global Supply Chain Risk & Logistics (2024–2026),Logistic Regression,baseline,class_weight,Precision,0.787805,True,1
+global,Global Supply Chain Risk & Logistics (2024–2026),Logistic Regression,baseline,class_weight,Recall,0.713024,True,2
+global,Global Supply Chain Risk & Logistics (2024–2026),Logistic Regression,baseline,class_weight,F1,0.748552,True,3
+global,Global Supply Chain Risk & Logistics (2024–2026),Logistic Regression,baseline,class_weight,ROC-AUC,0.80678,True,4
+global,Global Supply Chain Risk & Logistics (2024–2026),Logistic Regression,baseline,class_weight,PR-AUC,0.881999,True,5
+global,Global Supply Chain Risk & Logistics (2024–2026),Logistic Regression,baseline,class_weight,Brier,0.175882,True,6
+global,Global Supply Chain Risk & Logistics (2024–2026),Random Forest,baseline,class_weight,Accuracy,0.706667,False,0
+global,Global Supply Chain Risk & Logistics (2024–2026),Random Forest,baseline,class_weight,Precision,0.793451,False,1
+global,Global Supply Chain Risk & Logistics (2024–2026),Random Forest,baseline,class_weight,Recall,0.695364,False,2
+global,Global Supply Chain Risk & Logistics (2024–2026),Random Forest,baseline,class_weight,F1,0.741176,False,3
+global,Global Supply Chain Risk & Logistics (2024–2026),Random Forest,baseline,class_weight,ROC-AUC,0.807917,False,4
+global,Global Supply Chain Risk & Logistics (2024–2026),Random Forest,baseline,class_weight,PR-AUC,0.881002,False,5
+global,Global Supply Chain Risk & Logistics (2024–2026),Random Forest,baseline,class_weight,Brier,0.177066,False,6
+global,Global Supply Chain Risk & Logistics (2024–2026),XGBoost,baseline,none,Accuracy,0.697333,False,0
+global,Global Supply Chain Risk & Logistics (2024–2026),XGBoost,baseline,none,Precision,0.792746,False,1
+global,Global Supply Chain Risk & Logistics (2024–2026),XGBoost,baseline,none,Recall,0.675497,False,2
+global,Global Supply Chain Risk & Logistics (2024–2026),XGBoost,baseline,none,F1,0.72944,False,3
+global,Global Supply Chain Risk & Logistics (2024–2026),XGBoost,baseline,none,ROC-AUC,0.798931,False,4
+global,Global Supply Chain Risk & Logistics (2024–2026),XGBoost,baseline,none,PR-AUC,0.876449,False,5
+global,Global Supply Chain Risk & Logistics (2024–2026),XGBoost,baseline,none,Brier,0.178653,False,6
+global,Global Supply Chain Risk & Logistics (2024–2026),Majority baseline,—,—,Accuracy,0.604,False,0
+global,Global Supply Chain Risk & Logistics (2024–2026),Majority baseline,—,—,Precision,0.604,False,1
+global,Global Supply Chain Risk & Logistics (2024–2026),Majority baseline,—,—,Recall,1.0,False,2
+global,Global Supply Chain Risk & Logistics (2024–2026),Majority baseline,—,—,F1,0.753117,False,3
+global,Global Supply Chain Risk & Logistics (2024–2026),Majority baseline,—,—,ROC-AUC,0.5,False,4
+global,Global Supply Chain Risk & Logistics (2024–2026),Majority baseline,—,—,PR-AUC,0.604,False,5
+global,Global Supply Chain Risk & Logistics (2024–2026),Majority baseline,—,—,Brier,0.239222,False,6
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Logistic Regression,temporal,none,Accuracy,0.710946,False,0
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Logistic Regression,temporal,none,Precision,0.878733,False,1
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Logistic Regression,temporal,none,Recall,0.578738,False,2
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Logistic Regression,temporal,none,F1,0.697861,False,3
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Logistic Regression,temporal,none,ROC-AUC,0.753454,False,4
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Logistic Regression,temporal,none,PR-AUC,0.84295,False,5
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Logistic Regression,temporal,none,Brier,0.187757,False,6
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Random Forest,temporal,smote,Accuracy,0.7262,False,0
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Random Forest,temporal,smote,Precision,0.897286,False,1
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Random Forest,temporal,smote,Recall,0.593223,False,2
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Random Forest,temporal,smote,F1,0.71424,False,3
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Random Forest,temporal,smote,ROC-AUC,0.77917,False,4
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Random Forest,temporal,smote,PR-AUC,0.859882,False,5
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Random Forest,temporal,smote,Brier,0.177848,False,6
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",XGBoost,temporal,smote,Accuracy,0.726276,True,0
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",XGBoost,temporal,smote,Precision,0.895558,True,1
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",XGBoost,temporal,smote,Recall,0.594817,True,2
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",XGBoost,temporal,smote,F1,0.714845,True,3
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",XGBoost,temporal,smote,ROC-AUC,0.781068,True,4
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",XGBoost,temporal,smote,PR-AUC,0.861182,True,5
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",XGBoost,temporal,smote,Brier,0.174573,True,6
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Majority baseline,—,—,Accuracy,0.576805,False,0
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Majority baseline,—,—,Precision,0.576805,False,1
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Majority baseline,—,—,Recall,1.0,False,2
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Majority baseline,—,—,F1,0.731612,False,3
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Majority baseline,—,—,ROC-AUC,0.5,False,4
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Majority baseline,—,—,PR-AUC,0.576805,False,5
+dataco,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Majority baseline,—,—,Brier,0.244112,False,6
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Logistic Regression,temporal,smote,Accuracy,0.711111,True,0
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Logistic Regression,temporal,smote,Precision,0.585366,True,1
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Logistic Regression,temporal,smote,Recall,0.727273,True,2
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Logistic Regression,temporal,smote,F1,0.648649,True,3
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Logistic Regression,temporal,smote,ROC-AUC,0.767145,True,4
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Logistic Regression,temporal,smote,PR-AUC,0.588487,True,5
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Logistic Regression,temporal,smote,Brier,0.189899,True,6
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Random Forest,baseline,none,Accuracy,0.7,False,0
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Random Forest,baseline,none,Precision,0.607143,False,1
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Random Forest,baseline,none,Recall,0.515152,False,2
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Random Forest,baseline,none,F1,0.557377,False,3
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Random Forest,baseline,none,ROC-AUC,0.708134,False,4
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Random Forest,baseline,none,PR-AUC,0.568063,False,5
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Random Forest,baseline,none,Brier,0.218399,False,6
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,XGBoost,baseline,class_weight,Accuracy,0.655556,False,0
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,XGBoost,baseline,class_weight,Precision,0.541667,False,1
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,XGBoost,baseline,class_weight,Recall,0.393939,False,2
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,XGBoost,baseline,class_weight,F1,0.45614,False,3
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,XGBoost,baseline,class_weight,ROC-AUC,0.698565,False,4
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,XGBoost,baseline,class_weight,PR-AUC,0.528399,False,5
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,XGBoost,baseline,class_weight,Brier,0.256881,False,6
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Majority baseline,—,—,Accuracy,0.633333,False,0
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Majority baseline,—,—,Precision,0.0,False,1
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Majority baseline,—,—,Recall,0.0,False,2
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Majority baseline,—,—,F1,0.0,False,3
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Majority baseline,—,—,ROC-AUC,0.5,False,4
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Majority baseline,—,—,PR-AUC,0.366667,False,5
+casra,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Majority baseline,—,—,Brier,0.245833,False,6

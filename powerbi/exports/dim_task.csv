@@ -1,0 +1,4 @@
+TaskKey,TaskName,Dataset,Question,IsSimulated,SortOrder,SelectedModel
+global,Shipment disruption,Global Supply Chain Risk & Logistics (2024–2026),Will this shipment be disrupted?,True,1,baseline · Logistic Regression · class_weight
+dataco,Late delivery,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)",Will this order ship later than scheduled?,False,2,temporal · XGBoost · smote
+casra,Next-day supplier high-disruption,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED,Will this supplier be in a high-disruption state tomorrow?,True,3,temporal · Logistic Regression · smote

@@ -1,0 +1,5 @@
+expression ExportsPath = "D:\supplyrisk-360\powerbi\exports\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 7915d630-8be8-5c7b-824c-c05578e66653
+
+	annotation PBI_ResultType = Text
+

@@ -1,0 +1,27 @@
+{
+  "logit_r2": 0.999375002753254,
+  "coefficients": {
+    "kg_score": 2.5002,
+    "Em_Score": 2.4877,
+    "twitter_alert": 0.5002,
+    "weather_risk": -0.0186,
+    "economic_risk": -0.0007,
+    "geo_risk": 0.0002,
+    "tech_risk": -0.0005,
+    "downtime_hours": 0.0206,
+    "intercept": -1.1997
+  },
+  "lag1_autocorr_by_supplier": {
+    "ArC": -0.161,
+    "DMEC": -0.037,
+    "GHM": -0.098,
+    "JHH": -0.034,
+    "KMP": 0.021,
+    "SCT": 0.072,
+    "SZHA": -0.129,
+    "YG": 0.17,
+    "YaHo": 0.237,
+    "ZSM": -0.11
+  },
+  "lag1_autocorr_mean": -0.006891360592886977
+}

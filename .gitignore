@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+# raw data is downloaded, not committed (DataCo is 96 MB)
+data/raw/
+data/interim/
+data/processed/
+# large, regenerable by run_pipeline.py
+models/dataco_random_forest.joblib
+models/dataco_xgboost.joblib
+reports/results/*_predictions.joblib
+powerbi/exports/dataco_orders.csv
+# shipped as GitHub release assets
+reports/*.mp4
+powerbi/*.zip
+powerbi/pbip/**/.pbi/localSettings.json

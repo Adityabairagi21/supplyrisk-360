@@ -1,0 +1,198 @@
+table casra_supplier_summary
+	lineageTag: c6870b1b-4986-516f-b4a8-be04f452bb3d
+
+	column Supplier
+		dataType: string
+		lineageTag: 12eae4c4-bfdf-5088-ac9b-c36e30347955
+		summarizeBy: none
+		sourceColumn: Supplier
+
+		annotation SummarizationSetBy = User
+
+	column MeanRisk
+		dataType: double
+		formatString: 0.0%
+		lineageTag: aef83bc9-0b2e-5635-a415-1337fc5f0e1b
+		summarizeBy: none
+		sourceColumn: MeanRisk
+
+		annotation SummarizationSetBy = User
+
+	column Volatility
+		dataType: double
+		formatString: 0.000
+		lineageTag: 07c869d3-76f9-5a77-8d4d-454f9824c604
+		summarizeBy: none
+		sourceColumn: Volatility
+
+		annotation SummarizationSetBy = User
+
+	column PeakRisk
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 8759b2eb-ca5a-528a-80e9-eef5484ca231
+		summarizeBy: none
+		sourceColumn: PeakRisk
+
+		annotation SummarizationSetBy = User
+
+	column HighRiskDaysShare
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 5b870638-da43-5fa9-9676-8da79cd7ecd3
+		summarizeBy: none
+		sourceColumn: HighRiskDaysShare
+
+		annotation SummarizationSetBy = User
+
+	column MeanDowntimeHours
+		dataType: double
+		formatString: 0.000
+		lineageTag: 833d9fdc-5213-55b0-95ca-ca001457977f
+		summarizeBy: none
+		sourceColumn: MeanDowntimeHours
+
+		annotation SummarizationSetBy = User
+
+	column TotalDowntimeHours
+		dataType: double
+		formatString: 0.000
+		lineageTag: ce56b4ba-f089-5f3c-9f8a-e58e069ec49f
+		summarizeBy: none
+		sourceColumn: TotalDowntimeHours
+
+		annotation SummarizationSetBy = User
+
+	column Days
+		dataType: int64
+		formatString: 0
+		lineageTag: 3d5d25b5-5498-5b0f-ae58-50d6be7e540c
+		summarizeBy: none
+		sourceColumn: Days
+
+		annotation SummarizationSetBy = User
+
+	column twitter_alert_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 913261af-322d-5862-8e7d-de7277a908be
+		summarizeBy: none
+		sourceColumn: twitter_alert_days
+
+		annotation SummarizationSetBy = User
+
+	column weather_risk_days
+		dataType: int64
+		formatString: 0
+		lineageTag: e6b9d039-9a66-5e4e-b662-3379ee15d469
+		summarizeBy: none
+		sourceColumn: weather_risk_days
+
+		annotation SummarizationSetBy = User
+
+	column economic_risk_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 42d55211-ddb4-5b84-978d-dd05d4854ea0
+		summarizeBy: none
+		sourceColumn: economic_risk_days
+
+		annotation SummarizationSetBy = User
+
+	column geo_risk_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 7fe10b23-dca0-5822-8fec-d90760c20477
+		summarizeBy: none
+		sourceColumn: geo_risk_days
+
+		annotation SummarizationSetBy = User
+
+	column tech_risk_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 84bcbbbb-e0d5-5169-a4fc-754051fadc98
+		summarizeBy: none
+		sourceColumn: tech_risk_days
+
+		annotation SummarizationSetBy = User
+
+	column AlertDays
+		dataType: int64
+		formatString: 0
+		lineageTag: c3cd6baa-6f8c-5547-8c00-181b037e7df7
+		summarizeBy: none
+		sourceColumn: AlertDays
+
+		annotation SummarizationSetBy = User
+
+	column RecentMeanRisk
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 965156b2-2988-54ef-97fe-05c02dc88c95
+		summarizeBy: none
+		sourceColumn: RecentMeanRisk
+
+		annotation SummarizationSetBy = User
+
+	column PriorMeanRisk
+		dataType: double
+		formatString: 0.0%
+		lineageTag: dec6d7d8-5b4a-5a46-a5fd-5d0d9d05d2dc
+		summarizeBy: none
+		sourceColumn: PriorMeanRisk
+
+		annotation SummarizationSetBy = User
+
+	column TrendDelta
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 75218645-d6bf-5824-875a-85e6cde0385f
+		summarizeBy: none
+		sourceColumn: TrendDelta
+
+		annotation SummarizationSetBy = User
+
+	column Trend
+		dataType: string
+		lineageTag: 9495de58-6319-5227-8c4d-26d569926951
+		summarizeBy: none
+		sourceColumn: Trend
+
+		annotation SummarizationSetBy = User
+
+	column RiskTier
+		dataType: string
+		lineageTag: c6091c0c-281e-5a53-ab26-69cb098bcd34
+		summarizeBy: none
+		sourceColumn: RiskTier
+
+		annotation SummarizationSetBy = User
+
+	column RiskRank
+		dataType: int64
+		formatString: 0
+		lineageTag: e1433b14-d5c8-58bf-9e78-c26740dffb0b
+		summarizeBy: none
+		sourceColumn: RiskRank
+
+		annotation SummarizationSetBy = User
+
+	column IsSimulated
+		dataType: boolean
+		lineageTag: 965189dc-4a77-5d88-966e-3240eec7f38a
+		summarizeBy: none
+		sourceColumn: IsSimulated
+
+		annotation SummarizationSetBy = User
+
+	partition casra_supplier_summary = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "casra_supplier_summary.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Supplier", type text}, {"MeanRisk", type number}, {"Volatility", type number}, {"PeakRisk", type number}, {"HighRiskDaysShare", type number}, {"MeanDowntimeHours", type number}, {"TotalDowntimeHours", type number}, {"Days", Int64.Type}, {"twitter_alert_days", Int64.Type}, {"weather_risk_days", Int64.Type}, {"economic_risk_days", Int64.Type}, {"geo_risk_days", Int64.Type}, {"tech_risk_days", Int64.Type}, {"AlertDays", Int64.Type}, {"RecentMeanRisk", type number}, {"PriorMeanRisk", type number}, {"TrendDelta", type number}, {"Trend", type text}, {"RiskTier", type text}, {"RiskRank", Int64.Type}, {"IsSimulated", type logical}}, "en-US")
+				in
+				    Typed
+

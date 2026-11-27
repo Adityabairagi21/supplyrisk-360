@@ -1,0 +1,29 @@
+table,rows,columns,page,description,size_kb
+meta_report,11,2,All,"Report metadata: refresh time, periods, sources",0.7
+dim_task,3,7,05–06,The three prediction tasks (slicer for ML pages),0.6
+global_shipments,5000,27,01–04,"Global shipments (synthetic), one row per shipment",1160.3
+global_predictions,750,11,"01, 04, 06",Out-of-sample risk scores for the Global test period,102.7
+global_daily,731,8,02,Global daily and rolling disruption rates,36.1
+dataco_orders,180519,28,"02, 04","DataCo order lines (incl. cancelled, flagged)",43144.4
+dataco_predictions,26092,11,"04, 06",Out-of-sample late-shipment scores (DataCo test period),3321.5
+dataco_daily,1127,8,02,DataCo daily and rolling late rates,65.2
+dataco_daily_by_mode,4507,7,02,DataCo 30-day rolling late rate by shipping mode,236.1
+casra_supplier_daily,600,15,03,CaSRA supplier-day log (SIMULATED),45.7
+casra_supplier_summary,10,21,03,CaSRA supplier ranking (SIMULATED),1.4
+casra_indicators,3000,8,03,"CaSRA external alert flags, long format (SIMULATED)",176.3
+casra_indicator_effect,5,6,03,Mean score with vs without each alert (SIMULATED),0.4
+casra_forecasts,90,8,"03, 05","Next-day high-disruption forecasts, test days (SIMULATED)",5.1
+ml_experiments,54,24,05,Every configuration: validation and test metrics,12.2
+ml_metrics,84,9,05,Headline test metrics per task and model (long format),10.8
+ml_roc,2111,4,05,ROC curve points,81.6
+ml_pr,2673,4,05,Precision–recall curve points,100.9
+ml_calibration,90,4,05,Calibration bins,3.4
+ml_confusion,36,5,05,Confusion matrices,1.8
+ml_probability_distribution,180,6,05,Predicted-probability histograms,6.4
+ml_imbalance,54,9,05,Imbalance strategy comparison,4.4
+ml_feature_sets,9,9,05,Baseline vs temporal feature-set comparison,0.9
+xai_importance,55,8,06,SHAP global importance (probability points),5.1
+xai_high_risk,3840,8,06,Explained test records with plain-English top drivers,744.6
+xai_contributions,5400,8,06,Per-feature SHAP for the 100 highest-risk records per task,516.4
+risk_momentum,36,11,06,Segments whose known-outcome rate rose in the last 30 days,3.9
+insights,14,5,01–06,Computed narrative insights for text cards,2.2

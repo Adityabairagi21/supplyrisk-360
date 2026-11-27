@@ -1,0 +1,91 @@
+table ml_feature_sets
+	lineageTag: a19b3858-139a-5cd5-9145-6606b6a09a77
+
+	column TaskKey
+		dataType: string
+		lineageTag: ba597cf6-bc19-5eb5-80b8-164d22bc1ba3
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	column Model
+		dataType: string
+		lineageTag: 67442259-8d64-5e4e-bbf3-7f7e45a0b5c5
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = User
+
+	column BaselineROCAUC
+		dataType: double
+		formatString: 0.000
+		lineageTag: 4f3db8e8-5c0c-5b38-8f34-4ae04b87ea4d
+		summarizeBy: none
+		sourceColumn: BaselineROCAUC
+
+		annotation SummarizationSetBy = User
+
+	column TemporalROCAUC
+		dataType: double
+		formatString: 0.000
+		lineageTag: 47b0388a-2f37-5c0f-8257-1f44581e9026
+		summarizeBy: none
+		sourceColumn: TemporalROCAUC
+
+		annotation SummarizationSetBy = User
+
+	column DeltaROCAUC
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 7fdf5f8a-0d49-507e-8376-c5e4b2b415d8
+		summarizeBy: none
+		sourceColumn: DeltaROCAUC
+
+		annotation SummarizationSetBy = User
+
+	column BaselinePRAUC
+		dataType: double
+		formatString: 0.000
+		lineageTag: 98122112-a13b-5bd1-82ab-f152dcf91d2a
+		summarizeBy: none
+		sourceColumn: BaselinePRAUC
+
+		annotation SummarizationSetBy = User
+
+	column TemporalPRAUC
+		dataType: double
+		formatString: 0.000
+		lineageTag: a576b6a2-fa41-58ac-9916-1f2c092cc511
+		summarizeBy: none
+		sourceColumn: TemporalPRAUC
+
+		annotation SummarizationSetBy = User
+
+	column DeltaPRAUC
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		lineageTag: d14ff680-858f-513f-804e-e711751afba0
+		summarizeBy: none
+		sourceColumn: DeltaPRAUC
+
+		annotation SummarizationSetBy = User
+
+	column TemporalROCAUC_CI
+		dataType: string
+		lineageTag: 0d20314d-3f6d-57cf-90dd-8129652aba52
+		summarizeBy: none
+		sourceColumn: TemporalROCAUC_CI
+
+		annotation SummarizationSetBy = User
+
+	partition ml_feature_sets = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "ml_feature_sets.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TaskKey", type text}, {"Model", type text}, {"BaselineROCAUC", type number}, {"TemporalROCAUC", type number}, {"DeltaROCAUC", type number}, {"BaselinePRAUC", type number}, {"TemporalPRAUC", type number}, {"DeltaPRAUC", type number}, {"TemporalROCAUC_CI", type text}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,29 @@
+table meta_report
+	lineageTag: e7291a00-3d8d-5b38-8eda-3e68f87e18d8
+
+	column Key
+		dataType: string
+		lineageTag: 25bb94c4-fe50-5ac4-8fa5-6a4a7e23112b
+		summarizeBy: none
+		sourceColumn: Key
+
+		annotation SummarizationSetBy = User
+
+	column Value
+		dataType: string
+		lineageTag: bb0f4f2f-77a5-5064-a2f0-9fa5400accc3
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = User
+
+	partition meta_report = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "meta_report.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Key", type text}, {"Value", type text}}, "en-US")
+				in
+				    Typed
+

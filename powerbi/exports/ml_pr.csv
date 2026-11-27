@@ -1,0 +1,2674 @@
+Recall,Precision,Model,TaskKey
+1.0,0.604,Logistic Regression,global
+1.0,0.604806,Logistic Regression,global
+1.0,0.606426,Logistic Regression,global
+1.0,0.608054,Logistic Regression,global
+1.0,0.60969,Logistic Regression,global
+1.0,0.611336,Logistic Regression,global
+1.0,0.612991,Logistic Regression,global
+1.0,0.614654,Logistic Regression,global
+1.0,0.616327,Logistic Regression,global
+0.997792,0.615804,Logistic Regression,global
+0.997792,0.617486,Logistic Regression,global
+0.997792,0.619178,Logistic Regression,global
+0.995585,0.619505,Logistic Regression,global
+0.995585,0.621212,Logistic Regression,global
+0.995585,0.622928,Logistic Regression,global
+0.995585,0.624654,Logistic Regression,global
+0.993377,0.625,Logistic Regression,global
+0.99117,0.624478,Logistic Regression,global
+0.99117,0.62622,Logistic Regression,global
+0.99117,0.627972,Logistic Regression,global
+0.988962,0.628331,Logistic Regression,global
+0.988962,0.630098,Logistic Regression,global
+0.988962,0.631876,Logistic Regression,global
+0.986755,0.632249,Logistic Regression,global
+0.986755,0.634043,Logistic Regression,global
+0.986755,0.634943,Logistic Regression,global
+0.986755,0.636752,Logistic Regression,global
+0.986755,0.638571,Logistic Regression,global
+0.986755,0.640401,Logistic Regression,global
+0.986755,0.642241,Logistic Regression,global
+0.984547,0.642651,Logistic Regression,global
+0.984547,0.644509,Logistic Regression,global
+0.98234,0.644928,Logistic Regression,global
+0.980132,0.645349,Logistic Regression,global
+0.980132,0.646288,Logistic Regression,global
+0.980132,0.648175,Logistic Regression,global
+0.977925,0.648609,Logistic Regression,global
+0.977925,0.650514,Logistic Regression,global
+0.977925,0.65243,Logistic Regression,global
+0.975717,0.65288,Logistic Regression,global
+0.971302,0.651852,Logistic Regression,global
+0.971302,0.653789,Logistic Regression,global
+0.971302,0.654762,Logistic Regression,global
+0.971302,0.656716,Logistic Regression,global
+0.966887,0.655689,Logistic Regression,global
+0.966887,0.657658,Logistic Regression,global
+0.96468,0.658133,Logistic Regression,global
+0.962472,0.65861,Logistic Regression,global
+0.962472,0.660606,Logistic Regression,global
+0.960265,0.661094,Logistic Regression,global
+0.960265,0.6621,Logistic Regression,global
+0.960265,0.664122,Logistic Regression,global
+0.958057,0.664625,Logistic Regression,global
+0.95585,0.665131,Logistic Regression,global
+0.953642,0.665639,Logistic Regression,global
+0.951435,0.666151,Logistic Regression,global
+0.951435,0.668217,Logistic Regression,global
+0.949227,0.66874,Logistic Regression,global
+0.94702,0.669267,Logistic Regression,global
+0.94702,0.670312,Logistic Regression,global
+0.944812,0.670846,Logistic Regression,global
+0.944812,0.672956,Logistic Regression,global
+0.944812,0.675079,Logistic Regression,global
+0.942605,0.675633,Logistic Regression,global
+0.942605,0.677778,Logistic Regression,global
+0.942605,0.679936,Logistic Regression,global
+0.940397,0.680511,Logistic Regression,global
+0.940397,0.6816,Logistic Regression,global
+0.93819,0.682183,Logistic Regression,global
+0.935982,0.68277,Logistic Regression,global
+0.933775,0.68336,Logistic Regression,global
+0.931567,0.683955,Logistic Regression,global
+0.92936,0.684553,Logistic Regression,global
+0.927152,0.685155,Logistic Regression,global
+0.927152,0.687398,Logistic Regression,global
+0.924945,0.686885,Logistic Regression,global
+0.922737,0.6875,Logistic Regression,global
+0.92053,0.688119,Logistic Regression,global
+0.918322,0.688742,Logistic Regression,global
+0.916115,0.689369,Logistic Regression,global
+0.9117,0.688333,Logistic Regression,global
+0.9117,0.690635,Logistic Regression,global
+0.909492,0.691275,Logistic Regression,global
+0.909492,0.693603,Logistic Regression,global
+0.909492,0.694772,Logistic Regression,global
+0.909492,0.697124,Logistic Regression,global
+0.907285,0.697793,Logistic Regression,global
+0.905077,0.698467,Logistic Regression,global
+0.90287,0.699145,Logistic Regression,global
+0.90287,0.701544,Logistic Regression,global
+0.900662,0.702238,Logistic Regression,global
+0.896247,0.701209,Logistic Regression,global
+0.89404,0.700692,Logistic Regression,global
+0.891832,0.701389,Logistic Regression,global
+0.889625,0.702091,Logistic Regression,global
+0.887417,0.702797,Logistic Regression,global
+0.887417,0.705263,Logistic Regression,global
+0.88521,0.705986,Logistic Regression,global
+0.883002,0.706714,Logistic Regression,global
+0.880795,0.707447,Logistic Regression,global
+0.880795,0.708703,Logistic Regression,global
+0.87638,0.707665,Logistic Regression,global
+0.87638,0.710197,Logistic Regression,global
+0.874172,0.710952,Logistic Regression,global
+0.874172,0.713514,Logistic Regression,global
+0.871965,0.714286,Logistic Regression,global
+0.869757,0.715064,Logistic Regression,global
+0.865342,0.714026,Logistic Regression,global
+0.865342,0.716636,Logistic Regression,global
+0.863135,0.716117,Logistic Regression,global
+0.860927,0.716912,Logistic Regression,global
+0.85872,0.717712,Logistic Regression,global
+0.856512,0.718519,Logistic Regression,global
+0.854305,0.719331,Logistic Regression,global
+0.84989,0.718284,Logistic Regression,global
+0.847682,0.719101,Logistic Regression,global
+0.843267,0.718045,Logistic Regression,global
+0.843267,0.719397,Logistic Regression,global
+0.843267,0.722117,Logistic Regression,global
+0.843267,0.724858,Logistic Regression,global
+0.838852,0.72381,Logistic Regression,global
+0.836645,0.724665,Logistic Regression,global
+0.836645,0.727447,Logistic Regression,global
+0.836645,0.73025,Logistic Regression,global
+0.836645,0.733075,Logistic Regression,global
+0.836645,0.734496,Logistic Regression,global
+0.836645,0.737354,Logistic Regression,global
+0.836645,0.740234,Logistic Regression,global
+0.834437,0.741176,Logistic Regression,global
+0.83223,0.742126,Logistic Regression,global
+0.827815,0.741107,Logistic Regression,global
+0.8234,0.740079,Logistic Regression,global
+0.821192,0.741036,Logistic Regression,global
+0.818985,0.742,Logistic Regression,global
+0.816777,0.741483,Logistic Regression,global
+0.81457,0.742455,Logistic Regression,global
+0.81457,0.745455,Logistic Regression,global
+0.81457,0.748479,Logistic Regression,global
+0.812362,0.749491,Logistic Regression,global
+0.807947,0.748466,Logistic Regression,global
+0.80574,0.749487,Logistic Regression,global
+0.803532,0.750515,Logistic Regression,global
+0.801325,0.75,Logistic Regression,global
+0.799117,0.751037,Logistic Regression,global
+0.796909,0.752083,Logistic Regression,global
+0.794702,0.753138,Logistic Regression,global
+0.790287,0.752101,Logistic Regression,global
+0.788079,0.753165,Logistic Regression,global
+0.785872,0.754237,Logistic Regression,global
+0.783664,0.755319,Logistic Regression,global
+0.783664,0.75693,Logistic Regression,global
+0.781457,0.75803,Logistic Regression,global
+0.779249,0.75914,Logistic Regression,global
+0.777042,0.760259,Logistic Regression,global
+0.777042,0.763557,Logistic Regression,global
+0.777042,0.766885,Logistic Regression,global
+0.772627,0.765864,Logistic Regression,global
+0.770419,0.767033,Logistic Regression,global
+0.768212,0.76652,Logistic Regression,global
+0.766004,0.767699,Logistic Regression,global
+0.766004,0.771111,Logistic Regression,global
+0.763797,0.772321,Logistic Regression,global
+0.761589,0.773543,Logistic Regression,global
+0.759382,0.774775,Logistic Regression,global
+0.757174,0.776018,Logistic Regression,global
+0.752759,0.775,Logistic Regression,global
+0.750552,0.776256,Logistic Regression,global
+0.748344,0.775744,Logistic Regression,global
+0.746137,0.777011,Logistic Regression,global
+0.741722,0.775982,Logistic Regression,global
+0.737307,0.774942,Logistic Regression,global
+0.732892,0.773893,Logistic Regression,global
+0.728477,0.772834,Logistic Regression,global
+0.724062,0.771765,Logistic Regression,global
+0.721854,0.77305,Logistic Regression,global
+0.721854,0.774882,Logistic Regression,global
+0.719647,0.77619,Logistic Regression,global
+0.719647,0.779904,Logistic Regression,global
+0.717439,0.78125,Logistic Regression,global
+0.715232,0.782609,Logistic Regression,global
+0.713024,0.783981,Logistic Regression,global
+0.713024,0.787805,Logistic Regression,global
+0.710817,0.789216,Logistic Regression,global
+0.708609,0.788698,Logistic Regression,global
+0.704194,0.787654,Logistic Regression,global
+0.701987,0.789082,Logistic Regression,global
+0.699779,0.790524,Logistic Regression,global
+0.695364,0.789474,Logistic Regression,global
+0.693157,0.790932,Logistic Regression,global
+0.690949,0.792405,Logistic Regression,global
+0.688742,0.793893,Logistic Regression,global
+0.688742,0.797954,Logistic Regression,global
+0.688742,0.8,Logistic Regression,global
+0.686534,0.801546,Logistic Regression,global
+0.682119,0.800518,Logistic Regression,global
+0.679912,0.802083,Logistic Regression,global
+0.675497,0.801047,Logistic Regression,global
+0.673289,0.802632,Logistic Regression,global
+0.668874,0.801587,Logistic Regression,global
+0.668874,0.805851,Logistic Regression,global
+0.666667,0.805333,Logistic Regression,global
+0.662252,0.80429,Logistic Regression,global
+0.662252,0.808625,Logistic Regression,global
+0.660044,0.810298,Logistic Regression,global
+0.660044,0.814714,Logistic Regression,global
+0.657837,0.816438,Logistic Regression,global
+0.655629,0.818182,Logistic Regression,global
+0.653422,0.819945,Logistic Regression,global
+0.653422,0.822222,Logistic Regression,global
+0.653422,0.826816,Logistic Regression,global
+0.651214,0.828652,Logistic Regression,global
+0.649007,0.830508,Logistic Regression,global
+0.646799,0.832386,Logistic Regression,global
+0.642384,0.831429,Logistic Regression,global
+0.637969,0.83046,Logistic Regression,global
+0.635762,0.83237,Logistic Regression,global
+0.631347,0.831395,Logistic Regression,global
+0.631347,0.833819,Logistic Regression,global
+0.629139,0.835777,Logistic Regression,global
+0.624724,0.834808,Logistic Regression,global
+0.622517,0.836795,Logistic Regression,global
+0.620309,0.838806,Logistic Regression,global
+0.618102,0.840841,Logistic Regression,global
+0.615894,0.8429,Logistic Regression,global
+0.615894,0.848024,Logistic Regression,global
+0.613687,0.847561,Logistic Regression,global
+0.609272,0.846626,Logistic Regression,global
+0.604857,0.845679,Logistic Regression,global
+0.604857,0.850932,Logistic Regression,global
+0.602649,0.853125,Logistic Regression,global
+0.600442,0.855346,Logistic Regression,global
+0.598234,0.857595,Logistic Regression,global
+0.593819,0.856688,Logistic Regression,global
+0.591611,0.85623,Logistic Regression,global
+0.587196,0.855305,Logistic Regression,global
+0.584989,0.857605,Logistic Regression,global
+0.582781,0.859935,Logistic Regression,global
+0.580574,0.862295,Logistic Regression,global
+0.578366,0.864686,Logistic Regression,global
+0.573951,0.863787,Logistic Regression,global
+0.571744,0.866221,Logistic Regression,global
+0.567329,0.86532,Logistic Regression,global
+0.565121,0.864865,Logistic Regression,global
+0.562914,0.867347,Logistic Regression,global
+0.558499,0.866438,Logistic Regression,global
+0.556291,0.868966,Logistic Regression,global
+0.556291,0.875,Logistic Regression,global
+0.551876,0.874126,Logistic Regression,global
+0.549669,0.876761,Logistic Regression,global
+0.547461,0.879433,Logistic Regression,global
+0.545254,0.879004,Logistic Regression,global
+0.543046,0.88172,Logistic Regression,global
+0.538631,0.880866,Logistic Regression,global
+0.534216,0.88,Logistic Regression,global
+0.534216,0.886447,Logistic Regression,global
+0.532009,0.889299,Logistic Regression,global
+0.527594,0.888476,Logistic Regression,global
+0.525386,0.891386,Logistic Regression,global
+0.523179,0.890977,Logistic Regression,global
+0.520971,0.893939,Logistic Regression,global
+0.518764,0.896947,Logistic Regression,global
+0.518764,0.903846,Logistic Regression,global
+0.516556,0.906977,Logistic Regression,global
+0.512141,0.90625,Logistic Regression,global
+0.509934,0.909449,Logistic Regression,global
+0.507726,0.912698,Logistic Regression,global
+0.503311,0.912,Logistic Regression,global
+0.501104,0.911647,Logistic Regression,global
+0.498896,0.91498,Logistic Regression,global
+0.494481,0.914286,Logistic Regression,global
+0.490066,0.91358,Logistic Regression,global
+0.490066,0.921162,Logistic Regression,global
+0.485651,0.920502,Logistic Regression,global
+0.483444,0.924051,Logistic Regression,global
+0.481236,0.92766,Logistic Regression,global
+0.481236,0.931624,Logistic Regression,global
+0.481236,0.939655,Logistic Regression,global
+0.476821,0.93913,Logistic Regression,global
+0.472406,0.938596,Logistic Regression,global
+0.467991,0.938053,Logistic Regression,global
+0.467991,0.946429,Logistic Regression,global
+0.465784,0.95045,Logistic Regression,global
+0.461369,0.95,Logistic Regression,global
+0.461369,0.954338,Logistic Regression,global
+0.459161,0.958525,Logistic Regression,global
+0.454746,0.95814,Logistic Regression,global
+0.452539,0.962441,Logistic Regression,global
+0.448124,0.962085,Logistic Regression,global
+0.443709,0.961722,Logistic Regression,global
+0.439294,0.961353,Logistic Regression,global
+0.439294,0.970732,Logistic Regression,global
+0.437086,0.970588,Logistic Regression,global
+0.432671,0.970297,Logistic Regression,global
+0.428256,0.97,Logistic Regression,global
+0.423841,0.969697,Logistic Regression,global
+0.419426,0.969388,Logistic Regression,global
+0.417219,0.974227,Logistic Regression,global
+0.417219,0.984375,Logistic Regression,global
+0.412804,0.984211,Logistic Regression,global
+0.410596,0.989362,Logistic Regression,global
+0.408389,0.989305,Logistic Regression,global
+0.403974,0.989189,Logistic Regression,global
+0.401766,0.994536,Logistic Regression,global
+0.397351,0.994475,Logistic Regression,global
+0.395143,1.0,Logistic Regression,global
+0.390728,1.0,Logistic Regression,global
+0.386313,1.0,Logistic Regression,global
+0.381898,1.0,Logistic Regression,global
+0.379691,1.0,Logistic Regression,global
+0.375276,1.0,Logistic Regression,global
+0.370861,1.0,Logistic Regression,global
+0.366446,1.0,Logistic Regression,global
+0.362031,1.0,Logistic Regression,global
+0.357616,1.0,Logistic Regression,global
+0.353201,1.0,Logistic Regression,global
+0.348786,1.0,Logistic Regression,global
+0.346578,1.0,Logistic Regression,global
+0.342163,1.0,Logistic Regression,global
+0.337748,1.0,Logistic Regression,global
+0.333333,1.0,Logistic Regression,global
+0.328918,1.0,Logistic Regression,global
+0.324503,1.0,Logistic Regression,global
+0.320088,1.0,Logistic Regression,global
+0.315673,1.0,Logistic Regression,global
+0.311258,1.0,Logistic Regression,global
+0.309051,1.0,Logistic Regression,global
+0.304636,1.0,Logistic Regression,global
+0.300221,1.0,Logistic Regression,global
+0.295806,1.0,Logistic Regression,global
+0.291391,1.0,Logistic Regression,global
+0.286976,1.0,Logistic Regression,global
+0.282561,1.0,Logistic Regression,global
+0.278146,1.0,Logistic Regression,global
+0.275938,1.0,Logistic Regression,global
+0.271523,1.0,Logistic Regression,global
+0.267108,1.0,Logistic Regression,global
+0.262693,1.0,Logistic Regression,global
+0.258278,1.0,Logistic Regression,global
+0.253863,1.0,Logistic Regression,global
+0.249448,1.0,Logistic Regression,global
+0.245033,1.0,Logistic Regression,global
+0.242826,1.0,Logistic Regression,global
+0.238411,1.0,Logistic Regression,global
+0.233996,1.0,Logistic Regression,global
+0.229581,1.0,Logistic Regression,global
+0.225166,1.0,Logistic Regression,global
+0.220751,1.0,Logistic Regression,global
+0.216336,1.0,Logistic Regression,global
+0.211921,1.0,Logistic Regression,global
+0.207506,1.0,Logistic Regression,global
+0.205298,1.0,Logistic Regression,global
+0.200883,1.0,Logistic Regression,global
+0.196468,1.0,Logistic Regression,global
+0.192053,1.0,Logistic Regression,global
+0.187638,1.0,Logistic Regression,global
+0.183223,1.0,Logistic Regression,global
+0.178808,1.0,Logistic Regression,global
+0.174393,1.0,Logistic Regression,global
+0.172185,1.0,Logistic Regression,global
+0.16777,1.0,Logistic Regression,global
+0.163355,1.0,Logistic Regression,global
+0.15894,1.0,Logistic Regression,global
+0.154525,1.0,Logistic Regression,global
+0.15011,1.0,Logistic Regression,global
+0.145695,1.0,Logistic Regression,global
+0.14128,1.0,Logistic Regression,global
+0.139073,1.0,Logistic Regression,global
+0.134658,1.0,Logistic Regression,global
+0.130243,1.0,Logistic Regression,global
+0.125828,1.0,Logistic Regression,global
+0.121413,1.0,Logistic Regression,global
+0.116998,1.0,Logistic Regression,global
+0.112583,1.0,Logistic Regression,global
+0.108168,1.0,Logistic Regression,global
+0.103753,1.0,Logistic Regression,global
+0.101545,1.0,Logistic Regression,global
+0.09713,1.0,Logistic Regression,global
+0.092715,1.0,Logistic Regression,global
+0.0883,1.0,Logistic Regression,global
+0.083885,1.0,Logistic Regression,global
+0.07947,1.0,Logistic Regression,global
+0.075055,1.0,Logistic Regression,global
+0.07064,1.0,Logistic Regression,global
+0.068433,1.0,Logistic Regression,global
+0.064018,1.0,Logistic Regression,global
+0.059603,1.0,Logistic Regression,global
+0.055188,1.0,Logistic Regression,global
+0.050773,1.0,Logistic Regression,global
+0.046358,1.0,Logistic Regression,global
+0.041943,1.0,Logistic Regression,global
+0.037528,1.0,Logistic Regression,global
+0.03532,1.0,Logistic Regression,global
+0.030905,1.0,Logistic Regression,global
+0.02649,1.0,Logistic Regression,global
+0.022075,1.0,Logistic Regression,global
+0.01766,1.0,Logistic Regression,global
+0.013245,1.0,Logistic Regression,global
+0.00883,1.0,Logistic Regression,global
+0.004415,1.0,Logistic Regression,global
+0.0,1.0,Logistic Regression,global
+1.0,0.604,Random Forest,global
+1.0,0.604806,Random Forest,global
+1.0,0.606426,Random Forest,global
+1.0,0.608054,Random Forest,global
+1.0,0.60969,Random Forest,global
+1.0,0.611336,Random Forest,global
+0.997792,0.611637,Random Forest,global
+0.997792,0.613297,Random Forest,global
+0.997792,0.614966,Random Forest,global
+0.997792,0.615804,Random Forest,global
+0.997792,0.617486,Random Forest,global
+0.997792,0.619178,Random Forest,global
+0.997792,0.620879,Random Forest,global
+0.997792,0.62259,Random Forest,global
+0.995585,0.622928,Random Forest,global
+0.993377,0.623269,Random Forest,global
+0.993377,0.625,Random Forest,global
+0.993377,0.625869,Random Forest,global
+0.99117,0.62622,Random Forest,global
+0.99117,0.627972,Random Forest,global
+0.988962,0.628331,Random Forest,global
+0.988962,0.630098,Random Forest,global
+0.988962,0.631876,Random Forest,global
+0.988962,0.633663,Random Forest,global
+0.988962,0.635461,Random Forest,global
+0.988962,0.636364,Random Forest,global
+0.986755,0.636752,Random Forest,global
+0.986755,0.638571,Random Forest,global
+0.984547,0.638968,Random Forest,global
+0.98234,0.639368,Random Forest,global
+0.980132,0.639769,Random Forest,global
+0.980132,0.641618,Random Forest,global
+0.977925,0.642029,Random Forest,global
+0.975717,0.642442,Random Forest,global
+0.975717,0.643377,Random Forest,global
+0.975717,0.645255,Random Forest,global
+0.97351,0.645681,Random Forest,global
+0.97351,0.647577,Random Forest,global
+0.97351,0.649485,Random Forest,global
+0.97351,0.651403,Random Forest,global
+0.971302,0.651852,Random Forest,global
+0.971302,0.653789,Random Forest,global
+0.971302,0.654762,Random Forest,global
+0.969095,0.655224,Random Forest,global
+0.966887,0.655689,Random Forest,global
+0.96468,0.656156,Random Forest,global
+0.962472,0.656627,Random Forest,global
+0.958057,0.655589,Random Forest,global
+0.958057,0.657576,Random Forest,global
+0.958057,0.659574,Random Forest,global
+0.958057,0.660578,Random Forest,global
+0.95585,0.661069,Random Forest,global
+0.95585,0.663093,Random Forest,global
+0.95585,0.665131,Random Forest,global
+0.95585,0.66718,Random Forest,global
+0.953642,0.667697,Random Forest,global
+0.953642,0.669767,Random Forest,global
+0.951435,0.670295,Random Forest,global
+0.951435,0.672387,Random Forest,global
+0.951435,0.673438,Random Forest,global
+0.951435,0.675549,Random Forest,global
+0.951435,0.677673,Random Forest,global
+0.949227,0.678233,Random Forest,global
+0.94702,0.678797,Random Forest,global
+0.942605,0.677778,Random Forest,global
+0.940397,0.678344,Random Forest,global
+0.935982,0.677316,Random Forest,global
+0.933775,0.6768,Random Forest,global
+0.933775,0.678973,Random Forest,global
+0.931567,0.679549,Random Forest,global
+0.931567,0.681745,Random Forest,global
+0.92936,0.682334,Random Forest,global
+0.927152,0.682927,Random Forest,global
+0.924945,0.683524,Random Forest,global
+0.922737,0.684124,Random Forest,global
+0.922737,0.685246,Random Forest,global
+0.918322,0.684211,Random Forest,global
+0.916115,0.684818,Random Forest,global
+0.913907,0.68543,Random Forest,global
+0.9117,0.686047,Random Forest,global
+0.909492,0.686667,Random Forest,global
+0.909492,0.688963,Random Forest,global
+0.909492,0.691275,Random Forest,global
+0.907285,0.691919,Random Forest,global
+0.907285,0.693086,Random Forest,global
+0.905077,0.693739,Random Forest,global
+0.905077,0.696095,Random Forest,global
+0.905077,0.698467,Random Forest,global
+0.900662,0.697436,Random Forest,global
+0.898455,0.698113,Random Forest,global
+0.896247,0.698795,Random Forest,global
+0.891832,0.697755,Random Forest,global
+0.889625,0.697232,Random Forest,global
+0.887417,0.697917,Random Forest,global
+0.88521,0.698606,Random Forest,global
+0.883002,0.699301,Random Forest,global
+0.880795,0.7,Random Forest,global
+0.880795,0.702465,Random Forest,global
+0.880795,0.704947,Random Forest,global
+0.878587,0.705674,Random Forest,global
+0.87638,0.705151,Random Forest,global
+0.87638,0.707665,Random Forest,global
+0.874172,0.708408,Random Forest,global
+0.871965,0.709156,Random Forest,global
+0.871965,0.711712,Random Forest,global
+0.871965,0.714286,Random Forest,global
+0.86755,0.713249,Random Forest,global
+0.865342,0.714026,Random Forest,global
+0.863135,0.714808,Random Forest,global
+0.860927,0.714286,Random Forest,global
+0.85872,0.715074,Random Forest,global
+0.85872,0.717712,Random Forest,global
+0.85872,0.72037,Random Forest,global
+0.85872,0.723048,Random Forest,global
+0.856512,0.723881,Random Forest,global
+0.856512,0.726592,Random Forest,global
+0.852097,0.725564,Random Forest,global
+0.852097,0.72693,Random Forest,global
+0.852097,0.729679,Random Forest,global
+0.84989,0.73055,Random Forest,global
+0.847682,0.731429,Random Forest,global
+0.845475,0.732314,Random Forest,global
+0.843267,0.733205,Random Forest,global
+0.84106,0.734104,Random Forest,global
+0.838852,0.73501,Random Forest,global
+0.836645,0.734496,Random Forest,global
+0.83223,0.733463,Random Forest,global
+0.827815,0.732422,Random Forest,global
+0.827815,0.735294,Random Forest,global
+0.827815,0.738189,Random Forest,global
+0.825607,0.73913,Random Forest,global
+0.8234,0.740079,Random Forest,global
+0.818985,0.739044,Random Forest,global
+0.818985,0.742,Random Forest,global
+0.818985,0.743487,Random Forest,global
+0.818985,0.746479,Random Forest,global
+0.818985,0.749495,Random Forest,global
+0.816777,0.750507,Random Forest,global
+0.81457,0.751527,Random Forest,global
+0.812362,0.752556,Random Forest,global
+0.812362,0.755647,Random Forest,global
+0.810155,0.756701,Random Forest,global
+0.807947,0.756198,Random Forest,global
+0.80574,0.757261,Random Forest,global
+0.801325,0.75625,Random Forest,global
+0.799117,0.757322,Random Forest,global
+0.799117,0.760504,Random Forest,global
+0.799117,0.763713,Random Forest,global
+0.796909,0.764831,Random Forest,global
+0.796909,0.768085,Random Forest,global
+0.796909,0.769723,Random Forest,global
+0.794702,0.770878,Random Forest,global
+0.790287,0.769892,Random Forest,global
+0.785872,0.768898,Random Forest,global
+0.783664,0.770065,Random Forest,global
+0.779249,0.769063,Random Forest,global
+0.774834,0.768053,Random Forest,global
+0.774834,0.771429,Random Forest,global
+0.772627,0.770925,Random Forest,global
+0.770419,0.772124,Random Forest,global
+0.770419,0.775556,Random Forest,global
+0.766004,0.774554,Random Forest,global
+0.766004,0.778027,Random Forest,global
+0.761589,0.777027,Random Forest,global
+0.759382,0.778281,Random Forest,global
+0.759382,0.781818,Random Forest,global
+0.757174,0.783105,Random Forest,global
+0.754967,0.782609,Random Forest,global
+0.752759,0.783908,Random Forest,global
+0.748344,0.78291,Random Forest,global
+0.746137,0.784223,Random Forest,global
+0.743929,0.785548,Random Forest,global
+0.741722,0.786885,Random Forest,global
+0.739514,0.788235,Random Forest,global
+0.737307,0.789598,Random Forest,global
+0.735099,0.7891,Random Forest,global
+0.730684,0.788095,Random Forest,global
+0.726269,0.787081,Random Forest,global
+0.724062,0.788462,Random Forest,global
+0.721854,0.789855,Random Forest,global
+0.719647,0.791262,Random Forest,global
+0.715232,0.790244,Random Forest,global
+0.713024,0.791667,Random Forest,global
+0.710817,0.791155,Random Forest,global
+0.708609,0.792593,Random Forest,global
+0.706402,0.794045,Random Forest,global
+0.704194,0.795511,Random Forest,global
+0.699779,0.794486,Random Forest,global
+0.695364,0.793451,Random Forest,global
+0.693157,0.794937,Random Forest,global
+0.690949,0.796438,Random Forest,global
+0.688742,0.797954,Random Forest,global
+0.688742,0.8,Random Forest,global
+0.688742,0.804124,Random Forest,global
+0.688742,0.80829,Random Forest,global
+0.686534,0.809896,Random Forest,global
+0.684327,0.811518,Random Forest,global
+0.684327,0.815789,Random Forest,global
+0.682119,0.81746,Random Forest,global
+0.679912,0.819149,Random Forest,global
+0.677704,0.818667,Random Forest,global
+0.675497,0.820375,Random Forest,global
+0.671082,0.819407,Random Forest,global
+0.666667,0.818428,Random Forest,global
+0.666667,0.822888,Random Forest,global
+0.664459,0.824658,Random Forest,global
+0.662252,0.826446,Random Forest,global
+0.660044,0.828255,Random Forest,global
+0.657837,0.827778,Random Forest,global
+0.655629,0.829609,Random Forest,global
+0.653422,0.831461,Random Forest,global
+0.653422,0.836158,Random Forest,global
+0.649007,0.835227,Random Forest,global
+0.649007,0.84,Random Forest,global
+0.646799,0.841954,Random Forest,global
+0.644592,0.843931,Random Forest,global
+0.640177,0.843023,Random Forest,global
+0.637969,0.842566,Random Forest,global
+0.633554,0.841642,Random Forest,global
+0.629139,0.840708,Random Forest,global
+0.624724,0.839763,Random Forest,global
+0.620309,0.838806,Random Forest,global
+0.615894,0.837838,Random Forest,global
+0.613687,0.839879,Random Forest,global
+0.611479,0.841945,Random Forest,global
+0.611479,0.844512,Random Forest,global
+0.609272,0.846626,Random Forest,global
+0.604857,0.845679,Random Forest,global
+0.602649,0.847826,Random Forest,global
+0.600442,0.85,Random Forest,global
+0.596026,0.849057,Random Forest,global
+0.593819,0.851266,Random Forest,global
+0.593819,0.856688,Random Forest,global
+0.593819,0.859425,Random Forest,global
+0.591611,0.861736,Random Forest,global
+0.589404,0.864078,Random Forest,global
+0.587196,0.86645,Random Forest,global
+0.582781,0.865574,Random Forest,global
+0.582781,0.871287,Random Forest,global
+0.580574,0.873754,Random Forest,global
+0.576159,0.87291,Random Forest,global
+0.573951,0.875421,Random Forest,global
+0.571744,0.875,Random Forest,global
+0.567329,0.87415,Random Forest,global
+0.562914,0.873288,Random Forest,global
+0.560706,0.875862,Random Forest,global
+0.558499,0.878472,Random Forest,global
+0.554084,0.877622,Random Forest,global
+0.551876,0.880282,Random Forest,global
+0.547461,0.879433,Random Forest,global
+0.547461,0.882562,Random Forest,global
+0.543046,0.88172,Random Forest,global
+0.540839,0.884477,Random Forest,global
+0.538631,0.887273,Random Forest,global
+0.534216,0.886447,Random Forest,global
+0.534216,0.892989,Random Forest,global
+0.532009,0.895911,Random Forest,global
+0.529801,0.898876,Random Forest,global
+0.527594,0.898496,Random Forest,global
+0.523179,0.897727,Random Forest,global
+0.518764,0.896947,Random Forest,global
+0.516556,0.9,Random Forest,global
+0.512141,0.899225,Random Forest,global
+0.509934,0.902344,Random Forest,global
+0.509934,0.909449,Random Forest,global
+0.505519,0.90873,Random Forest,global
+0.503311,0.912,Random Forest,global
+0.501104,0.911647,Random Forest,global
+0.498896,0.91498,Random Forest,global
+0.496689,0.918367,Random Forest,global
+0.494481,0.921811,Random Forest,global
+0.494481,0.929461,Random Forest,global
+0.490066,0.92887,Random Forest,global
+0.485651,0.92827,Random Forest,global
+0.481236,0.92766,Random Forest,global
+0.479029,0.92735,Random Forest,global
+0.476821,0.931034,Random Forest,global
+0.472406,0.930435,Random Forest,global
+0.470199,0.934211,Random Forest,global
+0.465784,0.933628,Random Forest,global
+0.461369,0.933036,Random Forest,global
+0.459161,0.936937,Random Forest,global
+0.454746,0.936364,Random Forest,global
+0.452539,0.936073,Random Forest,global
+0.448124,0.935484,Random Forest,global
+0.443709,0.934884,Random Forest,global
+0.443709,0.943662,Random Forest,global
+0.441501,0.947867,Random Forest,global
+0.437086,0.947368,Random Forest,global
+0.432671,0.94686,Random Forest,global
+0.428256,0.946341,Random Forest,global
+0.426049,0.946078,Random Forest,global
+0.423841,0.950495,Random Forest,global
+0.421634,0.955,Random Forest,global
+0.417219,0.954545,Random Forest,global
+0.415011,0.959184,Random Forest,global
+0.412804,0.963918,Random Forest,global
+0.410596,0.96875,Random Forest,global
+0.406181,0.968421,Random Forest,global
+0.401766,0.968085,Random Forest,global
+0.399558,0.967914,Random Forest,global
+0.397351,0.972973,Random Forest,global
+0.392936,0.972678,Random Forest,global
+0.388521,0.972376,Random Forest,global
+0.384106,0.972067,Random Forest,global
+0.379691,0.971751,Random Forest,global
+0.375276,0.971429,Random Forest,global
+0.370861,0.971098,Random Forest,global
+0.370861,0.976744,Random Forest,global
+0.366446,0.976471,Random Forest,global
+0.362031,0.97619,Random Forest,global
+0.357616,0.975904,Random Forest,global
+0.353201,0.97561,Random Forest,global
+0.348786,0.975309,Random Forest,global
+0.344371,0.975,Random Forest,global
+0.339956,0.974684,Random Forest,global
+0.337748,0.974522,Random Forest,global
+0.337748,0.987097,Random Forest,global
+0.335541,0.993464,Random Forest,global
+0.331126,0.993377,Random Forest,global
+0.328918,1.0,Random Forest,global
+0.324503,1.0,Random Forest,global
+0.320088,1.0,Random Forest,global
+0.315673,1.0,Random Forest,global
+0.311258,1.0,Random Forest,global
+0.309051,1.0,Random Forest,global
+0.304636,1.0,Random Forest,global
+0.300221,1.0,Random Forest,global
+0.295806,1.0,Random Forest,global
+0.291391,1.0,Random Forest,global
+0.286976,1.0,Random Forest,global
+0.282561,1.0,Random Forest,global
+0.278146,1.0,Random Forest,global
+0.275938,1.0,Random Forest,global
+0.271523,1.0,Random Forest,global
+0.267108,1.0,Random Forest,global
+0.262693,1.0,Random Forest,global
+0.258278,1.0,Random Forest,global
+0.253863,1.0,Random Forest,global
+0.249448,1.0,Random Forest,global
+0.245033,1.0,Random Forest,global
+0.242826,1.0,Random Forest,global
+0.238411,1.0,Random Forest,global
+0.233996,1.0,Random Forest,global
+0.229581,1.0,Random Forest,global
+0.225166,1.0,Random Forest,global
+0.220751,1.0,Random Forest,global
+0.216336,1.0,Random Forest,global
+0.211921,1.0,Random Forest,global
+0.207506,1.0,Random Forest,global
+0.205298,1.0,Random Forest,global
+0.200883,1.0,Random Forest,global
+0.196468,1.0,Random Forest,global
+0.192053,1.0,Random Forest,global
+0.187638,1.0,Random Forest,global
+0.183223,1.0,Random Forest,global
+0.178808,1.0,Random Forest,global
+0.174393,1.0,Random Forest,global
+0.172185,1.0,Random Forest,global
+0.16777,1.0,Random Forest,global
+0.163355,1.0,Random Forest,global
+0.15894,1.0,Random Forest,global
+0.154525,1.0,Random Forest,global
+0.15011,1.0,Random Forest,global
+0.145695,1.0,Random Forest,global
+0.14128,1.0,Random Forest,global
+0.139073,1.0,Random Forest,global
+0.134658,1.0,Random Forest,global
+0.130243,1.0,Random Forest,global
+0.125828,1.0,Random Forest,global
+0.121413,1.0,Random Forest,global
+0.116998,1.0,Random Forest,global
+0.112583,1.0,Random Forest,global
+0.108168,1.0,Random Forest,global
+0.103753,1.0,Random Forest,global
+0.101545,1.0,Random Forest,global
+0.09713,1.0,Random Forest,global
+0.092715,1.0,Random Forest,global
+0.0883,1.0,Random Forest,global
+0.083885,1.0,Random Forest,global
+0.07947,1.0,Random Forest,global
+0.075055,1.0,Random Forest,global
+0.07064,1.0,Random Forest,global
+0.068433,1.0,Random Forest,global
+0.064018,1.0,Random Forest,global
+0.059603,1.0,Random Forest,global
+0.055188,1.0,Random Forest,global
+0.050773,1.0,Random Forest,global
+0.046358,1.0,Random Forest,global
+0.041943,1.0,Random Forest,global
+0.037528,1.0,Random Forest,global
+0.03532,1.0,Random Forest,global
+0.030905,1.0,Random Forest,global
+0.02649,1.0,Random Forest,global
+0.022075,1.0,Random Forest,global
+0.01766,1.0,Random Forest,global
+0.013245,1.0,Random Forest,global
+0.00883,1.0,Random Forest,global
+0.004415,1.0,Random Forest,global
+0.0,1.0,Random Forest,global
+1.0,0.604,XGBoost,global
+1.0,0.604806,XGBoost,global
+1.0,0.606426,XGBoost,global
+1.0,0.608054,XGBoost,global
+1.0,0.60969,XGBoost,global
+1.0,0.611336,XGBoost,global
+1.0,0.612991,XGBoost,global
+1.0,0.614654,XGBoost,global
+0.997792,0.614966,XGBoost,global
+0.997792,0.615804,XGBoost,global
+0.997792,0.617486,XGBoost,global
+0.995585,0.617808,XGBoost,global
+0.993377,0.618132,XGBoost,global
+0.99117,0.618457,XGBoost,global
+0.99117,0.620166,XGBoost,global
+0.99117,0.621884,XGBoost,global
+0.99117,0.623611,XGBoost,global
+0.99117,0.624478,XGBoost,global
+0.99117,0.62622,XGBoost,global
+0.99117,0.627972,XGBoost,global
+0.986755,0.626928,XGBoost,global
+0.984547,0.627286,XGBoost,global
+0.984547,0.629055,XGBoost,global
+0.984547,0.630835,XGBoost,global
+0.98234,0.631206,XGBoost,global
+0.980132,0.630682,XGBoost,global
+0.980132,0.632479,XGBoost,global
+0.980132,0.634286,XGBoost,global
+0.980132,0.636103,XGBoost,global
+0.980132,0.637931,XGBoost,global
+0.975717,0.636888,XGBoost,global
+0.975717,0.638728,XGBoost,global
+0.971302,0.637681,XGBoost,global
+0.971302,0.638607,XGBoost,global
+0.971302,0.640466,XGBoost,global
+0.969095,0.640876,XGBoost,global
+0.969095,0.642753,XGBoost,global
+0.969095,0.64464,XGBoost,global
+0.966887,0.645066,XGBoost,global
+0.966887,0.646972,XGBoost,global
+0.966887,0.648889,XGBoost,global
+0.966887,0.649852,XGBoost,global
+0.966887,0.651786,XGBoost,global
+0.966887,0.653731,XGBoost,global
+0.96468,0.654192,XGBoost,global
+0.96468,0.656156,XGBoost,global
+0.962472,0.656627,XGBoost,global
+0.962472,0.65861,XGBoost,global
+0.962472,0.660606,XGBoost,global
+0.962472,0.661608,XGBoost,global
+0.962472,0.663623,XGBoost,global
+0.960265,0.664122,XGBoost,global
+0.958057,0.664625,XGBoost,global
+0.958057,0.666667,XGBoost,global
+0.958057,0.668721,XGBoost,global
+0.958057,0.670788,XGBoost,global
+0.95585,0.671318,XGBoost,global
+0.953642,0.671851,XGBoost,global
+0.951435,0.67134,XGBoost,global
+0.94702,0.670312,XGBoost,global
+0.94702,0.672414,XGBoost,global
+0.944812,0.672956,XGBoost,global
+0.942605,0.673502,XGBoost,global
+0.942605,0.675633,XGBoost,global
+0.940397,0.67619,XGBoost,global
+0.940397,0.678344,XGBoost,global
+0.940397,0.679426,XGBoost,global
+0.940397,0.6816,XGBoost,global
+0.935982,0.680578,XGBoost,global
+0.935982,0.68277,XGBoost,global
+0.935982,0.684976,XGBoost,global
+0.935982,0.687196,XGBoost,global
+0.931567,0.686179,XGBoost,global
+0.931567,0.688418,XGBoost,global
+0.931567,0.689542,XGBoost,global
+0.931567,0.691803,XGBoost,global
+0.931567,0.694079,XGBoost,global
+0.92936,0.694719,XGBoost,global
+0.927152,0.695364,XGBoost,global
+0.927152,0.697674,XGBoost,global
+0.927152,0.7,XGBoost,global
+0.922737,0.698997,XGBoost,global
+0.92053,0.698492,XGBoost,global
+0.916115,0.697479,XGBoost,global
+0.916115,0.699831,XGBoost,global
+0.913907,0.700508,XGBoost,global
+0.9117,0.701188,XGBoost,global
+0.907285,0.70017,XGBoost,global
+0.905077,0.700855,XGBoost,global
+0.900662,0.699828,XGBoost,global
+0.900662,0.701031,XGBoost,global
+0.898455,0.701724,XGBoost,global
+0.89404,0.700692,XGBoost,global
+0.891832,0.701389,XGBoost,global
+0.889625,0.702091,XGBoost,global
+0.889625,0.704545,XGBoost,global
+0.88521,0.703509,XGBoost,global
+0.883002,0.704225,XGBoost,global
+0.880795,0.703704,XGBoost,global
+0.878587,0.704425,XGBoost,global
+0.87638,0.705151,XGBoost,global
+0.871965,0.7041,XGBoost,global
+0.871965,0.706619,XGBoost,global
+0.869757,0.707361,XGBoost,global
+0.86755,0.708108,XGBoost,global
+0.86755,0.710669,XGBoost,global
+0.865342,0.710145,XGBoost,global
+0.865342,0.712727,XGBoost,global
+0.860927,0.711679,XGBoost,global
+0.85872,0.712454,XGBoost,global
+0.856512,0.713235,XGBoost,global
+0.852097,0.712177,XGBoost,global
+0.84989,0.712963,XGBoost,global
+0.847682,0.713755,XGBoost,global
+0.847682,0.716418,XGBoost,global
+0.847682,0.717757,XGBoost,global
+0.847682,0.72045,XGBoost,global
+0.847682,0.723164,XGBoost,global
+0.847682,0.725898,XGBoost,global
+0.847682,0.728653,XGBoost,global
+0.847682,0.731429,XGBoost,global
+0.843267,0.730402,XGBoost,global
+0.84106,0.731286,XGBoost,global
+0.84106,0.732692,XGBoost,global
+0.836645,0.73166,XGBoost,global
+0.834437,0.732558,XGBoost,global
+0.834437,0.735409,XGBoost,global
+0.83223,0.736328,XGBoost,global
+0.83223,0.739216,XGBoost,global
+0.830022,0.740157,XGBoost,global
+0.830022,0.743083,XGBoost,global
+0.827815,0.742574,XGBoost,global
+0.825607,0.743539,XGBoost,global
+0.821192,0.742515,XGBoost,global
+0.816777,0.741483,XGBoost,global
+0.81457,0.742455,XGBoost,global
+0.81457,0.745455,XGBoost,global
+0.812362,0.74645,XGBoost,global
+0.812362,0.749491,XGBoost,global
+0.810155,0.74898,XGBoost,global
+0.807947,0.75,XGBoost,global
+0.80574,0.751029,XGBoost,global
+0.803532,0.752066,XGBoost,global
+0.799117,0.751037,XGBoost,global
+0.794702,0.75,XGBoost,global
+0.790287,0.748954,XGBoost,global
+0.788079,0.75,XGBoost,global
+0.785872,0.749474,XGBoost,global
+0.783664,0.750529,XGBoost,global
+0.781457,0.751592,XGBoost,global
+0.777042,0.750533,XGBoost,global
+0.772627,0.749465,XGBoost,global
+0.768212,0.748387,XGBoost,global
+0.768212,0.75162,XGBoost,global
+0.768212,0.754881,XGBoost,global
+0.768212,0.756522,XGBoost,global
+0.766004,0.757642,XGBoost,global
+0.763797,0.758772,XGBoost,global
+0.761589,0.759912,XGBoost,global
+0.757174,0.75885,XGBoost,global
+0.752759,0.757778,XGBoost,global
+0.748344,0.756696,XGBoost,global
+0.746137,0.757848,XGBoost,global
+0.746137,0.759551,XGBoost,global
+0.743929,0.760722,XGBoost,global
+0.743929,0.764172,XGBoost,global
+0.739514,0.763098,XGBoost,global
+0.739514,0.76659,XGBoost,global
+0.737307,0.767816,XGBoost,global
+0.732892,0.766744,XGBoost,global
+0.728477,0.765661,XGBoost,global
+0.726269,0.7669,XGBoost,global
+0.726269,0.768692,XGBoost,global
+0.724062,0.769953,XGBoost,global
+0.721854,0.771226,XGBoost,global
+0.719647,0.772512,XGBoost,global
+0.719647,0.77619,XGBoost,global
+0.717439,0.777512,XGBoost,global
+0.715232,0.778846,XGBoost,global
+0.713024,0.780193,XGBoost,global
+0.713024,0.782082,XGBoost,global
+0.708609,0.781022,XGBoost,global
+0.708609,0.784841,XGBoost,global
+0.704194,0.783784,XGBoost,global
+0.699779,0.782716,XGBoost,global
+0.699779,0.7866,XGBoost,global
+0.697572,0.78803,XGBoost,global
+0.695364,0.789474,XGBoost,global
+0.693157,0.788945,XGBoost,global
+0.690949,0.790404,XGBoost,global
+0.686534,0.78934,XGBoost,global
+0.684327,0.790816,XGBoost,global
+0.679912,0.789744,XGBoost,global
+0.677704,0.791237,XGBoost,global
+0.675497,0.792746,XGBoost,global
+0.671082,0.791667,XGBoost,global
+0.668874,0.791123,XGBoost,global
+0.664459,0.790026,XGBoost,global
+0.660044,0.788918,XGBoost,global
+0.660044,0.793103,XGBoost,global
+0.657837,0.794667,XGBoost,global
+0.655629,0.796247,XGBoost,global
+0.651214,0.795148,XGBoost,global
+0.649007,0.796748,XGBoost,global
+0.646799,0.796196,XGBoost,global
+0.644592,0.797814,XGBoost,global
+0.642384,0.799451,XGBoost,global
+0.640177,0.801105,XGBoost,global
+0.637969,0.802778,XGBoost,global
+0.635762,0.804469,XGBoost,global
+0.633554,0.80618,XGBoost,global
+0.631347,0.80791,XGBoost,global
+0.631347,0.810198,XGBoost,global
+0.629139,0.811966,XGBoost,global
+0.624724,0.810888,XGBoost,global
+0.624724,0.815562,XGBoost,global
+0.620309,0.814493,XGBoost,global
+0.620309,0.819242,XGBoost,global
+0.615894,0.818182,XGBoost,global
+0.611479,0.817109,XGBoost,global
+0.609272,0.816568,XGBoost,global
+0.609272,0.821429,XGBoost,global
+0.607064,0.823353,XGBoost,global
+0.604857,0.825301,XGBoost,global
+0.600442,0.824242,XGBoost,global
+0.598234,0.82622,XGBoost,global
+0.596026,0.828221,XGBoost,global
+0.591611,0.82716,XGBoost,global
+0.591611,0.832298,XGBoost,global
+0.589404,0.831776,XGBoost,global
+0.587196,0.833856,XGBoost,global
+0.584989,0.835962,XGBoost,global
+0.580574,0.834921,XGBoost,global
+0.578366,0.837061,XGBoost,global
+0.573951,0.836013,XGBoost,global
+0.571744,0.838188,XGBoost,global
+0.567329,0.837134,XGBoost,global
+0.565121,0.836601,XGBoost,global
+0.562914,0.838816,XGBoost,global
+0.558499,0.837748,XGBoost,global
+0.556291,0.84,XGBoost,global
+0.556291,0.845638,XGBoost,global
+0.556291,0.851351,XGBoost,global
+0.556291,0.857143,XGBoost,global
+0.551876,0.856164,XGBoost,global
+0.551876,0.859107,XGBoost,global
+0.549669,0.861592,XGBoost,global
+0.545254,0.860627,XGBoost,global
+0.543046,0.863158,XGBoost,global
+0.540839,0.865724,XGBoost,global
+0.536424,0.864769,XGBoost,global
+0.532009,0.863799,XGBoost,global
+0.529801,0.866426,XGBoost,global
+0.529801,0.869565,XGBoost,global
+0.525386,0.868613,XGBoost,global
+0.525386,0.875,XGBoost,global
+0.520971,0.874074,XGBoost,global
+0.520971,0.880597,XGBoost,global
+0.516556,0.879699,XGBoost,global
+0.514349,0.882576,XGBoost,global
+0.514349,0.889313,XGBoost,global
+0.514349,0.89272,XGBoost,global
+0.509934,0.891892,XGBoost,global
+0.509934,0.898833,XGBoost,global
+0.509934,0.905882,XGBoost,global
+0.505519,0.905138,XGBoost,global
+0.501104,0.904382,XGBoost,global
+0.498896,0.907631,XGBoost,global
+0.494481,0.906883,XGBoost,global
+0.494481,0.910569,XGBoost,global
+0.494481,0.918033,XGBoost,global
+0.494481,0.92562,XGBoost,global
+0.490066,0.925,XGBoost,global
+0.487859,0.928571,XGBoost,global
+0.485651,0.932203,XGBoost,global
+0.483444,0.935897,XGBoost,global
+0.479029,0.935345,XGBoost,global
+0.479029,0.939394,XGBoost,global
+0.476821,0.943231,XGBoost,global
+0.472406,0.942731,XGBoost,global
+0.472406,0.951111,XGBoost,global
+0.467991,0.950673,XGBoost,global
+0.465784,0.954751,XGBoost,global
+0.461369,0.954338,XGBoost,global
+0.456954,0.953917,XGBoost,global
+0.454746,0.95814,XGBoost,global
+0.452539,0.957944,XGBoost,global
+0.450331,0.962264,XGBoost,global
+0.445916,0.961905,XGBoost,global
+0.441501,0.961538,XGBoost,global
+0.437086,0.961165,XGBoost,global
+0.434879,0.965686,XGBoost,global
+0.430464,0.965347,XGBoost,global
+0.426049,0.965,XGBoost,global
+0.426049,0.969849,XGBoost,global
+0.421634,0.969543,XGBoost,global
+0.419426,0.974359,XGBoost,global
+0.415011,0.974093,XGBoost,global
+0.410596,0.973822,XGBoost,global
+0.406181,0.973545,XGBoost,global
+0.401766,0.973262,XGBoost,global
+0.397351,0.972973,XGBoost,global
+0.397351,0.978261,XGBoost,global
+0.397351,0.989011,XGBoost,global
+0.392936,0.988889,XGBoost,global
+0.388521,0.988764,XGBoost,global
+0.386313,0.994318,XGBoost,global
+0.381898,0.994253,XGBoost,global
+0.377483,0.994186,XGBoost,global
+0.373068,0.994118,XGBoost,global
+0.370861,0.994083,XGBoost,global
+0.366446,0.994012,XGBoost,global
+0.362031,0.993939,XGBoost,global
+0.357616,0.993865,XGBoost,global
+0.355408,1.0,XGBoost,global
+0.350993,1.0,XGBoost,global
+0.346578,1.0,XGBoost,global
+0.342163,1.0,XGBoost,global
+0.339956,1.0,XGBoost,global
+0.335541,1.0,XGBoost,global
+0.331126,1.0,XGBoost,global
+0.326711,1.0,XGBoost,global
+0.322296,1.0,XGBoost,global
+0.317881,1.0,XGBoost,global
+0.313466,1.0,XGBoost,global
+0.309051,1.0,XGBoost,global
+0.306843,1.0,XGBoost,global
+0.302428,1.0,XGBoost,global
+0.298013,1.0,XGBoost,global
+0.293598,1.0,XGBoost,global
+0.289183,1.0,XGBoost,global
+0.284768,1.0,XGBoost,global
+0.280353,1.0,XGBoost,global
+0.275938,1.0,XGBoost,global
+0.273731,1.0,XGBoost,global
+0.269316,1.0,XGBoost,global
+0.264901,1.0,XGBoost,global
+0.260486,1.0,XGBoost,global
+0.256071,1.0,XGBoost,global
+0.251656,1.0,XGBoost,global
+0.247241,1.0,XGBoost,global
+0.242826,1.0,XGBoost,global
+0.238411,1.0,XGBoost,global
+0.236203,1.0,XGBoost,global
+0.231788,1.0,XGBoost,global
+0.227373,1.0,XGBoost,global
+0.222958,1.0,XGBoost,global
+0.218543,1.0,XGBoost,global
+0.214128,1.0,XGBoost,global
+0.209713,1.0,XGBoost,global
+0.205298,1.0,XGBoost,global
+0.203091,1.0,XGBoost,global
+0.198675,1.0,XGBoost,global
+0.19426,1.0,XGBoost,global
+0.189845,1.0,XGBoost,global
+0.18543,1.0,XGBoost,global
+0.178808,1.0,XGBoost,global
+0.174393,1.0,XGBoost,global
+0.169978,1.0,XGBoost,global
+0.16777,1.0,XGBoost,global
+0.163355,1.0,XGBoost,global
+0.15894,1.0,XGBoost,global
+0.154525,1.0,XGBoost,global
+0.15011,1.0,XGBoost,global
+0.145695,1.0,XGBoost,global
+0.14128,1.0,XGBoost,global
+0.136865,1.0,XGBoost,global
+0.134658,1.0,XGBoost,global
+0.130243,1.0,XGBoost,global
+0.125828,1.0,XGBoost,global
+0.121413,1.0,XGBoost,global
+0.116998,1.0,XGBoost,global
+0.112583,1.0,XGBoost,global
+0.108168,1.0,XGBoost,global
+0.103753,1.0,XGBoost,global
+0.101545,1.0,XGBoost,global
+0.09713,1.0,XGBoost,global
+0.092715,1.0,XGBoost,global
+0.0883,1.0,XGBoost,global
+0.083885,1.0,XGBoost,global
+0.07947,1.0,XGBoost,global
+0.075055,1.0,XGBoost,global
+0.07064,1.0,XGBoost,global
+0.068433,1.0,XGBoost,global
+0.064018,1.0,XGBoost,global
+0.059603,1.0,XGBoost,global
+0.055188,1.0,XGBoost,global
+0.050773,1.0,XGBoost,global
+0.046358,1.0,XGBoost,global
+0.041943,1.0,XGBoost,global
+0.037528,1.0,XGBoost,global
+0.03532,1.0,XGBoost,global
+0.030905,1.0,XGBoost,global
+0.02649,1.0,XGBoost,global
+0.022075,1.0,XGBoost,global
+0.01766,1.0,XGBoost,global
+0.013245,1.0,XGBoost,global
+0.00883,1.0,XGBoost,global
+0.004415,1.0,XGBoost,global
+0.0,1.0,XGBoost,global
+1.0,0.576805,Logistic Regression,dataco
+0.998671,0.577477,Logistic Regression,dataco
+0.99701,0.57796,Logistic Regression,dataco
+0.995482,0.578545,Logistic Regression,dataco
+0.993821,0.579033,Logistic Regression,dataco
+0.99196,0.579407,Logistic Regression,dataco
+0.990233,0.579883,Logistic Regression,dataco
+0.988904,0.580573,Logistic Regression,dataco
+0.986844,0.58086,Logistic Regression,dataco
+0.985316,0.581438,Logistic Regression,dataco
+0.983588,0.581902,Logistic Regression,dataco
+0.98206,0.582509,Logistic Regression,dataco
+0.980199,0.582899,Logistic Regression,dataco
+0.978605,0.583472,Logistic Regression,dataco
+0.977143,0.584105,Logistic Regression,dataco
+0.975282,0.584501,Logistic Regression,dataco
+0.973422,0.584924,Logistic Regression,dataco
+0.971894,0.585525,Logistic Regression,dataco
+0.970166,0.586033,Logistic Regression,dataco
+0.968837,0.586761,Logistic Regression,dataco
+0.967043,0.58721,Logistic Regression,dataco
+0.965581,0.587888,Logistic Regression,dataco
+0.963654,0.588262,Logistic Regression,dataco
+0.961927,0.588783,Logistic Regression,dataco
+0.959801,0.589039,Logistic Regression,dataco
+0.958339,0.589705,Logistic Regression,dataco
+0.956346,0.590071,Logistic Regression,dataco
+0.954618,0.590578,Logistic Regression,dataco
+0.952691,0.59099,Logistic Regression,dataco
+0.951163,0.591627,Logistic Regression,dataco
+0.949236,0.592019,Logistic Regression,dataco
+0.947575,0.592603,Logistic Regression,dataco
+0.945316,0.592792,Logistic Regression,dataco
+0.944053,0.593608,Logistic Regression,dataco
+0.942658,0.594369,Logistic Regression,dataco
+0.94093,0.5949,Logistic Regression,dataco
+0.939269,0.595501,Logistic Regression,dataco
+0.937741,0.596164,Logistic Regression,dataco
+0.936412,0.596959,Logistic Regression,dataco
+0.935083,0.597783,Logistic Regression,dataco
+0.933688,0.598543,Logistic Regression,dataco
+0.932027,0.599163,Logistic Regression,dataco
+0.930166,0.599632,Logistic Regression,dataco
+0.928571,0.600275,Logistic Regression,dataco
+0.926179,0.600431,Logistic Regression,dataco
+0.92505,0.601382,Logistic Regression,dataco
+0.923322,0.601975,Logistic Regression,dataco
+0.921528,0.602502,Logistic Regression,dataco
+0.919867,0.603119,Logistic Regression,dataco
+0.918206,0.603766,Logistic Regression,dataco
+0.916678,0.604478,Logistic Regression,dataco
+0.914618,0.604869,Logistic Regression,dataco
+0.913023,0.605544,Logistic Regression,dataco
+0.911229,0.60609,Logistic Regression,dataco
+0.909568,0.606755,Logistic Regression,dataco
+0.908106,0.60753,Logistic Regression,dataco
+0.90691,0.608515,Logistic Regression,dataco
+0.904784,0.608853,Logistic Regression,dataco
+0.902791,0.609283,Logistic Regression,dataco
+0.901528,0.610237,Logistic Regression,dataco
+0.900066,0.611033,Logistic Regression,dataco
+0.898073,0.611501,Logistic Regression,dataco
+0.896279,0.612079,Logistic Regression,dataco
+0.894817,0.612889,Logistic Regression,dataco
+0.893023,0.613503,Logistic Regression,dataco
+0.891229,0.614092,Logistic Regression,dataco
+0.889635,0.614823,Logistic Regression,dataco
+0.888173,0.615679,Logistic Regression,dataco
+0.886512,0.616373,Logistic Regression,dataco
+0.884784,0.617053,Logistic Regression,dataco
+0.883389,0.617941,Logistic Regression,dataco
+0.881595,0.618555,Logistic Regression,dataco
+0.879402,0.618921,Logistic Regression,dataco
+0.87794,0.619776,Logistic Regression,dataco
+0.876346,0.620571,Logistic Regression,dataco
+0.874352,0.621059,Logistic Regression,dataco
+0.872625,0.621739,Logistic Regression,dataco
+0.870963,0.622501,Logistic Regression,dataco
+0.868904,0.622952,Logistic Regression,dataco
+0.867243,0.623722,Logistic Regression,dataco
+0.865449,0.624371,Logistic Regression,dataco
+0.863987,0.625264,Logistic Regression,dataco
+0.862259,0.626001,Logistic Regression,dataco
+0.860864,0.626954,Logistic Regression,dataco
+0.859203,0.627749,Logistic Regression,dataco
+0.857874,0.628762,Logistic Regression,dataco
+0.856279,0.629586,Logistic Regression,dataco
+0.854153,0.630054,Logistic Regression,dataco
+0.852359,0.63074,Logistic Regression,dataco
+0.850631,0.631511,Logistic Regression,dataco
+0.849037,0.632355,Logistic Regression,dataco
+0.847708,0.633403,Logistic Regression,dataco
+0.845914,0.63414,Logistic Regression,dataco
+0.844186,0.634901,Logistic Regression,dataco
+0.842392,0.635616,Logistic Regression,dataco
+0.840864,0.636569,Logistic Regression,dataco
+0.838738,0.637043,Logistic Regression,dataco
+0.837276,0.638058,Logistic Regression,dataco
+0.835349,0.638691,Logistic Regression,dataco
+0.833821,0.639635,Logistic Regression,dataco
+0.832359,0.640669,Logistic Regression,dataco
+0.830698,0.641523,Logistic Regression,dataco
+0.828771,0.64221,Logistic Regression,dataco
+0.82691,0.64292,Logistic Regression,dataco
+0.824983,0.643583,Logistic Regression,dataco
+0.823654,0.644752,Logistic Regression,dataco
+0.821794,0.645478,Logistic Regression,dataco
+0.82,0.646295,Logistic Regression,dataco
+0.818206,0.647084,Logistic Regression,dataco
+0.816346,0.647825,Logistic Regression,dataco
+0.81495,0.648976,Logistic Regression,dataco
+0.813355,0.649942,Logistic Regression,dataco
+0.811894,0.651055,Logistic Regression,dataco
+0.8101,0.651874,Logistic Regression,dataco
+0.808306,0.652699,Logistic Regression,dataco
+0.806844,0.653834,Logistic Regression,dataco
+0.804983,0.654617,Logistic Regression,dataco
+0.803256,0.65555,Logistic Regression,dataco
+0.801395,0.656345,Logistic Regression,dataco
+0.799867,0.657419,Logistic Regression,dataco
+0.79814,0.658372,Logistic Regression,dataco
+0.796678,0.659516,Logistic Regression,dataco
+0.794684,0.660263,Logistic Regression,dataco
+0.792824,0.661089,Logistic Regression,dataco
+0.791495,0.662367,Logistic Regression,dataco
+0.789369,0.66302,Logistic Regression,dataco
+0.787575,0.663922,Logistic Regression,dataco
+0.785781,0.66483,Logistic Regression,dataco
+0.784784,0.66646,Logistic Regression,dataco
+0.783056,0.667441,Logistic Regression,dataco
+0.781528,0.668637,Logistic Regression,dataco
+0.780066,0.669862,Logistic Regression,dataco
+0.778007,0.67058,Logistic Regression,dataco
+0.775748,0.67117,Logistic Regression,dataco
+0.774219,0.67236,Logistic Regression,dataco
+0.772824,0.673714,Logistic Regression,dataco
+0.771362,0.674981,Logistic Regression,dataco
+0.769767,0.676141,Logistic Regression,dataco
+0.768239,0.677408,Logistic Regression,dataco
+0.766445,0.67841,Logistic Regression,dataco
+0.764585,0.6794,Logistic Regression,dataco
+0.762791,0.680417,Logistic Regression,dataco
+0.761395,0.681799,Logistic Regression,dataco
+0.760266,0.683472,Logistic Regression,dataco
+0.758738,0.684757,Logistic Regression,dataco
+0.757342,0.686213,Logistic Regression,dataco
+0.755748,0.687458,Logistic Regression,dataco
+0.754286,0.688835,Logistic Regression,dataco
+0.752359,0.689838,Logistic Regression,dataco
+0.750365,0.690746,Logistic Regression,dataco
+0.748904,0.692194,Logistic Regression,dataco
+0.747243,0.693427,Logistic Regression,dataco
+0.745449,0.694546,Logistic Regression,dataco
+0.743854,0.695904,Logistic Regression,dataco
+0.741728,0.696729,Logistic Regression,dataco
+0.739934,0.697876,Logistic Regression,dataco
+0.738472,0.69939,Logistic Regression,dataco
+0.736877,0.700746,Logistic Regression,dataco
+0.735216,0.702094,Logistic Regression,dataco
+0.733821,0.703664,Logistic Regression,dataco
+0.732292,0.705118,Logistic Regression,dataco
+0.730565,0.706438,Logistic Regression,dataco
+0.729037,0.707917,Logistic Regression,dataco
+0.72691,0.708871,Logistic Regression,dataco
+0.725116,0.710112,Logistic Regression,dataco
+0.723389,0.711429,Logistic Regression,dataco
+0.721661,0.712804,Logistic Regression,dataco
+0.72,0.71421,Logistic Regression,dataco
+0.718538,0.715874,Logistic Regression,dataco
+0.716611,0.71704,Logistic Regression,dataco
+0.715017,0.71855,Logistic Regression,dataco
+0.713355,0.720054,Logistic Regression,dataco
+0.711429,0.721253,Logistic Regression,dataco
+0.709502,0.722512,Logistic Regression,dataco
+0.707841,0.724004,Logistic Regression,dataco
+0.706113,0.725442,Logistic Regression,dataco
+0.704784,0.727354,Logistic Regression,dataco
+0.703588,0.72937,Logistic Regression,dataco
+0.701528,0.730556,Logistic Regression,dataco
+0.699734,0.73198,Logistic Regression,dataco
+0.697674,0.733138,Logistic Regression,dataco
+0.695947,0.734708,Logistic Regression,dataco
+0.69402,0.73603,Logistic Regression,dataco
+0.692492,0.737841,Logistic Regression,dataco
+0.69103,0.739687,Logistic Regression,dataco
+0.689369,0.741336,Logistic Regression,dataco
+0.687508,0.742839,Logistic Regression,dataco
+0.685116,0.743725,Logistic Regression,dataco
+0.683256,0.745199,Logistic Regression,dataco
+0.681595,0.74696,Logistic Regression,dataco
+0.680133,0.748903,Logistic Regression,dataco
+0.678605,0.750845,Logistic Regression,dataco
+0.676877,0.75253,Logistic Regression,dataco
+0.675548,0.754676,Logistic Regression,dataco
+0.673887,0.756527,Logistic Regression,dataco
+0.67289,0.759089,Logistic Regression,dataco
+0.671495,0.761281,Logistic Regression,dataco
+0.669967,0.763285,Logistic Regression,dataco
+0.668505,0.765386,Logistic Regression,dataco
+0.666512,0.766955,Logistic Regression,dataco
+0.664585,0.768557,Logistic Regression,dataco
+0.662924,0.770544,Logistic Regression,dataco
+0.661462,0.772724,Logistic Regression,dataco
+0.659402,0.774224,Logistic Regression,dataco
+0.657807,0.776349,Logistic Regression,dataco
+0.655681,0.777804,Logistic Regression,dataco
+0.653621,0.779415,Logistic Regression,dataco
+0.651761,0.78122,Logistic Regression,dataco
+0.6499,0.783044,Logistic Regression,dataco
+0.648106,0.78503,Logistic Regression,dataco
+0.646113,0.786731,Logistic Regression,dataco
+0.644718,0.789247,Logistic Regression,dataco
+0.642724,0.790989,Logistic Regression,dataco
+0.641329,0.793489,Logistic Regression,dataco
+0.639601,0.795669,Logistic Regression,dataco
+0.637874,0.797806,Logistic Regression,dataco
+0.635947,0.799716,Logistic Regression,dataco
+0.634618,0.80247,Logistic Regression,dataco
+0.63289,0.80468,Logistic Regression,dataco
+0.631429,0.807323,Logistic Regression,dataco
+0.6299,0.809841,Logistic Regression,dataco
+0.628239,0.812215,Logistic Regression,dataco
+0.626379,0.814428,Logistic Regression,dataco
+0.624518,0.816594,Logistic Regression,dataco
+0.622791,0.819032,Logistic Regression,dataco
+0.620598,0.82081,Logistic Regression,dataco
+0.618538,0.822786,Logistic Regression,dataco
+0.616877,0.825391,Logistic Regression,dataco
+0.614884,0.827506,Logistic Regression,dataco
+0.613156,0.83008,Logistic Regression,dataco
+0.611628,0.832881,Logistic Regression,dataco
+0.610033,0.835624,Logistic Regression,dataco
+0.608372,0.838385,Logistic Regression,dataco
+0.606777,0.841194,Logistic Regression,dataco
+0.605249,0.844208,Logistic Regression,dataco
+0.603322,0.84662,Logistic Regression,dataco
+0.601395,0.849062,Logistic Regression,dataco
+0.599601,0.851803,Logistic Regression,dataco
+0.597475,0.854022,Logistic Regression,dataco
+0.595615,0.856733,Logistic Regression,dataco
+0.593688,0.8593,Logistic Regression,dataco
+0.591761,0.861899,Logistic Regression,dataco
+0.5901,0.865004,Logistic Regression,dataco
+0.587973,0.867379,Logistic Regression,dataco
+0.585781,0.869771,Logistic Regression,dataco
+0.583987,0.872704,Logistic Regression,dataco
+0.581528,0.874675,Logistic Regression,dataco
+0.579601,0.877565,Logistic Regression,dataco
+0.577342,0.879899,Logistic Regression,dataco
+0.575216,0.882467,Logistic Regression,dataco
+0.57309,0.88516,Logistic Regression,dataco
+0.570299,0.886765,Logistic Regression,dataco
+0.567575,0.888588,Logistic Regression,dataco
+0.564452,0.889715,Logistic Regression,dataco
+0.56093,0.890225,Logistic Regression,dataco
+0.556944,0.890092,Logistic Regression,dataco
+0.552757,0.889542,Logistic Regression,dataco
+0.548571,0.88908,Logistic Regression,dataco
+0.544452,0.888624,Logistic Regression,dataco
+0.540399,0.88827,Logistic Regression,dataco
+0.536678,0.888559,Logistic Regression,dataco
+0.53309,0.888975,Logistic Regression,dataco
+0.529568,0.889608,Logistic Regression,dataco
+0.526113,0.890263,Logistic Regression,dataco
+0.522392,0.890475,Logistic Regression,dataco
+0.518472,0.890448,Logistic Regression,dataco
+0.515083,0.891239,Logistic Regression,dataco
+0.511495,0.891798,Logistic Regression,dataco
+0.508372,0.893078,Logistic Regression,dataco
+0.50485,0.893672,Logistic Regression,dataco
+0.50113,0.894026,Logistic Regression,dataco
+0.497475,0.894397,Logistic Regression,dataco
+0.494219,0.895605,Logistic Regression,dataco
+0.490831,0.896481,Logistic Regression,dataco
+0.487176,0.896881,Logistic Regression,dataco
+0.483588,0.897521,Logistic Regression,dataco
+0.480266,0.898558,Logistic Regression,dataco
+0.477076,0.899862,Logistic Regression,dataco
+0.473223,0.900038,Logistic Regression,dataco
+0.469635,0.900612,Logistic Regression,dataco
+0.46598,0.901182,Logistic Regression,dataco
+0.462791,0.902553,Logistic Regression,dataco
+0.459269,0.903293,Logistic Regression,dataco
+0.455748,0.904166,Logistic Regression,dataco
+0.452027,0.904534,Logistic Regression,dataco
+0.447973,0.904359,Logistic Regression,dataco
+0.444186,0.904601,Logistic Regression,dataco
+0.440465,0.904983,Logistic Regression,dataco
+0.437076,0.906185,Logistic Regression,dataco
+0.433555,0.907006,Logistic Regression,dataco
+0.429967,0.907828,Logistic Regression,dataco
+0.426379,0.908537,Logistic Regression,dataco
+0.422857,0.909403,Logistic Regression,dataco
+0.419468,0.910704,Logistic Regression,dataco
+0.415748,0.911169,Logistic Regression,dataco
+0.412492,0.912807,Logistic Regression,dataco
+0.40897,0.913747,Logistic Regression,dataco
+0.405382,0.914556,Logistic Regression,dataco
+0.401794,0.915519,Logistic Regression,dataco
+0.398405,0.91682,Logistic Regression,dataco
+0.394817,0.917825,Logistic Regression,dataco
+0.391362,0.91902,Logistic Regression,dataco
+0.38804,0.920555,Logistic Regression,dataco
+0.384585,0.92195,Logistic Regression,dataco
+0.38093,0.922743,Logistic Regression,dataco
+0.377674,0.924679,Logistic Regression,dataco
+0.374286,0.926176,Logistic Regression,dataco
+0.370565,0.926874,Logistic Regression,dataco
+0.367309,0.92892,Logistic Regression,dataco
+0.36392,0.930513,Logistic Regression,dataco
+0.360997,0.933345,Logistic Regression,dataco
+0.357674,0.935361,Logistic Regression,dataco
+0.355083,0.939192,Logistic Regression,dataco
+0.351694,0.941145,Logistic Regression,dataco
+0.348106,0.942436,Logistic Regression,dataco
+0.344983,0.945031,Logistic Regression,dataco
+0.341993,0.948231,Logistic Regression,dataco
+0.33887,0.95096,Logistic Regression,dataco
+0.335415,0.952992,Logistic Regression,dataco
+0.332093,0.955275,Logistic Regression,dataco
+0.328771,0.957616,Logistic Regression,dataco
+0.325116,0.959224,Logistic Regression,dataco
+0.321528,0.960882,Logistic Regression,dataco
+0.317674,0.961972,Logistic Regression,dataco
+0.314153,0.963914,Logistic Regression,dataco
+0.310365,0.965083,Logistic Regression,dataco
+0.306777,0.967114,Logistic Regression,dataco
+0.303123,0.968783,Logistic Regression,dataco
+0.299601,0.971139,Logistic Regression,dataco
+0.296013,0.973132,Logistic Regression,dataco
+0.292492,0.975404,Logistic Regression,dataco
+0.289037,0.978188,Logistic Regression,dataco
+0.285449,0.980374,Logistic Regression,dataco
+0.282458,0.98494,Logistic Regression,dataco
+0.279468,0.989414,Logistic Regression,dataco
+0.276146,0.992833,Logistic Regression,dataco
+0.272558,0.995631,Logistic Regression,dataco
+0.268771,0.997534,Logistic Regression,dataco
+0.264917,0.999248,Logistic Regression,dataco
+0.260731,1.0,Logistic Regression,dataco
+0.256412,1.0,Logistic Regression,dataco
+0.252027,1.0,Logistic Regression,dataco
+0.247708,1.0,Logistic Regression,dataco
+0.243389,1.0,Logistic Regression,dataco
+0.239003,1.0,Logistic Regression,dataco
+0.234684,1.0,Logistic Regression,dataco
+0.230299,1.0,Logistic Regression,dataco
+0.22598,1.0,Logistic Regression,dataco
+0.221661,1.0,Logistic Regression,dataco
+0.217276,1.0,Logistic Regression,dataco
+0.212957,1.0,Logistic Regression,dataco
+0.208571,1.0,Logistic Regression,dataco
+0.204252,1.0,Logistic Regression,dataco
+0.199934,1.0,Logistic Regression,dataco
+0.195548,1.0,Logistic Regression,dataco
+0.191229,1.0,Logistic Regression,dataco
+0.186844,1.0,Logistic Regression,dataco
+0.182525,1.0,Logistic Regression,dataco
+0.178206,1.0,Logistic Regression,dataco
+0.173821,1.0,Logistic Regression,dataco
+0.169502,1.0,Logistic Regression,dataco
+0.165116,1.0,Logistic Regression,dataco
+0.160797,1.0,Logistic Regression,dataco
+0.156478,1.0,Logistic Regression,dataco
+0.152093,1.0,Logistic Regression,dataco
+0.147774,1.0,Logistic Regression,dataco
+0.143389,1.0,Logistic Regression,dataco
+0.13907,1.0,Logistic Regression,dataco
+0.134751,1.0,Logistic Regression,dataco
+0.130365,1.0,Logistic Regression,dataco
+0.126047,1.0,Logistic Regression,dataco
+0.121728,1.0,Logistic Regression,dataco
+0.117342,1.0,Logistic Regression,dataco
+0.113023,1.0,Logistic Regression,dataco
+0.108638,1.0,Logistic Regression,dataco
+0.104319,1.0,Logistic Regression,dataco
+0.1,1.0,Logistic Regression,dataco
+0.095615,1.0,Logistic Regression,dataco
+0.091296,1.0,Logistic Regression,dataco
+0.08691,1.0,Logistic Regression,dataco
+0.082591,1.0,Logistic Regression,dataco
+0.078272,1.0,Logistic Regression,dataco
+0.073887,1.0,Logistic Regression,dataco
+0.069568,1.0,Logistic Regression,dataco
+0.065183,1.0,Logistic Regression,dataco
+0.060864,1.0,Logistic Regression,dataco
+0.056545,1.0,Logistic Regression,dataco
+0.052159,1.0,Logistic Regression,dataco
+0.047841,1.0,Logistic Regression,dataco
+0.043455,1.0,Logistic Regression,dataco
+0.039136,1.0,Logistic Regression,dataco
+0.034817,1.0,Logistic Regression,dataco
+0.030432,1.0,Logistic Regression,dataco
+0.026113,1.0,Logistic Regression,dataco
+0.021728,1.0,Logistic Regression,dataco
+0.017409,1.0,Logistic Regression,dataco
+0.01309,1.0,Logistic Regression,dataco
+0.008704,1.0,Logistic Regression,dataco
+0.004385,1.0,Logistic Regression,dataco
+0.0,1.0,Logistic Regression,dataco
+1.0,0.576805,Random Forest,dataco
+1.0,0.578135,Random Forest,dataco
+1.0,0.57947,Random Forest,dataco
+1.0,0.580834,Random Forest,dataco
+1.0,0.582183,Random Forest,dataco
+1.0,0.58356,Random Forest,dataco
+1.0,0.584898,Random Forest,dataco
+1.0,0.586265,Random Forest,dataco
+1.0,0.587592,Random Forest,dataco
+1.0,0.588949,Random Forest,dataco
+1.0,0.590289,Random Forest,dataco
+0.998937,0.591029,Random Forest,dataco
+0.997143,0.591339,Random Forest,dataco
+0.995349,0.591697,Random Forest,dataco
+0.993754,0.592106,Random Forest,dataco
+0.991761,0.592325,Random Forest,dataco
+0.990432,0.592896,Random Forest,dataco
+0.989302,0.593613,Random Forest,dataco
+0.987442,0.593894,Random Forest,dataco
+0.985648,0.594216,Random Forest,dataco
+0.984651,0.594997,Random Forest,dataco
+0.983256,0.595565,Random Forest,dataco
+0.981728,0.596079,Random Forest,dataco
+0.980399,0.59674,Random Forest,dataco
+0.978272,0.596846,Random Forest,dataco
+0.976545,0.597221,Random Forest,dataco
+0.975017,0.597695,Random Forest,dataco
+0.973621,0.598277,Random Forest,dataco
+0.972226,0.598887,Random Forest,dataco
+0.970897,0.59954,Random Forest,dataco
+0.969967,0.600395,Random Forest,dataco
+0.968571,0.600989,Random Forest,dataco
+0.967043,0.60148,Random Forest,dataco
+0.965449,0.60203,Random Forest,dataco
+0.963588,0.602343,Random Forest,dataco
+0.961927,0.602781,Random Forest,dataco
+0.960332,0.603239,Random Forest,dataco
+0.958738,0.603724,Random Forest,dataco
+0.957209,0.604228,Random Forest,dataco
+0.955282,0.604507,Random Forest,dataco
+0.95402,0.60521,Random Forest,dataco
+0.952558,0.605789,Random Forest,dataco
+0.951229,0.606456,Random Forest,dataco
+0.9499,0.607126,Random Forest,dataco
+0.948505,0.607757,Random Forest,dataco
+0.947243,0.608477,Random Forest,dataco
+0.945914,0.609183,Random Forest,dataco
+0.944651,0.60991,Random Forest,dataco
+0.943056,0.610399,Random Forest,dataco
+0.941794,0.611133,Random Forest,dataco
+0.940133,0.611584,Random Forest,dataco
+0.938804,0.612281,Random Forest,dataco
+0.93701,0.612651,Random Forest,dataco
+0.935349,0.613163,Random Forest,dataco
+0.933422,0.61345,Random Forest,dataco
+0.932027,0.614115,Random Forest,dataco
+0.930432,0.614625,Random Forest,dataco
+0.929103,0.615341,Random Forest,dataco
+0.927575,0.6159,Random Forest,dataco
+0.926113,0.616535,Random Forest,dataco
+0.924452,0.617067,Random Forest,dataco
+0.922924,0.61769,Random Forest,dataco
+0.921462,0.618334,Random Forest,dataco
+0.920066,0.619026,Random Forest,dataco
+0.918671,0.619694,Random Forest,dataco
+0.917475,0.620528,Random Forest,dataco
+0.915814,0.621024,Random Forest,dataco
+0.914352,0.621685,Random Forest,dataco
+0.912691,0.622186,Random Forest,dataco
+0.911096,0.622763,Random Forest,dataco
+0.9099,0.623588,Random Forest,dataco
+0.908239,0.624127,Random Forest,dataco
+0.907043,0.62496,Random Forest,dataco
+0.905714,0.625734,Random Forest,dataco
+0.904452,0.626559,Random Forest,dataco
+0.903256,0.627435,Random Forest,dataco
+0.901528,0.627974,Random Forest,dataco
+0.900133,0.628719,Random Forest,dataco
+0.898804,0.629485,Random Forest,dataco
+0.897076,0.630005,Random Forest,dataco
+0.895282,0.630451,Random Forest,dataco
+0.893555,0.630976,Random Forest,dataco
+0.89196,0.631569,Random Forest,dataco
+0.890432,0.632242,Random Forest,dataco
+0.888704,0.632747,Random Forest,dataco
+0.887176,0.633427,Random Forest,dataco
+0.885581,0.634033,Random Forest,dataco
+0.883654,0.634434,Random Forest,dataco
+0.882458,0.635363,Random Forest,dataco
+0.880997,0.636106,Random Forest,dataco
+0.879468,0.636775,Random Forest,dataco
+0.877674,0.637315,Random Forest,dataco
+0.876279,0.638088,Random Forest,dataco
+0.874884,0.638896,Random Forest,dataco
+0.873488,0.639677,Random Forest,dataco
+0.872027,0.640445,Random Forest,dataco
+0.870764,0.641333,Random Forest,dataco
+0.869236,0.642061,Random Forest,dataco
+0.868173,0.643107,Random Forest,dataco
+0.866977,0.644091,Random Forest,dataco
+0.865249,0.644653,Random Forest,dataco
+0.863854,0.645499,Random Forest,dataco
+0.862259,0.646168,Random Forest,dataco
+0.860598,0.646856,Random Forest,dataco
+0.85887,0.647433,Random Forest,dataco
+0.857342,0.648197,Random Forest,dataco
+0.85588,0.648982,Random Forest,dataco
+0.854219,0.649654,Random Forest,dataco
+0.853223,0.650803,Random Forest,dataco
+0.851628,0.651568,Random Forest,dataco
+0.850365,0.652526,Random Forest,dataco
+0.848505,0.653063,Random Forest,dataco
+0.847043,0.653878,Random Forest,dataco
+0.845648,0.654782,Random Forest,dataco
+0.84412,0.655555,Random Forest,dataco
+0.842193,0.656056,Random Forest,dataco
+0.841063,0.657149,Random Forest,dataco
+0.839867,0.65823,Random Forest,dataco
+0.838405,0.659075,Random Forest,dataco
+0.836545,0.659646,Random Forest,dataco
+0.834817,0.66029,Random Forest,dataco
+0.833223,0.661079,Random Forest,dataco
+0.831761,0.661943,Random Forest,dataco
+0.830365,0.6629,Random Forest,dataco
+0.828704,0.663651,Random Forest,dataco
+0.82711,0.66446,Random Forest,dataco
+0.82598,0.665614,Random Forest,dataco
+0.824585,0.666631,Random Forest,dataco
+0.823189,0.667583,Random Forest,dataco
+0.821595,0.668415,Random Forest,dataco
+0.820066,0.66927,Random Forest,dataco
+0.818671,0.670275,Random Forest,dataco
+0.817342,0.671305,Random Forest,dataco
+0.815548,0.672032,Random Forest,dataco
+0.814219,0.673075,Random Forest,dataco
+0.81309,0.674289,Random Forest,dataco
+0.811694,0.675328,Random Forest,dataco
+0.810033,0.676151,Random Forest,dataco
+0.808505,0.677129,Random Forest,dataco
+0.807309,0.678316,Random Forest,dataco
+0.805914,0.679382,Random Forest,dataco
+0.804585,0.680472,Random Forest,dataco
+0.80299,0.681421,Random Forest,dataco
+0.801329,0.682242,Random Forest,dataco
+0.800332,0.683715,Random Forest,dataco
+0.798738,0.684606,Random Forest,dataco
+0.79701,0.685429,Random Forest,dataco
+0.79515,0.686103,Random Forest,dataco
+0.79309,0.686648,Random Forest,dataco
+0.791229,0.68733,Random Forest,dataco
+0.789834,0.688463,Random Forest,dataco
+0.788372,0.689505,Random Forest,dataco
+0.786179,0.690033,Random Forest,dataco
+0.784518,0.690912,Random Forest,dataco
+0.782658,0.691662,Random Forest,dataco
+0.780731,0.692358,Random Forest,dataco
+0.779203,0.693413,Random Forest,dataco
+0.777409,0.694197,Random Forest,dataco
+0.776146,0.695546,Random Forest,dataco
+0.774485,0.696463,Random Forest,dataco
+0.772558,0.69723,Random Forest,dataco
+0.77103,0.698279,Random Forest,dataco
+0.770033,0.699903,Random Forest,dataco
+0.768173,0.700709,Random Forest,dataco
+0.766179,0.701399,Random Forest,dataco
+0.764585,0.702417,Random Forest,dataco
+0.762924,0.703425,Random Forest,dataco
+0.761661,0.704765,Random Forest,dataco
+0.759734,0.705541,Random Forest,dataco
+0.758339,0.706775,Random Forest,dataco
+0.756744,0.707875,Random Forest,dataco
+0.75515,0.708939,Random Forest,dataco
+0.753555,0.710055,Random Forest,dataco
+0.752159,0.711323,Random Forest,dataco
+0.750166,0.712123,Random Forest,dataco
+0.748571,0.713219,Random Forest,dataco
+0.747043,0.714431,Random Forest,dataco
+0.745781,0.715862,Random Forest,dataco
+0.743987,0.716837,Random Forest,dataco
+0.742126,0.717756,Random Forest,dataco
+0.740399,0.718903,Random Forest,dataco
+0.739136,0.720373,Random Forest,dataco
+0.737542,0.721623,Random Forest,dataco
+0.735748,0.722592,Random Forest,dataco
+0.734419,0.724122,Random Forest,dataco
+0.733289,0.725766,Random Forest,dataco
+0.731561,0.726877,Random Forest,dataco
+0.730033,0.728146,Random Forest,dataco
+0.728505,0.729474,Random Forest,dataco
+0.727043,0.730831,Random Forest,dataco
+0.725249,0.731912,Random Forest,dataco
+0.723854,0.733356,Random Forest,dataco
+0.722525,0.734928,Random Forest,dataco
+0.720399,0.735649,Random Forest,dataco
+0.718738,0.736903,Random Forest,dataco
+0.717542,0.738595,Random Forest,dataco
+0.71608,0.740077,Random Forest,dataco
+0.714684,0.74164,Random Forest,dataco
+0.712757,0.742661,Random Forest,dataco
+0.71103,0.743848,Random Forest,dataco
+0.709568,0.745376,Random Forest,dataco
+0.708239,0.747004,Random Forest,dataco
+0.706777,0.748557,Random Forest,dataco
+0.705249,0.750053,Random Forest,dataco
+0.70392,0.751774,Random Forest,dataco
+0.702126,0.752957,Random Forest,dataco
+0.700664,0.754562,Random Forest,dataco
+0.699336,0.756269,Random Forest,dataco
+0.698007,0.758046,Random Forest,dataco
+0.696678,0.759783,Random Forest,dataco
+0.695548,0.761808,Random Forest,dataco
+0.694352,0.763777,Random Forest,dataco
+0.69309,0.76569,Random Forest,dataco
+0.691628,0.767342,Random Forest,dataco
+0.690166,0.769066,Random Forest,dataco
+0.688638,0.770672,Random Forest,dataco
+0.686777,0.771977,Random Forest,dataco
+0.685449,0.773835,Random Forest,dataco
+0.68412,0.775769,Random Forest,dataco
+0.682392,0.777206,Random Forest,dataco
+0.680997,0.779095,Random Forest,dataco
+0.679468,0.780909,Random Forest,dataco
+0.677874,0.782602,Random Forest,dataco
+0.676346,0.784327,Random Forest,dataco
+0.674419,0.785665,Random Forest,dataco
+0.673023,0.787575,Random Forest,dataco
+0.670963,0.788783,Random Forest,dataco
+0.669037,0.790097,Random Forest,dataco
+0.667508,0.791959,Random Forest,dataco
+0.666113,0.793934,Random Forest,dataco
+0.664452,0.795672,Random Forest,dataco
+0.662857,0.797442,Random Forest,dataco
+0.661329,0.799374,Random Forest,dataco
+0.659867,0.801339,Random Forest,dataco
+0.658272,0.803227,Random Forest,dataco
+0.656611,0.804985,Random Forest,dataco
+0.65495,0.806827,Random Forest,dataco
+0.653688,0.809113,Random Forest,dataco
+0.651694,0.810579,Random Forest,dataco
+0.6499,0.81224,Random Forest,dataco
+0.648306,0.814237,Random Forest,dataco
+0.646379,0.815765,Random Forest,dataco
+0.644917,0.817967,Random Forest,dataco
+0.643787,0.820545,Random Forest,dataco
+0.641993,0.822368,Random Forest,dataco
+0.640864,0.824994,Random Forest,dataco
+0.639336,0.827201,Random Forest,dataco
+0.637741,0.829273,Random Forest,dataco
+0.63608,0.83135,Random Forest,dataco
+0.634751,0.833813,Random Forest,dataco
+0.633555,0.836624,Random Forest,dataco
+0.63196,0.838786,Random Forest,dataco
+0.630498,0.841223,Random Forest,dataco
+0.628704,0.843165,Random Forest,dataco
+0.626645,0.844845,Random Forest,dataco
+0.625382,0.847546,Random Forest,dataco
+0.624053,0.850263,Random Forest,dataco
+0.622259,0.852371,Random Forest,dataco
+0.620664,0.854777,Random Forest,dataco
+0.619136,0.857222,Random Forest,dataco
+0.617542,0.859759,Random Forest,dataco
+0.616213,0.862617,Random Forest,dataco
+0.614286,0.864665,Random Forest,dataco
+0.612292,0.86656,Random Forest,dataco
+0.610897,0.869409,Random Forest,dataco
+0.609302,0.871922,Random Forest,dataco
+0.607973,0.874928,Random Forest,dataco
+0.606246,0.877308,Random Forest,dataco
+0.604917,0.880294,Random Forest,dataco
+0.603455,0.883205,Random Forest,dataco
+0.60186,0.885868,Random Forest,dataco
+0.599867,0.888058,Random Forest,dataco
+0.598073,0.890483,Random Forest,dataco
+0.595947,0.892615,Random Forest,dataco
+0.594352,0.895485,Random Forest,dataco
+0.592159,0.897482,Random Forest,dataco
+0.588904,0.897792,Random Forest,dataco
+0.585581,0.898094,Random Forest,dataco
+0.582791,0.899129,Random Forest,dataco
+0.579934,0.900165,Random Forest,dataco
+0.576744,0.900695,Random Forest,dataco
+0.573887,0.901754,Random Forest,dataco
+0.57103,0.902731,Random Forest,dataco
+0.568106,0.90371,Random Forest,dataco
+0.564983,0.904286,Random Forest,dataco
+0.56186,0.904966,Random Forest,dataco
+0.558804,0.905664,Random Forest,dataco
+0.555482,0.906037,Random Forest,dataco
+0.552492,0.90686,Random Forest,dataco
+0.549103,0.907135,Random Forest,dataco
+0.545648,0.907303,Random Forest,dataco
+0.542259,0.907585,Random Forest,dataco
+0.539136,0.908216,Random Forest,dataco
+0.535947,0.908845,Random Forest,dataco
+0.532757,0.90938,Random Forest,dataco
+0.529502,0.909911,Random Forest,dataco
+0.526312,0.91046,Random Forest,dataco
+0.523123,0.911121,Random Forest,dataco
+0.520199,0.912152,Random Forest,dataco
+0.516944,0.912717,Random Forest,dataco
+0.513488,0.912828,Random Forest,dataco
+0.510365,0.913752,Random Forest,dataco
+0.506977,0.913991,Random Forest,dataco
+0.50392,0.914948,Random Forest,dataco
+0.501262,0.916535,Random Forest,dataco
+0.497741,0.916667,Random Forest,dataco
+0.494684,0.91755,Random Forest,dataco
+0.491495,0.918426,Random Forest,dataco
+0.488239,0.918959,Random Forest,dataco
+0.485183,0.919995,Random Forest,dataco
+0.482193,0.921056,Random Forest,dataco
+0.479003,0.921867,Random Forest,dataco
+0.47608,0.923087,Random Forest,dataco
+0.47289,0.924046,Random Forest,dataco
+0.469767,0.924908,Random Forest,dataco
+0.466113,0.924974,Random Forest,dataco
+0.462924,0.925847,Random Forest,dataco
+0.459801,0.926868,Random Forest,dataco
+0.456811,0.928051,Random Forest,dataco
+0.453422,0.928562,Random Forest,dataco
+0.450432,0.929776,Random Forest,dataco
+0.44711,0.930448,Random Forest,dataco
+0.444053,0.931558,Random Forest,dataco
+0.440797,0.932396,Random Forest,dataco
+0.437342,0.932691,Random Forest,dataco
+0.434086,0.933552,Random Forest,dataco
+0.431429,0.935591,Random Forest,dataco
+0.428704,0.937654,Random Forest,dataco
+0.425515,0.93859,Random Forest,dataco
+0.422259,0.939533,Random Forest,dataco
+0.41907,0.940641,Random Forest,dataco
+0.416013,0.94207,Random Forest,dataco
+0.41289,0.94323,Random Forest,dataco
+0.409767,0.944555,Random Forest,dataco
+0.406777,0.946067,Random Forest,dataco
+0.403522,0.94713,Random Forest,dataco
+0.400399,0.948379,Random Forest,dataco
+0.397209,0.949643,Random Forest,dataco
+0.39402,0.950778,Random Forest,dataco
+0.391096,0.952736,Random Forest,dataco
+0.388306,0.955058,Random Forest,dataco
+0.38505,0.956271,Random Forest,dataco
+0.38206,0.958014,Random Forest,dataco
+0.378671,0.958943,Random Forest,dataco
+0.375083,0.959218,Random Forest,dataco
+0.372159,0.96138,Random Forest,dataco
+0.36897,0.962725,Random Forest,dataco
+0.365847,0.964442,Random Forest,dataco
+0.362259,0.965127,Random Forest,dataco
+0.358605,0.96582,Random Forest,dataco
+0.355216,0.966727,Random Forest,dataco
+0.352159,0.968744,Random Forest,dataco
+0.348638,0.969333,Random Forest,dataco
+0.345581,0.971423,Random Forest,dataco
+0.342724,0.973943,Random Forest,dataco
+0.339136,0.974604,Random Forest,dataco
+0.335947,0.97625,Random Forest,dataco
+0.332625,0.977734,Random Forest,dataco
+0.329169,0.978665,Random Forest,dataco
+0.325781,0.980208,Random Forest,dataco
+0.322791,0.982605,Random Forest,dataco
+0.319136,0.983214,Random Forest,dataco
+0.316146,0.98591,Random Forest,dataco
+0.312691,0.987204,Random Forest,dataco
+0.309369,0.988745,Random Forest,dataco
+0.305847,0.990105,Random Forest,dataco
+0.302326,0.991501,Random Forest,dataco
+0.298738,0.992494,Random Forest,dataco
+0.295216,0.993515,Random Forest,dataco
+0.29196,0.995695,Random Forest,dataco
+0.288439,0.996785,Random Forest,dataco
+0.284651,0.997207,Random Forest,dataco
+0.280864,0.997875,Random Forest,dataco
+0.27701,0.998085,Random Forest,dataco
+0.273488,0.999272,Random Forest,dataco
+0.269502,0.999754,Random Forest,dataco
+0.265648,1.0,Random Forest,dataco
+0.261528,1.0,Random Forest,dataco
+0.257674,1.0,Random Forest,dataco
+0.253488,1.0,Random Forest,dataco
+0.249236,1.0,Random Forest,dataco
+0.24505,1.0,Random Forest,dataco
+0.241196,1.0,Random Forest,dataco
+0.236744,1.0,Random Forest,dataco
+0.232757,1.0,Random Forest,dataco
+0.228306,1.0,Random Forest,dataco
+0.224186,1.0,Random Forest,dataco
+0.219934,1.0,Random Forest,dataco
+0.215748,1.0,Random Forest,dataco
+0.211561,1.0,Random Forest,dataco
+0.207442,1.0,Random Forest,dataco
+0.203056,1.0,Random Forest,dataco
+0.198937,1.0,Random Forest,dataco
+0.194153,1.0,Random Forest,dataco
+0.189103,1.0,Random Forest,dataco
+0.181595,1.0,Random Forest,dataco
+0.171628,1.0,Random Forest,dataco
+0.157076,1.0,Random Forest,dataco
+0.141661,1.0,Random Forest,dataco
+0.0,1.0,Random Forest,dataco
+1.0,0.576805,XGBoost,dataco
+1.0,0.578179,XGBoost,dataco
+1.0,0.579559,XGBoost,dataco
+1.0,0.580969,XGBoost,dataco
+1.0,0.582363,XGBoost,dataco
+1.0,0.583763,XGBoost,dataco
+1.0,0.585193,XGBoost,dataco
+1.0,0.58663,XGBoost,dataco
+1.0,0.588051,XGBoost,dataco
+1.0,0.589503,XGBoost,dataco
+1.0,0.590938,XGBoost,dataco
+0.99887,0.591734,XGBoost,dataco
+0.997076,0.592116,XGBoost,dataco
+0.995615,0.592698,XGBoost,dataco
+0.994485,0.593505,XGBoost,dataco
+0.992558,0.593815,XGBoost,dataco
+0.990764,0.594206,XGBoost,dataco
+0.989701,0.595062,XGBoost,dataco
+0.987973,0.595546,XGBoost,dataco
+0.98691,0.59641,XGBoost,dataco
+0.985316,0.596933,XGBoost,dataco
+0.983854,0.597538,XGBoost,dataco
+0.982525,0.598252,XGBoost,dataco
+0.980864,0.598743,XGBoost,dataco
+0.979535,0.599439,XGBoost,dataco
+0.977741,0.599902,XGBoost,dataco
+0.975947,0.600319,XGBoost,dataco
+0.973887,0.600574,XGBoost,dataco
+0.972159,0.60106,XGBoost,dataco
+0.970233,0.601425,XGBoost,dataco
+0.968372,0.601858,XGBoost,dataco
+0.966777,0.60241,XGBoost,dataco
+0.965183,0.602964,XGBoost,dataco
+0.963588,0.603571,XGBoost,dataco
+0.962259,0.604323,XGBoost,dataco
+0.960664,0.604887,XGBoost,dataco
+0.958937,0.605445,XGBoost,dataco
+0.95701,0.605804,XGBoost,dataco
+0.955349,0.606385,XGBoost,dataco
+0.953821,0.607002,XGBoost,dataco
+0.952359,0.607691,XGBoost,dataco
+0.950897,0.608409,XGBoost,dataco
+0.949967,0.60942,XGBoost,dataco
+0.947973,0.609753,XGBoost,dataco
+0.946711,0.610611,XGBoost,dataco
+0.944651,0.610932,XGBoost,dataco
+0.943189,0.611643,XGBoost,dataco
+0.941528,0.612227,XGBoost,dataco
+0.939801,0.612745,XGBoost,dataco
+0.938472,0.613553,XGBoost,dataco
+0.936944,0.614235,XGBoost,dataco
+0.935615,0.615052,XGBoost,dataco
+0.933953,0.615654,XGBoost,dataco
+0.931894,0.615969,XGBoost,dataco
+0.930299,0.616594,XGBoost,dataco
+0.928904,0.617382,XGBoost,dataco
+0.927708,0.61828,XGBoost,dataco
+0.925847,0.618821,XGBoost,dataco
+0.924252,0.619461,XGBoost,dataco
+0.922857,0.620238,XGBoost,dataco
+0.921262,0.620914,XGBoost,dataco
+0.919402,0.621385,XGBoost,dataco
+0.91814,0.622264,XGBoost,dataco
+0.916811,0.62316,XGBoost,dataco
+0.915415,0.623958,XGBoost,dataco
+0.913754,0.62458,XGBoost,dataco
+0.912425,0.625461,XGBoost,dataco
+0.910963,0.626256,XGBoost,dataco
+0.909502,0.627056,XGBoost,dataco
+0.907841,0.627722,XGBoost,dataco
+0.90598,0.628254,XGBoost,dataco
+0.904385,0.628974,XGBoost,dataco
+0.902591,0.629559,XGBoost,dataco
+0.901196,0.630397,XGBoost,dataco
+0.899468,0.631037,XGBoost,dataco
+0.897741,0.63165,XGBoost,dataco
+0.896146,0.632391,XGBoost,dataco
+0.894352,0.632995,XGBoost,dataco
+0.892292,0.633384,XGBoost,dataco
+0.890365,0.633899,XGBoost,dataco
+0.888771,0.634625,XGBoost,dataco
+0.887043,0.635261,XGBoost,dataco
+0.88505,0.635739,XGBoost,dataco
+0.883588,0.636573,XGBoost,dataco
+0.882193,0.637459,XGBoost,dataco
+0.88093,0.638478,XGBoost,dataco
+0.879136,0.639117,XGBoost,dataco
+0.876944,0.639469,XGBoost,dataco
+0.875548,0.640375,XGBoost,dataco
+0.874286,0.641416,XGBoost,dataco
+0.872691,0.642218,XGBoost,dataco
+0.871296,0.643141,XGBoost,dataco
+0.870033,0.644168,XGBoost,dataco
+0.868439,0.644986,XGBoost,dataco
+0.866777,0.645728,XGBoost,dataco
+0.86485,0.64634,XGBoost,dataco
+0.863455,0.64729,XGBoost,dataco
+0.861528,0.647847,XGBoost,dataco
+0.860066,0.64879,XGBoost,dataco
+0.858538,0.649656,XGBoost,dataco
+0.857076,0.650577,XGBoost,dataco
+0.85515,0.651184,XGBoost,dataco
+0.853488,0.651964,XGBoost,dataco
+0.851761,0.652699,XGBoost,dataco
+0.850233,0.653658,XGBoost,dataco
+0.848505,0.654402,XGBoost,dataco
+0.846578,0.655031,XGBoost,dataco
+0.845382,0.656231,XGBoost,dataco
+0.843721,0.657076,XGBoost,dataco
+0.841927,0.657858,XGBoost,dataco
+0.840266,0.65868,XGBoost,dataco
+0.838538,0.65949,XGBoost,dataco
+0.836877,0.660358,XGBoost,dataco
+0.835083,0.661091,XGBoost,dataco
+0.833555,0.662075,XGBoost,dataco
+0.832558,0.66349,XGBoost,dataco
+0.830698,0.664187,XGBoost,dataco
+0.829502,0.665494,XGBoost,dataco
+0.827774,0.66631,XGBoost,dataco
+0.825914,0.66706,XGBoost,dataco
+0.823987,0.667833,XGBoost,dataco
+0.822458,0.668828,XGBoost,dataco
+0.82113,0.669992,XGBoost,dataco
+0.819203,0.67071,XGBoost,dataco
+0.817342,0.671489,XGBoost,dataco
+0.816013,0.672747,XGBoost,dataco
+0.814551,0.673831,XGBoost,dataco
+0.812824,0.674701,XGBoost,dataco
+0.811362,0.675836,XGBoost,dataco
+0.809435,0.67659,XGBoost,dataco
+0.80804,0.677757,XGBoost,dataco
+0.806512,0.678859,XGBoost,dataco
+0.804917,0.679874,XGBoost,dataco
+0.803256,0.680917,XGBoost,dataco
+0.80186,0.682116,XGBoost,dataco
+0.800465,0.683324,XGBoost,dataco
+0.799003,0.684522,XGBoost,dataco
+0.797608,0.685747,XGBoost,dataco
+0.796213,0.68698,XGBoost,dataco
+0.794352,0.687899,XGBoost,dataco
+0.79289,0.689092,XGBoost,dataco
+0.791561,0.690409,XGBoost,dataco
+0.789834,0.691426,XGBoost,dataco
+0.787907,0.692276,XGBoost,dataco
+0.786445,0.693543,XGBoost,dataco
+0.784518,0.694366,XGBoost,dataco
+0.782791,0.695372,XGBoost,dataco
+0.780864,0.696291,XGBoost,dataco
+0.779336,0.69749,XGBoost,dataco
+0.777342,0.698281,XGBoost,dataco
+0.776013,0.699718,XGBoost,dataco
+0.774286,0.700764,XGBoost,dataco
+0.772292,0.701618,XGBoost,dataco
+0.770166,0.702357,XGBoost,dataco
+0.768571,0.703546,XGBoost,dataco
+0.766777,0.704604,XGBoost,dataco
+0.765382,0.705994,XGBoost,dataco
+0.763322,0.70678,XGBoost,dataco
+0.761794,0.708197,XGBoost,dataco
+0.760332,0.709555,XGBoost,dataco
+0.759003,0.711049,XGBoost,dataco
+0.756744,0.711724,XGBoost,dataco
+0.755216,0.713094,XGBoost,dataco
+0.753688,0.71452,XGBoost,dataco
+0.752292,0.715993,XGBoost,dataco
+0.750365,0.71697,XGBoost,dataco
+0.748704,0.718256,XGBoost,dataco
+0.746777,0.71925,XGBoost,dataco
+0.745249,0.720637,XGBoost,dataco
+0.743787,0.722147,XGBoost,dataco
+0.74186,0.723169,XGBoost,dataco
+0.739801,0.724116,XGBoost,dataco
+0.738073,0.725349,XGBoost,dataco
+0.736478,0.726724,XGBoost,dataco
+0.734153,0.727434,XGBoost,dataco
+0.732625,0.728944,XGBoost,dataco
+0.731096,0.730465,XGBoost,dataco
+0.729236,0.731667,XGBoost,dataco
+0.727774,0.73328,XGBoost,dataco
+0.726512,0.735059,XGBoost,dataco
+0.724585,0.736227,XGBoost,dataco
+0.72299,0.737695,XGBoost,dataco
+0.721728,0.739616,XGBoost,dataco
+0.72,0.740974,XGBoost,dataco
+0.718405,0.74248,XGBoost,dataco
+0.716346,0.743671,XGBoost,dataco
+0.714219,0.744648,XGBoost,dataco
+0.712957,0.746539,XGBoost,dataco
+0.711362,0.748148,XGBoost,dataco
+0.709502,0.749491,XGBoost,dataco
+0.707442,0.750635,XGBoost,dataco
+0.705249,0.751593,XGBoost,dataco
+0.703389,0.752916,XGBoost,dataco
+0.70206,0.75493,XGBoost,dataco
+0.700598,0.756765,XGBoost,dataco
+0.699203,0.758633,XGBoost,dataco
+0.697608,0.760356,XGBoost,dataco
+0.69608,0.762224,XGBoost,dataco
+0.694352,0.763833,XGBoost,dataco
+0.69289,0.765807,XGBoost,dataco
+0.690963,0.767227,XGBoost,dataco
+0.688904,0.768569,XGBoost,dataco
+0.687309,0.770331,XGBoost,dataco
+0.685847,0.772258,XGBoost,dataco
+0.683787,0.773585,XGBoost,dataco
+0.682126,0.775319,XGBoost,dataco
+0.680199,0.776766,XGBoost,dataco
+0.67814,0.778134,XGBoost,dataco
+0.676346,0.779761,XGBoost,dataco
+0.674884,0.781909,XGBoost,dataco
+0.673023,0.783493,XGBoost,dataco
+0.671163,0.785154,XGBoost,dataco
+0.6699,0.787533,XGBoost,dataco
+0.668306,0.789482,XGBoost,dataco
+0.666312,0.791039,XGBoost,dataco
+0.664252,0.792532,XGBoost,dataco
+0.662591,0.794455,XGBoost,dataco
+0.661329,0.796878,XGBoost,dataco
+0.659136,0.798326,XGBoost,dataco
+0.65794,0.800874,XGBoost,dataco
+0.656545,0.803268,XGBoost,dataco
+0.65495,0.805376,XGBoost,dataco
+0.653555,0.807752,XGBoost,dataco
+0.652226,0.810302,XGBoost,dataco
+0.650432,0.81223,XGBoost,dataco
+0.649037,0.814679,XGBoost,dataco
+0.647641,0.817221,XGBoost,dataco
+0.646179,0.819638,XGBoost,dataco
+0.643987,0.821217,XGBoost,dataco
+0.641927,0.822983,XGBoost,dataco
+0.640465,0.825469,XGBoost,dataco
+0.639136,0.828225,XGBoost,dataco
+0.637409,0.830419,XGBoost,dataco
+0.635482,0.832448,XGBoost,dataco
+0.633821,0.83485,XGBoost,dataco
+0.631694,0.836589,XGBoost,dataco
+0.630365,0.839409,XGBoost,dataco
+0.628771,0.841979,XGBoost,dataco
+0.626777,0.843965,XGBoost,dataco
+0.62505,0.84641,XGBoost,dataco
+0.623654,0.849258,XGBoost,dataco
+0.621728,0.85141,XGBoost,dataco
+0.620332,0.854397,XGBoost,dataco
+0.618206,0.856328,XGBoost,dataco
+0.616412,0.858743,XGBoost,dataco
+0.614485,0.86108,XGBoost,dataco
+0.613223,0.8643,XGBoost,dataco
+0.611429,0.866886,XGBoost,dataco
+0.609767,0.869611,XGBoost,dataco
+0.607907,0.872081,XGBoost,dataco
+0.606113,0.87476,XGBoost,dataco
+0.604319,0.877388,XGBoost,dataco
+0.60299,0.880726,XGBoost,dataco
+0.60113,0.88341,XGBoost,dataco
+0.599136,0.885843,XGBoost,dataco
+0.597409,0.888702,XGBoost,dataco
+0.596146,0.892381,XGBoost,dataco
+0.594684,0.895717,XGBoost,dataco
+0.592159,0.897573,XGBoost,dataco
+0.589103,0.898551,XGBoost,dataco
+0.585714,0.899031,XGBoost,dataco
+0.582392,0.899713,XGBoost,dataco
+0.579136,0.900413,XGBoost,dataco
+0.575615,0.900707,XGBoost,dataco
+0.572425,0.901622,XGBoost,dataco
+0.569169,0.902349,XGBoost,dataco
+0.565581,0.902651,XGBoost,dataco
+0.562259,0.903288,XGBoost,dataco
+0.558804,0.903718,XGBoost,dataco
+0.555548,0.904576,XGBoost,dataco
+0.552492,0.905675,XGBoost,dataco
+0.549037,0.906229,XGBoost,dataco
+0.545581,0.906792,XGBoost,dataco
+0.542193,0.907372,XGBoost,dataco
+0.53907,0.908409,XGBoost,dataco
+0.535415,0.90866,XGBoost,dataco
+0.531894,0.909143,XGBoost,dataco
+0.528306,0.909517,XGBoost,dataco
+0.525249,0.910714,XGBoost,dataco
+0.521993,0.91158,XGBoost,dataco
+0.518405,0.911981,XGBoost,dataco
+0.51495,0.912516,XGBoost,dataco
+0.511761,0.913533,XGBoost,dataco
+0.508306,0.914306,XGBoost,dataco
+0.504784,0.91475,XGBoost,dataco
+0.50113,0.915069,XGBoost,dataco
+0.497741,0.91577,XGBoost,dataco
+0.494286,0.916359,XGBoost,dataco
+0.490963,0.917318,XGBoost,dataco
+0.487708,0.918418,XGBoost,dataco
+0.484252,0.919158,XGBoost,dataco
+0.480797,0.920025,XGBoost,dataco
+0.477409,0.920918,XGBoost,dataco
+0.474219,0.922093,XGBoost,dataco
+0.47103,0.923408,XGBoost,dataco
+0.467708,0.92436,XGBoost,dataco
+0.464319,0.925318,XGBoost,dataco
+0.461063,0.926435,XGBoost,dataco
+0.457475,0.927023,XGBoost,dataco
+0.454153,0.92829,XGBoost,dataco
+0.450897,0.929462,XGBoost,dataco
+0.447442,0.930368,XGBoost,dataco
+0.44392,0.93128,XGBoost,dataco
+0.440664,0.932508,XGBoost,dataco
+0.437475,0.934033,XGBoost,dataco
+0.434485,0.935881,XGBoost,dataco
+0.431429,0.937617,XGBoost,dataco
+0.428173,0.939085,XGBoost,dataco
+0.424917,0.940441,XGBoost,dataco
+0.42113,0.940635,XGBoost,dataco
+0.417874,0.942172,XGBoost,dataco
+0.414419,0.943142,XGBoost,dataco
+0.410963,0.944131,XGBoost,dataco
+0.407708,0.945746,XGBoost,dataco
+0.404252,0.946926,XGBoost,dataco
+0.400731,0.94827,XGBoost,dataco
+0.397608,0.950143,XGBoost,dataco
+0.394684,0.952534,XGBoost,dataco
+0.391163,0.953824,XGBoost,dataco
+0.387774,0.955155,XGBoost,dataco
+0.384319,0.956349,XGBoost,dataco
+0.381262,0.95873,XGBoost,dataco
+0.377741,0.959818,XGBoost,dataco
+0.374419,0.961604,XGBoost,dataco
+0.371163,0.963436,XGBoost,dataco
+0.367708,0.964952,XGBoost,dataco
+0.364651,0.96756,XGBoost,dataco
+0.361063,0.968627,XGBoost,dataco
+0.358007,0.971161,XGBoost,dataco
+0.354551,0.972835,XGBoost,dataco
+0.351561,0.975659,XGBoost,dataco
+0.348771,0.979108,XGBoost,dataco
+0.345781,0.982257,XGBoost,dataco
+0.342591,0.984909,XGBoost,dataco
+0.33907,0.986659,XGBoost,dataco
+0.335947,0.989432,XGBoost,dataco
+0.332425,0.991086,XGBoost,dataco
+0.328904,0.992979,XGBoost,dataco
+0.325316,0.994516,XGBoost,dataco
+0.321528,0.995474,XGBoost,dataco
+0.31814,0.997916,XGBoost,dataco
+0.314618,0.999789,XGBoost,dataco
+0.310498,1.0,XGBoost,dataco
+0.306379,1.0,XGBoost,dataco
+0.302259,1.0,XGBoost,dataco
+0.298073,1.0,XGBoost,dataco
+0.293953,1.0,XGBoost,dataco
+0.289834,1.0,XGBoost,dataco
+0.285648,1.0,XGBoost,dataco
+0.281528,1.0,XGBoost,dataco
+0.277409,1.0,XGBoost,dataco
+0.273223,1.0,XGBoost,dataco
+0.269037,1.0,XGBoost,dataco
+0.264784,1.0,XGBoost,dataco
+0.260664,1.0,XGBoost,dataco
+0.256545,1.0,XGBoost,dataco
+0.252226,1.0,XGBoost,dataco
+0.247774,1.0,XGBoost,dataco
+0.243389,1.0,XGBoost,dataco
+0.239203,1.0,XGBoost,dataco
+0.234684,1.0,XGBoost,dataco
+0.230033,1.0,XGBoost,dataco
+0.225714,1.0,XGBoost,dataco
+0.221462,1.0,XGBoost,dataco
+0.217209,1.0,XGBoost,dataco
+0.212625,1.0,XGBoost,dataco
+0.207508,1.0,XGBoost,dataco
+0.202458,1.0,XGBoost,dataco
+0.197807,1.0,XGBoost,dataco
+0.193023,1.0,XGBoost,dataco
+0.187375,1.0,XGBoost,dataco
+0.181661,1.0,XGBoost,dataco
+0.175415,1.0,XGBoost,dataco
+0.169369,1.0,XGBoost,dataco
+0.162525,1.0,XGBoost,dataco
+0.155216,1.0,XGBoost,dataco
+0.148239,1.0,XGBoost,dataco
+0.141528,1.0,XGBoost,dataco
+0.133887,1.0,XGBoost,dataco
+0.126711,1.0,XGBoost,dataco
+0.120199,1.0,XGBoost,dataco
+0.113156,1.0,XGBoost,dataco
+0.106645,1.0,XGBoost,dataco
+0.100598,1.0,XGBoost,dataco
+0.094153,1.0,XGBoost,dataco
+0.088837,1.0,XGBoost,dataco
+0.083256,1.0,XGBoost,dataco
+0.078538,1.0,XGBoost,dataco
+0.073555,1.0,XGBoost,dataco
+0.068106,1.0,XGBoost,dataco
+0.06186,1.0,XGBoost,dataco
+0.055282,1.0,XGBoost,dataco
+0.048239,1.0,XGBoost,dataco
+0.041262,1.0,XGBoost,dataco
+0.033887,1.0,XGBoost,dataco
+0.025914,1.0,XGBoost,dataco
+0.018538,1.0,XGBoost,dataco
+0.010831,1.0,XGBoost,dataco
+0.004718,1.0,XGBoost,dataco
+0.0,1.0,XGBoost,dataco
+1.0,0.366667,Logistic Regression,casra
+1.0,0.370787,Logistic Regression,casra
+1.0,0.375,Logistic Regression,casra
+1.0,0.37931,Logistic Regression,casra
+1.0,0.383721,Logistic Regression,casra
+1.0,0.388235,Logistic Regression,casra
+1.0,0.392857,Logistic Regression,casra
+1.0,0.39759,Logistic Regression,casra
+1.0,0.402439,Logistic Regression,casra
+1.0,0.407407,Logistic Regression,casra
+1.0,0.4125,Logistic Regression,casra
+1.0,0.417722,Logistic Regression,casra
+1.0,0.423077,Logistic Regression,casra
+0.969697,0.415584,Logistic Regression,casra
+0.969697,0.421053,Logistic Regression,casra
+0.969697,0.426667,Logistic Regression,casra
+0.969697,0.432432,Logistic Regression,casra
+0.969697,0.438356,Logistic Regression,casra
+0.969697,0.444444,Logistic Regression,casra
+0.939394,0.43662,Logistic Regression,casra
+0.939394,0.442857,Logistic Regression,casra
+0.909091,0.434783,Logistic Regression,casra
+0.909091,0.441176,Logistic Regression,casra
+0.909091,0.447761,Logistic Regression,casra
+0.878788,0.439394,Logistic Regression,casra
+0.878788,0.446154,Logistic Regression,casra
+0.878788,0.453125,Logistic Regression,casra
+0.878788,0.460317,Logistic Regression,casra
+0.878788,0.467742,Logistic Regression,casra
+0.878788,0.47541,Logistic Regression,casra
+0.878788,0.483333,Logistic Regression,casra
+0.878788,0.491525,Logistic Regression,casra
+0.878788,0.5,Logistic Regression,casra
+0.848485,0.491228,Logistic Regression,casra
+0.848485,0.5,Logistic Regression,casra
+0.848485,0.509091,Logistic Regression,casra
+0.848485,0.518519,Logistic Regression,casra
+0.848485,0.528302,Logistic Regression,casra
+0.848485,0.538462,Logistic Regression,casra
+0.848485,0.54902,Logistic Regression,casra
+0.818182,0.54,Logistic Regression,casra
+0.818182,0.55102,Logistic Regression,casra
+0.818182,0.5625,Logistic Regression,casra
+0.818182,0.574468,Logistic Regression,casra
+0.818182,0.586957,Logistic Regression,casra
+0.787879,0.577778,Logistic Regression,casra
+0.787879,0.590909,Logistic Regression,casra
+0.757576,0.581395,Logistic Regression,casra
+0.757576,0.595238,Logistic Regression,casra
+0.727273,0.585366,Logistic Regression,casra
+0.727273,0.6,Logistic Regression,casra
+0.69697,0.589744,Logistic Regression,casra
+0.666667,0.578947,Logistic Regression,casra
+0.666667,0.594595,Logistic Regression,casra
+0.666667,0.611111,Logistic Regression,casra
+0.666667,0.628571,Logistic Regression,casra
+0.636364,0.617647,Logistic Regression,casra
+0.636364,0.636364,Logistic Regression,casra
+0.606061,0.625,Logistic Regression,casra
+0.575758,0.612903,Logistic Regression,casra
+0.575758,0.633333,Logistic Regression,casra
+0.545455,0.62069,Logistic Regression,casra
+0.545455,0.642857,Logistic Regression,casra
+0.545455,0.666667,Logistic Regression,casra
+0.515152,0.653846,Logistic Regression,casra
+0.515152,0.68,Logistic Regression,casra
+0.484848,0.666667,Logistic Regression,casra
+0.454545,0.652174,Logistic Regression,casra
+0.424242,0.636364,Logistic Regression,casra
+0.424242,0.666667,Logistic Regression,casra
+0.393939,0.65,Logistic Regression,casra
+0.393939,0.684211,Logistic Regression,casra
+0.363636,0.666667,Logistic Regression,casra
+0.363636,0.705882,Logistic Regression,casra
+0.363636,0.75,Logistic Regression,casra
+0.333333,0.733333,Logistic Regression,casra
+0.30303,0.714286,Logistic Regression,casra
+0.272727,0.692308,Logistic Regression,casra
+0.242424,0.666667,Logistic Regression,casra
+0.212121,0.636364,Logistic Regression,casra
+0.181818,0.6,Logistic Regression,casra
+0.151515,0.555556,Logistic Regression,casra
+0.121212,0.5,Logistic Regression,casra
+0.090909,0.428571,Logistic Regression,casra
+0.060606,0.333333,Logistic Regression,casra
+0.030303,0.2,Logistic Regression,casra
+0.030303,0.25,Logistic Regression,casra
+0.030303,0.333333,Logistic Regression,casra
+0.030303,0.5,Logistic Regression,casra
+0.0,0.0,Logistic Regression,casra
+0.0,1.0,Logistic Regression,casra
+1.0,0.366667,Random Forest,casra
+1.0,0.370787,Random Forest,casra
+1.0,0.375,Random Forest,casra
+1.0,0.37931,Random Forest,casra
+1.0,0.383721,Random Forest,casra
+1.0,0.388235,Random Forest,casra
+0.969697,0.380952,Random Forest,casra
+0.969697,0.385542,Random Forest,casra
+0.969697,0.390244,Random Forest,casra
+0.969697,0.395062,Random Forest,casra
+0.969697,0.4,Random Forest,casra
+0.939394,0.392405,Random Forest,casra
+0.939394,0.397436,Random Forest,casra
+0.939394,0.402597,Random Forest,casra
+0.909091,0.394737,Random Forest,casra
+0.909091,0.4,Random Forest,casra
+0.909091,0.405405,Random Forest,casra
+0.909091,0.410959,Random Forest,casra
+0.909091,0.416667,Random Forest,casra
+0.878788,0.408451,Random Forest,casra
+0.878788,0.414286,Random Forest,casra
+0.878788,0.42029,Random Forest,casra
+0.878788,0.426471,Random Forest,casra
+0.878788,0.432836,Random Forest,casra
+0.878788,0.439394,Random Forest,casra
+0.878788,0.446154,Random Forest,casra
+0.878788,0.453125,Random Forest,casra
+0.878788,0.460317,Random Forest,casra
+0.878788,0.467742,Random Forest,casra
+0.878788,0.47541,Random Forest,casra
+0.878788,0.483333,Random Forest,casra
+0.848485,0.474576,Random Forest,casra
+0.848485,0.482759,Random Forest,casra
+0.818182,0.473684,Random Forest,casra
+0.818182,0.482143,Random Forest,casra
+0.818182,0.490909,Random Forest,casra
+0.818182,0.5,Random Forest,casra
+0.818182,0.509434,Random Forest,casra
+0.787879,0.5,Random Forest,casra
+0.787879,0.509804,Random Forest,casra
+0.787879,0.52,Random Forest,casra
+0.757576,0.510204,Random Forest,casra
+0.727273,0.5,Random Forest,casra
+0.727273,0.510638,Random Forest,casra
+0.727273,0.521739,Random Forest,casra
+0.69697,0.511111,Random Forest,casra
+0.69697,0.522727,Random Forest,casra
+0.666667,0.511628,Random Forest,casra
+0.666667,0.52381,Random Forest,casra
+0.666667,0.536585,Random Forest,casra
+0.636364,0.525,Random Forest,casra
+0.606061,0.512821,Random Forest,casra
+0.575758,0.5,Random Forest,casra
+0.575758,0.513514,Random Forest,casra
+0.575758,0.527778,Random Forest,casra
+0.575758,0.542857,Random Forest,casra
+0.575758,0.558824,Random Forest,casra
+0.545455,0.545455,Random Forest,casra
+0.545455,0.5625,Random Forest,casra
+0.545455,0.580645,Random Forest,casra
+0.515152,0.566667,Random Forest,casra
+0.515152,0.586207,Random Forest,casra
+0.515152,0.607143,Random Forest,casra
+0.484848,0.592593,Random Forest,casra
+0.454545,0.576923,Random Forest,casra
+0.454545,0.6,Random Forest,casra
+0.424242,0.583333,Random Forest,casra
+0.393939,0.565217,Random Forest,casra
+0.393939,0.590909,Random Forest,casra
+0.363636,0.571429,Random Forest,casra
+0.333333,0.55,Random Forest,casra
+0.333333,0.578947,Random Forest,casra
+0.30303,0.555556,Random Forest,casra
+0.30303,0.588235,Random Forest,casra
+0.272727,0.5625,Random Forest,casra
+0.272727,0.6,Random Forest,casra
+0.242424,0.571429,Random Forest,casra
+0.212121,0.538462,Random Forest,casra
+0.212121,0.583333,Random Forest,casra
+0.181818,0.545455,Random Forest,casra
+0.181818,0.6,Random Forest,casra
+0.181818,0.666667,Random Forest,casra
+0.181818,0.75,Random Forest,casra
+0.181818,0.857143,Random Forest,casra
+0.151515,0.833333,Random Forest,casra
+0.121212,0.8,Random Forest,casra
+0.090909,0.75,Random Forest,casra
+0.060606,0.666667,Random Forest,casra
+0.030303,0.5,Random Forest,casra
+0.0,0.0,Random Forest,casra
+0.0,1.0,Random Forest,casra
+1.0,0.366667,XGBoost,casra
+1.0,0.370787,XGBoost,casra
+1.0,0.375,XGBoost,casra
+1.0,0.37931,XGBoost,casra
+1.0,0.383721,XGBoost,casra
+1.0,0.388235,XGBoost,casra
+1.0,0.392857,XGBoost,casra
+1.0,0.39759,XGBoost,casra
+1.0,0.402439,XGBoost,casra
+1.0,0.407407,XGBoost,casra
+0.969697,0.4,XGBoost,casra
+0.969697,0.405063,XGBoost,casra
+0.969697,0.410256,XGBoost,casra
+0.939394,0.402597,XGBoost,casra
+0.939394,0.407895,XGBoost,casra
+0.939394,0.413333,XGBoost,casra
+0.939394,0.418919,XGBoost,casra
+0.939394,0.424658,XGBoost,casra
+0.939394,0.430556,XGBoost,casra
+0.939394,0.43662,XGBoost,casra
+0.939394,0.442857,XGBoost,casra
+0.939394,0.449275,XGBoost,casra
+0.939394,0.455882,XGBoost,casra
+0.939394,0.462687,XGBoost,casra
+0.939394,0.469697,XGBoost,casra
+0.939394,0.476923,XGBoost,casra
+0.939394,0.484375,XGBoost,casra
+0.909091,0.47619,XGBoost,casra
+0.878788,0.467742,XGBoost,casra
+0.878788,0.47541,XGBoost,casra
+0.878788,0.483333,XGBoost,casra
+0.878788,0.491525,XGBoost,casra
+0.878788,0.5,XGBoost,casra
+0.878788,0.508772,XGBoost,casra
+0.848485,0.5,XGBoost,casra
+0.818182,0.490909,XGBoost,casra
+0.787879,0.481481,XGBoost,casra
+0.787879,0.490566,XGBoost,casra
+0.757576,0.480769,XGBoost,casra
+0.727273,0.470588,XGBoost,casra
+0.69697,0.46,XGBoost,casra
+0.666667,0.44898,XGBoost,casra
+0.636364,0.4375,XGBoost,casra
+0.636364,0.446809,XGBoost,casra
+0.606061,0.434783,XGBoost,casra
+0.606061,0.444444,XGBoost,casra
+0.606061,0.454545,XGBoost,casra
+0.606061,0.465116,XGBoost,casra
+0.606061,0.47619,XGBoost,casra
+0.606061,0.487805,XGBoost,casra
+0.575758,0.475,XGBoost,casra
+0.575758,0.487179,XGBoost,casra
+0.575758,0.5,XGBoost,casra
+0.575758,0.513514,XGBoost,casra
+0.575758,0.527778,XGBoost,casra
+0.575758,0.542857,XGBoost,casra
+0.545455,0.529412,XGBoost,casra
+0.545455,0.545455,XGBoost,casra
+0.515152,0.53125,XGBoost,casra
+0.484848,0.516129,XGBoost,casra
+0.484848,0.533333,XGBoost,casra
+0.454545,0.517241,XGBoost,casra
+0.454545,0.535714,XGBoost,casra
+0.454545,0.555556,XGBoost,casra
+0.454545,0.576923,XGBoost,casra
+0.424242,0.56,XGBoost,casra
+0.393939,0.541667,XGBoost,casra
+0.393939,0.565217,XGBoost,casra
+0.393939,0.590909,XGBoost,casra
+0.363636,0.571429,XGBoost,casra
+0.363636,0.6,XGBoost,casra
+0.363636,0.631579,XGBoost,casra
+0.363636,0.666667,XGBoost,casra
+0.333333,0.647059,XGBoost,casra
+0.30303,0.625,XGBoost,casra
+0.272727,0.6,XGBoost,casra
+0.242424,0.571429,XGBoost,casra
+0.242424,0.615385,XGBoost,casra
+0.212121,0.583333,XGBoost,casra
+0.181818,0.545455,XGBoost,casra
+0.181818,0.6,XGBoost,casra
+0.151515,0.555556,XGBoost,casra
+0.121212,0.5,XGBoost,casra
+0.121212,0.571429,XGBoost,casra
+0.121212,0.666667,XGBoost,casra
+0.090909,0.6,XGBoost,casra
+0.060606,0.5,XGBoost,casra
+0.030303,0.333333,XGBoost,casra
+0.0,0.0,XGBoost,casra
+0.0,0.0,XGBoost,casra
+0.0,1.0,XGBoost,casra

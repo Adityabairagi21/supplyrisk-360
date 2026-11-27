@@ -1,0 +1,12 @@
+Key,Value
+RefreshTimestamp,27 Nov 2026 · 21:18
+GlobalPeriod,01 Jan 2024 – 31 Dec 2025
+DataCoPeriod,01 Jan 2015 – 31 Jan 2018
+CaSRAPeriod,01 Jan 2025 – 01 Mar 2025
+GlobalSource,Global Supply Chain Risk & Logistics (2024–2026) · Kaggle (synthetic)
+DataCoSource,"DataCo Smart Supply Chain (Constante, Silva & Pereira, Mendeley Data, CC BY 4.0)"
+CaSRASource,CaSRA Supplier Disruption Prediction Dataset (Rahman & Rahman) — SIMULATED
+GlobalTestPeriod,19 Sep 2025 – 31 Dec 2025
+DataCoTestPeriod,13 Jun 2017 – 31 Jan 2018
+CaSRATestPeriod,20 Feb 2025 – 01 Mar 2025
+Disclaimer,"SHAP shows how the model uses each factor, not what causes disruptions. Global and CaSRA data are synthetic/simulated."

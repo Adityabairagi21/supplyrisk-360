@@ -1,0 +1,399 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 3081.3016337964109,
+            "y": 751.715298061335
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "29954c8e-c204-52c0-9ba6-9c1e967215ea",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1761.914126405414,
+            "y": 895.29080746878708
+          },
+          "nodeIndex": "casra_forecasts",
+          "nodeLineageTag": "56b00d09-98e3-5ebe-9d12-786b1d402a6e",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3365.3016337964109,
+            "y": 789.715298061335
+          },
+          "nodeIndex": "casra_indicator_effect",
+          "nodeLineageTag": "a2b60903-10b3-56ec-9ac0-d75a9964d9ca",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2151.4429614148967,
+            "y": 1070.6074930030413
+          },
+          "nodeIndex": "casra_indicators",
+          "nodeLineageTag": "e0433d19-873c-5307-b75f-2fb8dcda5335",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2279.3016337964109,
+            "y": 360.82310311962874
+          },
+          "nodeIndex": "casra_supplier_daily",
+          "nodeLineageTag": "069e7ccf-24e7-554d-907e-d3513685ab8e",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2050.6270549764249,
+            "y": 713.65779739850063
+          },
+          "nodeIndex": "casra_supplier_summary",
+          "nodeLineageTag": "c6870b1b-4986-516f-b4a8-be04f452bb3d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3649.3016337964109,
+            "y": 765.715298061335
+          },
+          "nodeIndex": "dataco_daily",
+          "nodeLineageTag": "78d02723-a6d0-553c-aae5-322fd27e3fe6",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3933.3016337964109,
+            "y": 777.715298061335
+          },
+          "nodeIndex": "dataco_daily_by_mode",
+          "nodeLineageTag": "93a7fd6d-f14e-5667-af21-968763d86ce7",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4217.3016337964109,
+            "y": 751.715298061335
+          },
+          "nodeIndex": "dataco_orders",
+          "nodeLineageTag": "2f93d88e-b1b4-5c73-b4c9-12b4b729182d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4501.3016337964109,
+            "y": 751.715298061335
+          },
+          "nodeIndex": "dataco_predictions",
+          "nodeLineageTag": "d258163d-ce11-5b33-9828-0a702a10d028",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 760.75061113198979,
+            "y": 737.18369315900736
+          },
+          "nodeIndex": "dim_task",
+          "nodeLineageTag": "543578f7-5033-59f2-a222-033ebab4d68d",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4785.3016337964109,
+            "y": 765.715298061335
+          },
+          "nodeIndex": "global_daily",
+          "nodeLineageTag": "9b6fbfe3-4754-54a2-8f62-aec28459804c",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2847.3016337964109,
+            "y": 701.715298061335
+          },
+          "nodeIndex": "global_predictions",
+          "nodeLineageTag": "0a8c2ac8-85f3-526a-8747-7f51c9a09805",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2563.3016337964109,
+            "y": 701.715298061335
+          },
+          "nodeIndex": "global_shipments",
+          "nodeLineageTag": "fb1044ef-8606-5d73-bc5e-541f19753627",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5069.3016337964109,
+            "y": 801.715298061335
+          },
+          "nodeIndex": "insights",
+          "nodeLineageTag": "0bf1d323-64e8-5dbd-9a18-75a9516cf54f",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5353.3016337964109,
+            "y": 837.715298061335
+          },
+          "nodeIndex": "meta_report",
+          "nodeLineageTag": "e7291a00-3d8d-5b38-8eda-3e68f87e18d8",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 977.96666886855735,
+            "y": 502.98968151726513
+          },
+          "nodeIndex": "ml_calibration",
+          "nodeLineageTag": "0464e164-d82d-592c-b4cd-9ba1e8e5a876",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 341.55433621323277,
+            "y": 848.874739326748
+          },
+          "nodeIndex": "ml_confusion",
+          "nodeLineageTag": "03d4c0c4-dfd2-5669-8c00-bf58a3bfff7a",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 251.881542675064,
+            "y": 235.75459895198856
+          },
+          "nodeIndex": "ml_experiments",
+          "nodeLineageTag": "1800f0e2-29c5-51c1-bf91-648249f6a418",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 628.25149477004538,
+            "y": 1103.5308253821493
+          },
+          "nodeIndex": "ml_feature_sets",
+          "nodeLineageTag": "a19b3858-139a-5cd5-9145-6606b6a09a77",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1178.4861936468428,
+            "y": 737.7736019352792
+          },
+          "nodeIndex": "ml_imbalance",
+          "nodeLineageTag": "1401bd2b-b9c7-5888-a79f-6806f5d1a318",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 508.96539893374586,
+            "y": 1457.43059612267
+          },
+          "nodeIndex": "ml_metrics",
+          "nodeLineageTag": "d9b73afc-3c92-5a13-9405-992aaf7beaea",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1477.9141264054138,
+            "y": 1239.7194989819923
+          },
+          "nodeIndex": "ml_pr",
+          "nodeLineageTag": "fbf711da-ba30-541e-a413-87364254c9e2",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 1045.3040963683129
+          },
+          "nodeIndex": "ml_probability_distribution",
+          "nodeLineageTag": "c7e9b436-2548-58bc-87b1-c521a9daa4e8",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 651.67291173018521,
+            "y": -50
+          },
+          "nodeIndex": "ml_roc",
+          "nodeLineageTag": "b3ea8cf3-98cf-5b09-a641-62024b89693f",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 543.48536887849536,
+            "y": 182.48587725756352
+          },
+          "nodeIndex": "risk_momentum",
+          "nodeLineageTag": "c4e1957a-901b-53ab-92b8-e13c084a1fab",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 919.57740825682367,
+            "y": 1093.408444509178
+          },
+          "nodeIndex": "xai_contributions",
+          "nodeLineageTag": "d726670d-d50e-5273-b68b-16c5d79026fd",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1468.8917193720113,
+            "y": 909.67696365924667
+          },
+          "nodeIndex": "xai_high_risk",
+          "nodeLineageTag": "b0162065-0fa6-5c0f-aacc-971e3b889fef",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 55.917606873448563,
+            "y": 596.06538945849707
+          },
+          "nodeIndex": "xai_importance",
+          "nodeLineageTag": "bd77d029-ff58-5d4c-8a71-cb441f6df900",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

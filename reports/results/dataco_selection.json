@@ -1,0 +1,11 @@
+{
+  "selected": [
+    "temporal",
+    "XGBoost",
+    "smote"
+  ],
+  "val_start": "2017-01-07 00:00:00",
+  "test_start": "2017-06-13 00:00:00",
+  "purged_train": 571,
+  "purged_val": 551
+}

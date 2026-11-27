@@ -1,0 +1,243 @@
+table global_shipments
+	lineageTag: fb1044ef-8606-5d73-bc5e-541f19753627
+
+	column Shipment_ID
+		dataType: string
+		lineageTag: 2bc89a6c-d9fd-5b51-bbb0-db6bb3b11918
+		summarizeBy: none
+		sourceColumn: Shipment_ID
+
+		annotation SummarizationSetBy = User
+
+	column Date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: b85ef6b8-9125-5b2d-aba8-38ea42801837
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+	column Origin_Port
+		dataType: string
+		lineageTag: 2ce78db4-dd0f-57ae-ba6b-097168adee4c
+		summarizeBy: none
+		sourceColumn: Origin_Port
+
+		annotation SummarizationSetBy = User
+
+	column Destination_Port
+		dataType: string
+		lineageTag: afbc1cec-489c-54ab-a9a6-b2279bd0ff8e
+		summarizeBy: none
+		sourceColumn: Destination_Port
+
+		annotation SummarizationSetBy = User
+
+	column Route
+		dataType: string
+		lineageTag: 2027b622-3579-57eb-b36b-2cbd208e4958
+		summarizeBy: none
+		sourceColumn: Route
+
+		annotation SummarizationSetBy = User
+
+	column Transport_Mode
+		dataType: string
+		lineageTag: 94f25b9c-aa31-5fba-a8ee-68326657481a
+		summarizeBy: none
+		sourceColumn: Transport_Mode
+
+		annotation SummarizationSetBy = User
+
+	column Product_Category
+		dataType: string
+		lineageTag: 27148e50-f367-566e-aeba-27b83c327f91
+		summarizeBy: none
+		sourceColumn: Product_Category
+
+		annotation SummarizationSetBy = User
+
+	column Distance_km
+		dataType: double
+		formatString: 0.000
+		lineageTag: 5bcafbd8-3732-5de8-8374-295eb1848343
+		summarizeBy: none
+		sourceColumn: Distance_km
+
+		annotation SummarizationSetBy = User
+
+	column Weight_MT
+		dataType: double
+		formatString: 0.000
+		lineageTag: abdf7de4-c8ef-552c-97fd-c2cb19c52c71
+		summarizeBy: none
+		sourceColumn: Weight_MT
+
+		annotation SummarizationSetBy = User
+
+	column Fuel_Price_Index
+		dataType: double
+		formatString: 0.000
+		lineageTag: 4cf9e8ff-f265-5ada-b7db-f37917860a90
+		summarizeBy: none
+		sourceColumn: Fuel_Price_Index
+
+		annotation SummarizationSetBy = User
+
+	column Geopolitical_Risk_Score
+		dataType: double
+		formatString: 0.000
+		lineageTag: 01971a62-7e51-54fd-9d3b-5710dd8bc119
+		summarizeBy: none
+		sourceColumn: Geopolitical_Risk_Score
+
+		annotation SummarizationSetBy = User
+
+	column Weather_Condition
+		dataType: string
+		lineageTag: 61c3aae7-2d66-5e01-b899-084249dcedf5
+		summarizeBy: none
+		sourceColumn: Weather_Condition
+
+		annotation SummarizationSetBy = User
+
+	column Carrier_Reliability_Score
+		dataType: double
+		formatString: 0.000
+		lineageTag: fb7c8dc2-b5c1-5fc7-900e-d759814a1d73
+		summarizeBy: none
+		sourceColumn: Carrier_Reliability_Score
+
+		annotation SummarizationSetBy = User
+
+	column LeadTimeDaysRealised
+		dataType: double
+		formatString: 0.000
+		lineageTag: 8e4e0470-8905-5108-a1e0-7c286b11ed0f
+		summarizeBy: none
+		sourceColumn: LeadTimeDaysRealised
+
+		annotation SummarizationSetBy = User
+
+	column Disrupted
+		dataType: int64
+		formatString: 0
+		lineageTag: 934685a7-0156-57cd-af5a-02694c5c93b9
+		summarizeBy: none
+		sourceColumn: Disrupted
+
+		annotation SummarizationSetBy = User
+
+	column Split
+		dataType: string
+		lineageTag: 83389c27-3733-5dd0-b98c-ec449db2cb29
+		summarizeBy: none
+		sourceColumn: Split
+
+		annotation SummarizationSetBy = User
+
+	column GeoRiskBand
+		dataType: string
+		lineageTag: bd3038a9-753c-5c46-9eea-fcc975e6c029
+		summarizeBy: none
+		sourceColumn: GeoRiskBand
+
+		annotation SummarizationSetBy = User
+
+	column CarrierReliabilityBand
+		dataType: string
+		lineageTag: 0e147f3d-01c4-5555-be4a-f5fd7115dff3
+		summarizeBy: none
+		sourceColumn: CarrierReliabilityBand
+
+		annotation SummarizationSetBy = User
+
+	column DistanceBand
+		dataType: string
+		lineageTag: 9f06441c-85a5-5a92-bc53-d6d2c2aab3b8
+		summarizeBy: none
+		sourceColumn: DistanceBand
+
+		annotation SummarizationSetBy = User
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 8f4a0859-ac03-5207-8ffc-3afd5b217259
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column Quarter
+		dataType: string
+		lineageTag: b020dafb-12cb-5eed-a0fa-c8ca4be35ea6
+		summarizeBy: none
+		sourceColumn: Quarter
+		sortByColumn: QuarterIndex
+
+		annotation SummarizationSetBy = User
+
+	column QuarterIndex
+		dataType: int64
+		formatString: 0
+		lineageTag: 14ba1e3e-37cd-59be-b2d4-b70c480f0ff2
+		summarizeBy: none
+		sourceColumn: QuarterIndex
+
+		annotation SummarizationSetBy = User
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 60e01dca-1521-5f7a-881f-f395e8d350d6
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation SummarizationSetBy = User
+
+	column Weekday
+		dataType: string
+		lineageTag: bac86a64-1a08-5682-bf8f-572e75a851be
+		summarizeBy: none
+		sourceColumn: Weekday
+		sortByColumn: WeekdayNo
+
+		annotation SummarizationSetBy = User
+
+	column WeekdayNo
+		dataType: int64
+		formatString: 0
+		lineageTag: 07794af4-a974-58ac-8155-b01434c358ef
+		summarizeBy: none
+		sourceColumn: WeekdayNo
+
+		annotation SummarizationSetBy = User
+
+	column Source
+		dataType: string
+		lineageTag: 6a56d64f-cc07-59e5-8cf3-4f117fa3531a
+		summarizeBy: none
+		sourceColumn: Source
+
+		annotation SummarizationSetBy = User
+
+	column IsSimulated
+		dataType: boolean
+		lineageTag: 97126a38-740b-53da-9833-ce08abba3880
+		summarizeBy: none
+		sourceColumn: IsSimulated
+
+		annotation SummarizationSetBy = User
+
+	partition global_shipments = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "global_shipments.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Shipment_ID", type text}, {"Date", type date}, {"Origin_Port", type text}, {"Destination_Port", type text}, {"Route", type text}, {"Transport_Mode", type text}, {"Product_Category", type text}, {"Distance_km", type number}, {"Weight_MT", type number}, {"Fuel_Price_Index", type number}, {"Geopolitical_Risk_Score", type number}, {"Weather_Condition", type text}, {"Carrier_Reliability_Score", type number}, {"LeadTimeDaysRealised", type number}, {"Disrupted", Int64.Type}, {"Split", type text}, {"GeoRiskBand", type text}, {"CarrierReliabilityBand", type text}, {"DistanceBand", type text}, {"Year", Int64.Type}, {"Quarter", type text}, {"QuarterIndex", Int64.Type}, {"MonthStart", type date}, {"Weekday", type text}, {"WeekdayNo", Int64.Type}, {"Source", type text}, {"IsSimulated", type logical}}, "en-US")
+				in
+				    Typed
+

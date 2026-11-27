@@ -1,0 +1,56 @@
+Feature,MeanAbsShap,FeatureLabel,FeatureType,Rank,Share,TaskKey,MeanAbsShapPts
+Weather_Condition,0.210732,Weather condition,Static (shipment),1,0.485458,global,21.073225
+Geopolitical_Risk_Score,0.088915,Geopolitical risk score,Static (shipment),2,0.204831,global,8.891472
+Carrier_Reliability_Score,0.028213,Carrier reliability score,Static (shipment),3,0.064993,global,2.821289
+Weight_MT,0.016861,Weight (t),Static (shipment),4,0.038842,global,1.686098
+Fuel_Price_Index,0.016374,Fuel price index,Static (shipment),5,0.037721,global,1.637428
+Destination_Port,0.015643,Destination port,Static (shipment),6,0.036036,global,1.564277
+Distance_km,0.014732,Distance (km),Static (shipment),7,0.033937,global,1.47317
+Product_Category,0.012081,Product category,Static (shipment),8,0.02783,global,1.208085
+cal_month,0.010633,Month,Static (shipment),9,0.024495,global,1.063291
+Origin_Port,0.009964,Origin port,Static (shipment),10,0.022954,global,0.996412
+cal_weekday,0.005421,Day of week,Static (shipment),11,0.012488,global,0.54209
+Transport_Mode,0.004521,Transport mode,Static (shipment),12,0.010414,global,0.452077
+Shipping Mode,0.131107,Shipping mode,Static (shipment),1,0.398933,dataco,13.110741
+hist_shipmode_rate_30d,0.048675,"Ship-mode disruption rate, past 30d",Temporal (history),2,0.148109,dataco,4.867532
+hist_shipmode_rate_7d,0.029346,"Ship-mode disruption rate, past 7d",Temporal (history),3,0.089294,dataco,2.934619
+cal_hour,0.02645,Hour of order,Static (shipment),4,0.080482,dataco,2.645011
+Days for shipment (scheduled),0.015001,Scheduled shipping days,Static (shipment),5,0.045643,dataco,1.50005
+hist_shipmode_region_rate_30d,0.013127,"Ship-mode × region disruption rate, past 30d",Temporal (history),6,0.039942,dataco,1.312677
+Order Item Discount Rate,0.005577,Discount rate,Static (shipment),7,0.016969,dataco,0.557682
+Order Region,0.004337,Order region,Static (shipment),8,0.013198,dataco,0.433733
+hist_category_n_30d,0.004206,"Category known outcomes, past 30d",Temporal (history),9,0.012796,dataco,0.42055
+hist_shipmode_region_rate_7d,0.004159,"Ship-mode × region disruption rate, past 7d",Temporal (history),10,0.012656,dataco,0.415931
+Customer Segment,0.003447,Customer segment,Static (shipment),11,0.010488,dataco,0.344688
+Order Item Product Price,0.003366,Unit price,Static (shipment),12,0.010242,dataco,0.336587
+hist_shipmode_n_30d,0.00335,"Ship-mode known outcomes, past 30d",Temporal (history),13,0.010195,dataco,0.335047
+hist_region_rate_7d,0.003349,"Region disruption rate, past 7d",Temporal (history),14,0.010189,dataco,0.334856
+hist_all_rate_7d,0.003227,"Network disruption rate, past 7d",Temporal (history),15,0.00982,dataco,0.322716
+hist_market_rate_7d,0.003034,"Market disruption rate, past 7d",Temporal (history),16,0.009231,dataco,0.303361
+cal_weekday,0.002808,Day of week,Static (shipment),17,0.008543,dataco,0.280751
+Order Item Quantity,0.002561,Quantity,Static (shipment),18,0.007793,dataco,0.256116
+hist_region_n_30d,0.002541,"Region known outcomes, past 30d",Temporal (history),19,0.007731,dataco,0.254092
+Type,0.002509,Payment type,Static (shipment),20,0.007633,dataco,0.250858
+Sales,0.002503,Order value,Static (shipment),21,0.007616,dataco,0.250297
+Category Name,0.002377,Product category,Static (shipment),22,0.007232,dataco,0.237661
+hist_market_rate_30d,0.002215,"Market disruption rate, past 30d",Temporal (history),23,0.006738,dataco,0.221457
+hist_all_n_30d,0.001919,"Network known outcomes, past 30d",Temporal (history),24,0.00584,dataco,0.191938
+hist_region_rate_30d,0.001628,"Region disruption rate, past 30d",Temporal (history),25,0.004953,dataco,0.162786
+hist_all_rate_30d,0.001564,"Network disruption rate, past 30d",Temporal (history),26,0.004759,dataco,0.156418
+cal_month,0.000983,Month,Static (shipment),27,0.002992,dataco,0.098341
+hist_category_rate_30d,0.000783,"Category disruption rate, past 30d",Temporal (history),28,0.002383,dataco,0.078329
+hist_category_rate_7d,0.000756,"Category disruption rate, past 7d",Temporal (history),29,0.002302,dataco,0.07564
+hist_market_n_30d,0.000651,"Market known outcomes, past 30d",Temporal (history),30,0.001982,dataco,0.065146
+hist_shipmode_region_n_30d,0.000611,"Ship-mode × region known outcomes, past 30d",Temporal (history),31,0.001859,dataco,0.061109
+Department Name,0.000373,Department,Static (shipment),32,0.001136,dataco,0.037319
+Market,0.000105,Market,Static (shipment),33,0.000319,dataco,0.01049
+Em_Score,0.223212,Semantic (NLP) score,Static (shipment),1,0.47014,casra,22.32122
+kg_score,0.084549,KG assessment score,Static (shipment),2,0.17808,casra,8.454859
+downtime_hours,0.077549,Downtime today (h),Static (shipment),3,0.163337,casra,7.754873
+supplier,0.037763,Supplier,Static (shipment),4,0.079538,casra,3.776271
+alerts_today,0.033531,Alerts today,Static (shipment),5,0.070625,casra,3.353109
+twitter_alert,0.010492,Social-media alert,Static (shipment),6,0.0221,casra,1.049236
+economic_risk,0.004621,Economic alert,Static (shipment),7,0.009732,casra,0.462063
+geo_risk,0.003062,Geopolitical alert,Static (shipment),8,0.006449,casra,0.306165
+weather_risk,0.0,Weather alert,Static (shipment),9,0.0,casra,0.0
+tech_risk,0.0,Technology alert,Static (shipment),10,0.0,casra,0.0

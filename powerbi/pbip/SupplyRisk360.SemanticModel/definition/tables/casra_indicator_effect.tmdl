@@ -1,0 +1,65 @@
+table casra_indicator_effect
+	lineageTag: a2b60903-10b3-56ec-9ac0-d75a9964d9ca
+
+	column IndicatorCode
+		dataType: string
+		lineageTag: ed9685e1-56d4-530f-9ab7-8a01b32f54fd
+		summarizeBy: none
+		sourceColumn: IndicatorCode
+
+		annotation SummarizationSetBy = User
+
+	column Indicator
+		dataType: string
+		lineageTag: acc99459-1310-51f0-88c9-81dac0c512a2
+		summarizeBy: none
+		sourceColumn: Indicator
+
+		annotation SummarizationSetBy = User
+
+	column DaysActive
+		dataType: int64
+		formatString: 0
+		lineageTag: 0959d0ab-7c2d-5a42-b7fd-059101b79c60
+		summarizeBy: none
+		sourceColumn: DaysActive
+
+		annotation SummarizationSetBy = User
+
+	column MeanRiskActive
+		dataType: double
+		formatString: 0.0%
+		lineageTag: bbbdb627-6486-5e17-92c7-60788651fc2c
+		summarizeBy: none
+		sourceColumn: MeanRiskActive
+
+		annotation SummarizationSetBy = User
+
+	column MeanRiskInactive
+		dataType: double
+		formatString: 0.0%
+		lineageTag: a79d2047-4e56-55f5-9a6b-e7d80c7a1ee2
+		summarizeBy: none
+		sourceColumn: MeanRiskInactive
+
+		annotation SummarizationSetBy = User
+
+	column DifferencePts
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 62cc5a9c-38ef-5970-b515-dcd5c24188fa
+		summarizeBy: none
+		sourceColumn: DifferencePts
+
+		annotation SummarizationSetBy = User
+
+	partition casra_indicator_effect = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "casra_indicator_effect.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"IndicatorCode", type text}, {"Indicator", type text}, {"DaysActive", Int64.Type}, {"MeanRiskActive", type number}, {"MeanRiskInactive", type number}, {"DifferencePts", type number}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,6 @@
+IndicatorCode,Indicator,DaysActive,MeanRiskActive,MeanRiskInactive,DifferencePts
+twitter_alert,Social-media alert,66,0.801381,0.672256,12.912555
+tech_risk,Technology,21,0.73067,0.684856,4.581332
+geo_risk,Geopolitical,48,0.709941,0.684418,2.552333
+economic_risk,Economic,53,0.675599,0.687512,-1.191319
+weather_risk,Weather,33,0.665808,0.687662,-2.185371

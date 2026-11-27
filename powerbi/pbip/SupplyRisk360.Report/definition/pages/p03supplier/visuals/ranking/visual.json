@@ -1,0 +1,239 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "ranking",
+  "position": {
+    "x": 102,
+    "y": 172,
+    "z": 1000,
+    "height": 236,
+    "width": 532,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "casra_supplier_summary"
+                    }
+                  },
+                  "Property": "RiskRank"
+                }
+              },
+              "queryRef": "casra_supplier_summary.RiskRank",
+              "nativeQueryRef": "RiskRank"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "casra_supplier_summary"
+                    }
+                  },
+                  "Property": "Supplier"
+                }
+              },
+              "queryRef": "casra_supplier_summary.Supplier",
+              "nativeQueryRef": "Supplier"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "casra_supplier_summary"
+                    }
+                  },
+                  "Property": "MeanRisk"
+                }
+              },
+              "queryRef": "casra_supplier_summary.MeanRisk",
+              "nativeQueryRef": "MeanRisk"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "casra_supplier_summary"
+                    }
+                  },
+                  "Property": "HighRiskDaysShare"
+                }
+              },
+              "queryRef": "casra_supplier_summary.HighRiskDaysShare",
+              "nativeQueryRef": "HighRiskDaysShare"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "casra_supplier_summary"
+                    }
+                  },
+                  "Property": "Trend"
+                }
+              },
+              "queryRef": "casra_supplier_summary.Trend",
+              "nativeQueryRef": "Trend"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "casra_supplier_summary"
+                    }
+                  },
+                  "Property": "TrendDelta"
+                }
+              },
+              "queryRef": "casra_supplier_summary.TrendDelta",
+              "nativeQueryRef": "TrendDelta"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "casra_supplier_summary"
+                    }
+                  },
+                  "Property": "RiskTier"
+                }
+              },
+              "queryRef": "casra_supplier_summary.RiskTier",
+              "nativeQueryRef": "RiskTier"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "casra_supplier_summary"
+                  }
+                },
+                "Property": "RiskRank"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_Measures"
+                        }
+                      },
+                      "Property": "Supplier Tier Color"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "casra_supplier_summary.RiskTier"
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

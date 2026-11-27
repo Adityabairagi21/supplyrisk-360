@@ -1,0 +1,54 @@
+table insights
+	lineageTag: 0bf1d323-64e8-5dbd-9a18-75a9516cf54f
+
+	column InsightId
+		dataType: string
+		lineageTag: 13f01e66-cdde-5dfe-a8ad-eb5726d107d8
+		summarizeBy: none
+		sourceColumn: InsightId
+
+		annotation SummarizationSetBy = User
+
+	column Page
+		dataType: string
+		lineageTag: 5152130a-d04f-553e-8a40-0052a163b360
+		summarizeBy: none
+		sourceColumn: Page
+
+		annotation SummarizationSetBy = User
+
+	column Title
+		dataType: string
+		lineageTag: 76b452d1-fd15-5dca-9e6f-c5d80c969607
+		summarizeBy: none
+		sourceColumn: Title
+
+		annotation SummarizationSetBy = User
+
+	column Text
+		dataType: string
+		lineageTag: c3746be8-b13e-5743-a3e3-cb1640cdc061
+		summarizeBy: none
+		sourceColumn: Text
+
+		annotation SummarizationSetBy = User
+
+	column Value
+		dataType: double
+		formatString: 0.000
+		lineageTag: c055eff9-d7ce-59d1-a06f-48e9ad0e52bb
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = User
+
+	partition insights = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "insights.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"InsightId", type text}, {"Page", type text}, {"Title", type text}, {"Text", type text}, {"Value", type number}}, "en-US")
+				in
+				    Typed
+

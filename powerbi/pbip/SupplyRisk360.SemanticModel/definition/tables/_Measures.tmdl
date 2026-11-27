@@ -1,0 +1,320 @@
+table _Measures
+	lineageTag: 29954c8e-c204-52c0-9ba6-9c1e967215ea
+
+	measure 'Total Shipments' = COUNTROWS ( global_shipments )
+		formatString: #,0
+		lineageTag: 7cc93adc-8dd9-5172-8d01-e8e9b303b2d1
+
+	measure 'Disrupted Shipments' = CALCULATE ( COUNTROWS ( global_shipments ), global_shipments[Disrupted] = 1 )
+		formatString: #,0
+		lineageTag: 4aa98bc9-0dc2-5a9b-b41d-01e3f25f2030
+
+	measure 'Disruption Rate' = DIVIDE ( [Disrupted Shipments], [Total Shipments] )
+		formatString: 0.0%
+		lineageTag: 6b67244f-b736-53f4-b9bf-c0fe7cd72633
+
+	measure 'Overall Disruption Rate' = CALCULATE ( [Disruption Rate], REMOVEFILTERS ( global_shipments ) )
+		formatString: 0.0%
+		lineageTag: cf7843f8-0c5c-58a1-93f7-147fea607b82
+
+	measure 'Previous Period Disruption Rate' =
+			VAR _min = MIN ( global_shipments[Date] )
+			VAR _max = MAX ( global_shipments[Date] )
+			VAR _span = INT ( _max - _min ) + 1
+			RETURN
+			    CALCULATE (
+			        [Disruption Rate],
+			        REMOVEFILTERS ( global_shipments[Date] ),
+			        global_shipments[Date] >= _min - _span,
+			        global_shipments[Date] < _min
+			    )
+		formatString: 0.0%
+		lineageTag: 4f5e8679-d751-5c5e-98e9-28143596c538
+
+	measure 'Disruption Rate Change pts' =
+			VAR _prev = [Previous Period Disruption Rate]
+			RETURN IF ( NOT ISBLANK ( _prev ), ( [Disruption Rate] - _prev ) * 100 )
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 91ca16f6-db8e-5c4f-b500-a65f1a53663c
+
+	measure 'Disruption Rate Change Label' =
+			VAR _d = [Disruption Rate Change pts]
+			RETURN IF ( ISBLANK ( _d ), "Full period selected", FORMAT ( _d, "+0.0;-0.0" ) & " pts vs previous period" )
+		lineageTag: 4829e591-c94a-5422-8c61-1d55b8171df2
+
+	measure 'QoQ Change pts' =
+			VAR _q = SELECTEDVALUE ( global_shipments[QuarterIndex] )
+			VAR _cur = [Disruption Rate]
+			VAR _prev =
+			    CALCULATE ( [Disruption Rate], REMOVEFILTERS ( global_shipments[Quarter], global_shipments[QuarterIndex] ),
+			                global_shipments[QuarterIndex] = _q - 1 )
+			RETURN IF ( NOT ISBLANK ( _prev ), ( _cur - _prev ) * 100 )
+		formatString: +0.0;-0.0;0.0
+		lineageTag: ecbdb92e-1a4b-59e2-b298-505e96c1570a
+
+	measure 'Scored Shipments' = COUNTROWS ( global_predictions )
+		formatString: #,0
+		lineageTag: 647b6007-be85-5b46-bf3f-663868f3f0b9
+
+	measure 'High-Risk Shipments' = CALCULATE ( COUNTROWS ( global_predictions ), global_predictions[RiskTier] = "High" )
+		formatString: #,0
+		lineageTag: 7282d694-5891-5ea8-9b01-1e914b94d373
+
+	measure 'High-Risk Share' = DIVIDE ( [High-Risk Shipments], [Scored Shipments] )
+		formatString: 0.0%
+		lineageTag: 85135ce1-174a-5b82-a4fb-e54620342b79
+
+	measure 'Avg Predicted Risk' = AVERAGE ( global_predictions[Probability] )
+		formatString: 0.0%
+		lineageTag: 1bc8e791-ac12-5f53-9806-3f01b6fea38c
+
+	measure 'High-Risk KPI Subtitle' = "of " & FORMAT ( [Scored Shipments], "#,0" ) & " scored test shipments (" & FORMAT ( [High-Risk Share], "0%" ) & ")"
+		lineageTag: af3895f6-1eed-5c35-b800-849f5879afb0
+
+	measure 'Daily Rate' = AVERAGE ( global_daily[Rate] )
+		formatString: 0.0%
+		lineageTag: 945ec7b9-c263-54ad-b0b6-ae5031813c81
+
+	measure 'Rolling 7d Rate' = AVERAGE ( global_daily[Roll7Rate] )
+		formatString: 0.0%
+		lineageTag: c97b174f-5d88-5008-8846-84f794322f2a
+
+	measure 'Rolling 30d Rate' = AVERAGE ( global_daily[Roll30Rate] )
+		formatString: 0.0%
+		lineageTag: b8b77257-8af9-597b-9c65-b8de763f9120
+
+	measure 'Order Lines Shipped' = CALCULATE ( COUNTROWS ( dataco_orders ), dataco_orders[IsCancelled] = FALSE () )
+		formatString: #,0
+		lineageTag: ca86508e-ca5a-5454-964f-aae5b71ffd60
+
+	measure 'Late Order Lines' = CALCULATE ( COUNTROWS ( dataco_orders ), dataco_orders[IsCancelled] = FALSE (), dataco_orders[Late] = 1 )
+		formatString: #,0
+		lineageTag: a2b09627-6309-5a0b-9e50-1780aa9dc585
+
+	measure 'Late Rate' = DIVIDE ( [Late Order Lines], [Order Lines Shipped] )
+		formatString: 0.0%
+		lineageTag: 57364d05-8c9a-5579-97a1-8cd702272727
+
+	measure 'Overall Late Rate' = CALCULATE ( [Late Rate], REMOVEFILTERS ( dataco_orders ) )
+		formatString: 0.0%
+		lineageTag: 45b580fd-99eb-588a-9612-efe82f0931e3
+
+	measure 'Cancelled Order Lines' = CALCULATE ( COUNTROWS ( dataco_orders ), dataco_orders[IsCancelled] = TRUE () )
+		formatString: #,0
+		lineageTag: 88e93697-82f8-5563-a034-d9dfdb6413d9
+
+	measure 'Supplier Mean Risk' = AVERAGE ( casra_supplier_daily[RiskScore] )
+		formatString: 0.0%
+		lineageTag: 229692ee-1811-577f-936d-04f372295d47
+
+	measure 'Supplier Mean Risk 7d' = AVERAGE ( casra_supplier_daily[RiskScore7d] )
+		formatString: 0.0%
+		lineageTag: 65e04ce4-7feb-54e3-a797-01abf73705d7
+
+	measure 'Alert Day Share' = AVERAGE ( casra_indicators[Active] )
+		formatString: 0.0%
+		lineageTag: 49879d19-ae9e-5f14-a777-15476134b646
+
+	measure 'Supplier Downtime Hours' = SUM ( casra_supplier_daily[DowntimeHours] )
+		formatString: #,0
+		lineageTag: de5831f5-7c5c-5e77-8feb-a939017929cb
+
+	measure 'Selected Model' = CALCULATE ( SELECTEDVALUE ( ml_experiments[Model] ), ml_experiments[Selected] = TRUE () )
+		lineageTag: 132bdc8b-ea4c-5eff-ad6b-ac8e8a9694d4
+
+	measure 'Selected Model Detail' =
+			CALCULATE (
+			    SELECTEDVALUE ( ml_experiments[FeatureSet] ) & " features · " &
+			        SUBSTITUTE ( SELECTEDVALUE ( ml_experiments[Strategy] ), "_", " " ),
+			    ml_experiments[Selected] = TRUE ()
+			)
+		lineageTag: bf52b709-87c7-5699-b14e-dfa633c98b8a
+
+	measure 'Selected ROC-AUC' = CALCULATE ( MAX ( ml_experiments[TestROCAUC] ), ml_experiments[Selected] = TRUE () )
+		formatString: 0.000
+		lineageTag: a8a7664d-8c6b-5d62-8bd1-795e5bb2a7c3
+
+	measure 'Selected ROC-AUC CI' =
+			"95% CI " &
+			FORMAT ( CALCULATE ( MAX ( ml_experiments[TestROCAUC_CI_Low] ), ml_experiments[Selected] = TRUE () ), "0.000" ) & " – " &
+			FORMAT ( CALCULATE ( MAX ( ml_experiments[TestROCAUC_CI_High] ), ml_experiments[Selected] = TRUE () ), "0.000" )
+		lineageTag: d8a0cf62-a886-5017-bdf2-f3e0fa8b3f55
+
+	measure 'Selected PR-AUC' = CALCULATE ( MAX ( ml_experiments[TestPRAUC] ), ml_experiments[Selected] = TRUE () )
+		formatString: 0.000
+		lineageTag: 5e14d661-8b84-57e3-8ee0-d5acba826838
+
+	measure 'Base Rate PR-AUC' = CALCULATE ( MAX ( ml_metrics[Value] ), ml_metrics[Model] = "Majority baseline", ml_metrics[Metric] = "PR-AUC" )
+		formatString: 0.000
+		lineageTag: 6ff93d95-a602-5350-95a9-4cfed9179731
+
+	measure 'PR-AUC Lift' = DIVIDE ( [Selected PR-AUC], [Base Rate PR-AUC] )
+		formatString: 0.000
+		lineageTag: 10b70c4d-004c-5020-acf2-483ed889dcca
+
+	measure 'PR-AUC Subtitle' = "Base rate " & FORMAT ( [Base Rate PR-AUC], "0.000" ) & " · lift ×" & FORMAT ( [PR-AUC Lift], "0.00" )
+		lineageTag: 0eeb0dee-0127-5c07-96f5-74b5020666ad
+
+	measure 'Selected Recall' = CALCULATE ( MAX ( ml_experiments[TestRecall] ), ml_experiments[Selected] = TRUE () )
+		formatString: 0.0%
+		lineageTag: 848f69a5-b85d-5f57-8cbd-f963da190a34
+
+	measure 'Selected Precision' = CALCULATE ( MAX ( ml_experiments[TestPrecision] ), ml_experiments[Selected] = TRUE () )
+		formatString: 0.0%
+		lineageTag: 9f0e3c95-3b04-5843-9aa3-f829dde10a13
+
+	measure 'Selected Threshold' = CALCULATE ( MAX ( ml_experiments[Threshold] ), ml_experiments[Selected] = TRUE () )
+		formatString: 0.000
+		lineageTag: 6f77d4b5-340f-58dc-8560-4b6f64545548
+
+	measure 'Confusion Count (Selected)' =
+			VAR _m = [Selected Model]
+			RETURN CALCULATE ( SUM ( ml_confusion[Count] ), ml_confusion[Model] = _m )
+		formatString: #,0
+		lineageTag: d8e34162-5581-5a8c-bb49-ac7e1fd3833d
+
+	measure 'Actual Negative (Selected)' =
+			VAR _m = [Selected Model]
+			RETURN CALCULATE ( SUM ( ml_probability_distribution[ActualNegative] ), ml_probability_distribution[Model] = _m )
+		formatString: #,0
+		lineageTag: 47e7dfb4-b893-50c9-951c-906c90d9b4a0
+
+	measure 'Actual Positive (Selected)' =
+			VAR _m = [Selected Model]
+			RETURN CALCULATE ( SUM ( ml_probability_distribution[ActualPositive] ), ml_probability_distribution[Model] = _m )
+		formatString: #,0
+		lineageTag: dde36b35-4ed6-50f1-9661-eaee91158894
+
+	measure 'Metric Value' = SUM ( ml_metrics[Value] )
+		formatString: 0.000
+		lineageTag: ceabc9ad-4966-5e6e-b2e8-b3ce96268ada
+
+	measure 'Mean |SHAP| pts' = SUM ( xai_importance[MeanAbsShapPts] )
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 12db7272-fc93-5a28-a954-b6326da2ceb4
+
+	measure 'Attribution Share' = SUM ( xai_importance[Share] )
+		formatString: 0.0%
+		lineageTag: b2a7fabe-a031-55ec-b050-3a00c5fc705c
+
+	measure 'SHAP pts' = SUM ( xai_contributions[ShapPts] )
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 4e49d2b9-a9a6-5116-a4ee-223aa2773dc6
+
+	measure 'Explained Record' = SELECTEDVALUE ( xai_contributions[RecordId], "Select a record" )
+		lineageTag: 5c484245-263d-5fb0-a2c5-fddf72eded00
+
+	measure 'Risk Tier Color' =
+			SWITCH (
+			    SELECTEDVALUE ( global_predictions[RiskTier] ),
+			    "High", "#F04452",
+			    "Medium", "#F5A623",
+			    "Low", "#22C55E",
+			    "#94A3B8"
+			)
+		lineageTag: f6fe08f1-4348-5792-af31-3c80796c1037
+
+	measure 'Supplier Tier Color' =
+			SWITCH ( SELECTEDVALUE ( casra_supplier_summary[RiskTier] ),
+			    "High", "#F04452", "Medium", "#F5A623", "Low", "#22C55E", "#94A3B8" )
+		lineageTag: 28113ab8-cb98-52d9-ac01-f21ad4cfd687
+
+	measure 'XAI Tier Color' =
+			SWITCH ( SELECTEDVALUE ( xai_high_risk[RiskTier] ),
+			    "High", "#F04452", "Medium", "#F5A623", "Low", "#22C55E", "#94A3B8" )
+		lineageTag: 26110d44-cfbb-57b0-8245-4cf33c63ac8f
+
+	measure 'SHAP Bar Color' = IF ( [SHAP pts] >= 0, "#F04452", "#22C55E" )
+		lineageTag: 61eb697e-c78f-50bc-b1de-93e2e73ebf48
+
+	measure 'Momentum Color' = SWITCH ( SELECTEDVALUE ( risk_momentum[Signal] ), "Increasing", "#F04452", "Decreasing", "#22C55E", "#64748B" )
+		lineageTag: ba33dc1e-4a6b-5545-9cc4-1abbbaa56322
+
+	measure 'Global Period' = LOOKUPVALUE ( meta_report[Value], meta_report[Key], "GlobalPeriod" )
+		lineageTag: 4c84f09d-f23f-592f-84e1-2088f07c4b77
+
+	measure 'DataCo Period' = LOOKUPVALUE ( meta_report[Value], meta_report[Key], "DataCoPeriod" )
+		lineageTag: cea04fc2-d730-5b1a-b5f3-9ebf78cb586b
+
+	measure 'CaSRA Period' = LOOKUPVALUE ( meta_report[Value], meta_report[Key], "CaSRAPeriod" )
+		lineageTag: eeee173f-0a19-5ef8-89dc-b98d092b25bb
+
+	measure Refreshed = "Refreshed " & LOOKUPVALUE ( meta_report[Value], meta_report[Key], "RefreshTimestamp" )
+		lineageTag: a8fee0a9-404e-5205-be6c-24f4e6ca47d3
+
+	measure 'Header Global' = [Global Period] & "   ·   " & [Refreshed]
+		lineageTag: 40f46eca-6180-5fbd-9cb7-5e8badb6354e
+
+	measure 'Header CaSRA' = [CaSRA Period] & "   ·   " & [Refreshed]
+		lineageTag: ec196a74-e719-5a21-96cd-dfeacd7a37a0
+
+	measure 'Header Models' = "Test period per task   ·   " & [Refreshed]
+		lineageTag: 9eddbd22-3a34-5b95-9b35-383e9516afdd
+
+	measure 'Period Label' = FORMAT ( MIN ( global_shipments[Date] ), "mmm yyyy" ) & " – " & FORMAT ( MAX ( global_shipments[Date] ), "mmm yyyy" )
+		lineageTag: a8e009b1-1cc3-5ef7-abb4-9b0f45884493
+
+	measure 'Delivered Label' = FORMAT ( [Total Shipments] - [Disrupted Shipments], "#,0" ) & " delivered without disruption"
+		lineageTag: 4daaefcb-f52d-566d-b9df-e957d46462df
+
+	measure 'Recall Subtitle' = "Precision " & FORMAT ( [Selected Precision], "0%" ) & " · threshold " & FORMAT ( [Selected Threshold], "0.00" )
+		lineageTag: 146a62fe-5a98-5c72-b5d5-d243830c5989
+
+	measure 'ROC TPR' = AVERAGE ( ml_roc[TPR] )
+		formatString: 0.0%
+		lineageTag: 748103c0-ceaa-5b41-95dd-093dc125da67
+
+	measure 'PR Precision' = AVERAGE ( ml_pr[Precision] )
+		formatString: 0.0%
+		lineageTag: 4d0ae319-3b2c-5b98-9881-73418be23400
+
+	measure 'DataCo Roll30 Rate' = AVERAGE ( dataco_daily_by_mode[Roll30Rate] )
+		formatString: 0.0%
+		lineageTag: 929201a3-0df8-5e4b-a7b0-0bb405cbefc0
+
+	measure 'Imbalance PR-AUC' =
+			VAR _fs = CALCULATE ( SELECTEDVALUE ( ml_experiments[FeatureSet] ), ml_experiments[Selected] = TRUE () )
+			RETURN CALCULATE ( AVERAGE ( ml_imbalance[TestPRAUC] ), ml_imbalance[FeatureSet] = _fs )
+		formatString: 0.000
+		lineageTag: 9a8f3810-d7df-50ec-b13e-26c05addc7a6
+
+	measure 'Default Record' =
+			VAR _t = TOPN ( 1, xai_high_risk, xai_high_risk[Probability], DESC )
+			RETURN MAXX ( _t, xai_high_risk[RecordId] )
+		lineageTag: 3ab08789-0527-5ac8-9813-d48c2ff1dcc9
+
+	measure 'SHAP pts (Explained)' =
+			IF (
+			    ISFILTERED ( xai_contributions[RecordId] ),
+			    [SHAP pts],
+			    VAR _r = [Default Record]
+			    RETURN CALCULATE ( [SHAP pts], xai_contributions[RecordId] = _r )
+			)
+		formatString: +0.0;-0.0;0.0
+		lineageTag: ec8c4278-1f86-514d-957f-c432fcd9ddbc
+
+	measure 'SHAP Bar Color (Explained)' = IF ( [SHAP pts (Explained)] >= 0, "#F04452", "#22C55E" )
+		lineageTag: ca40f71e-f973-56fe-97b5-6eed13184c08
+
+	measure 'Explained Record Label' = "Record " & IF ( ISFILTERED ( xai_contributions[RecordId] ), SELECTEDVALUE ( xai_contributions[RecordId] ), [Default Record] & " (highest risk)" )
+		lineageTag: c3893d6f-d5fa-5801-92d7-2db38d340d21
+
+	measure 'Avg Predicted Risk (n≥5)' = IF ( [Scored Shipments] >= 5, [Avg Predicted Risk] )
+		formatString: 0.0%
+		lineageTag: a84c7efa-93e0-595a-8c2c-f811dead53a9
+
+	column Value
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6aee55c2-1a9c-58ae-a18c-f1633f2d4f87
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW("Value", 0)
+

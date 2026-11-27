@@ -1,0 +1,47 @@
+table ml_roc
+	lineageTag: b3ea8cf3-98cf-5b09-a641-62024b89693f
+
+	column FPR
+		dataType: double
+		formatString: 0.000
+		lineageTag: 7a700ef3-40d2-59b4-a02c-2eb93b9cb7b8
+		summarizeBy: none
+		sourceColumn: FPR
+
+		annotation SummarizationSetBy = User
+
+	column TPR
+		dataType: double
+		formatString: 0.000
+		lineageTag: 38c49720-ffad-5940-84de-191bf4f49c9f
+		summarizeBy: none
+		sourceColumn: TPR
+
+		annotation SummarizationSetBy = User
+
+	column Model
+		dataType: string
+		lineageTag: b5647ef9-6a9a-5cc2-8c43-b2bc593d8a4d
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = User
+
+	column TaskKey
+		dataType: string
+		lineageTag: d4835c47-e0a7-59fc-84cd-f409579b67e0
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	partition ml_roc = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "ml_roc.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"FPR", type number}, {"TPR", type number}, {"Model", type text}, {"TaskKey", type text}}, "en-US")
+				in
+				    Typed
+

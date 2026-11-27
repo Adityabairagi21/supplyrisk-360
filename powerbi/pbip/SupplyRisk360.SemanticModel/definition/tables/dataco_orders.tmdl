@@ -1,0 +1,252 @@
+table dataco_orders
+	lineageTag: 2f93d88e-b1b4-5c73-b4c9-12b4b729182d
+
+	column OrderItemId
+		dataType: int64
+		formatString: 0
+		lineageTag: 16d79ea8-f360-5e9f-839d-968398789e60
+		summarizeBy: none
+		sourceColumn: OrderItemId
+
+		annotation SummarizationSetBy = User
+
+	column OrderId
+		dataType: int64
+		formatString: 0
+		lineageTag: 96dfd88f-8385-529b-8d30-9a2dd5fed4e4
+		summarizeBy: none
+		sourceColumn: OrderId
+
+		annotation SummarizationSetBy = User
+
+	column OrderDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		lineageTag: 2e05f6de-593d-54c9-ae3b-61669b24c0f5
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+		annotation SummarizationSetBy = User
+
+	column ShipDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		lineageTag: da93e364-8891-522a-adc0-dd3e37472f56
+		summarizeBy: none
+		sourceColumn: ShipDate
+
+		annotation SummarizationSetBy = User
+
+	column ShippingMode
+		dataType: string
+		lineageTag: 4318c2e9-401b-5fdc-ab10-0794e64b3b8c
+		summarizeBy: none
+		sourceColumn: ShippingMode
+
+		annotation SummarizationSetBy = User
+
+	column Market
+		dataType: string
+		lineageTag: c8271ba8-3441-5c03-ac9d-1912fdf7b49f
+		summarizeBy: none
+		sourceColumn: Market
+
+		annotation SummarizationSetBy = User
+
+	column OrderRegion
+		dataType: string
+		lineageTag: 5cbdd322-ccb6-57eb-a278-61030f6b81e3
+		summarizeBy: none
+		sourceColumn: OrderRegion
+
+		annotation SummarizationSetBy = User
+
+	column OrderCountry
+		dataType: string
+		lineageTag: dd360823-73ec-5d2b-ac94-f61acc92fd72
+		summarizeBy: none
+		sourceColumn: OrderCountry
+
+		annotation SummarizationSetBy = User
+
+	column Category
+		dataType: string
+		lineageTag: fbb71dbe-2c15-5898-8938-810352b551cc
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = User
+
+	column Department
+		dataType: string
+		lineageTag: c4e3f269-2c74-5c7b-bc36-fdae2e626f68
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = User
+
+	column CustomerSegment
+		dataType: string
+		lineageTag: c0fd4a09-3920-5b6c-bb0c-524aa4b6f7d7
+		summarizeBy: none
+		sourceColumn: CustomerSegment
+
+		annotation SummarizationSetBy = User
+
+	column PaymentType
+		dataType: string
+		lineageTag: c529d795-df89-59c0-b716-ac2b951f0b6a
+		summarizeBy: none
+		sourceColumn: PaymentType
+
+		annotation SummarizationSetBy = User
+
+	column ScheduledDays
+		dataType: int64
+		formatString: 0
+		lineageTag: 2f89fd68-df22-50e6-a0a4-95a714e43048
+		summarizeBy: none
+		sourceColumn: ScheduledDays
+
+		annotation SummarizationSetBy = User
+
+	column RealDaysRealised
+		dataType: int64
+		formatString: 0
+		lineageTag: d79eea05-2b7f-5dea-bc18-6cb88eed5f76
+		summarizeBy: none
+		sourceColumn: RealDaysRealised
+
+		annotation SummarizationSetBy = User
+
+	column Late
+		dataType: int64
+		formatString: 0
+		lineageTag: 63d09d37-1973-5e9d-8513-dfb966da416f
+		summarizeBy: none
+		sourceColumn: Late
+
+		annotation SummarizationSetBy = User
+
+	column DeliveryStatus
+		dataType: string
+		lineageTag: fc00a407-afa7-5536-9899-b5dfeaa0e9f8
+		summarizeBy: none
+		sourceColumn: DeliveryStatus
+
+		annotation SummarizationSetBy = User
+
+	column IsCancelled
+		dataType: boolean
+		lineageTag: 3ebcc387-2cd8-5a00-9fb0-3d89c5e650d8
+		summarizeBy: none
+		sourceColumn: IsCancelled
+
+		annotation SummarizationSetBy = User
+
+	column Sales
+		dataType: double
+		formatString: 0.000
+		lineageTag: 29f89331-d617-5dc2-be58-f77ff9f73d20
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = User
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: dd791d8b-711d-5c56-a3a3-54e451ab7809
+		summarizeBy: none
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = User
+
+	column Split
+		dataType: string
+		lineageTag: eac8d223-b679-5f33-b256-a9c32d35f642
+		summarizeBy: none
+		sourceColumn: Split
+
+		annotation SummarizationSetBy = User
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: f0cc331f-c230-545f-8d0d-3e325944af81
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column Quarter
+		dataType: string
+		lineageTag: 98ad0915-5c2a-5b2f-83d6-2c22d9abc70c
+		summarizeBy: none
+		sourceColumn: Quarter
+		sortByColumn: QuarterIndex
+
+		annotation SummarizationSetBy = User
+
+	column QuarterIndex
+		dataType: int64
+		formatString: 0
+		lineageTag: 4a7a8e6b-51f8-5be9-8a56-ab7a2dc83727
+		summarizeBy: none
+		sourceColumn: QuarterIndex
+
+		annotation SummarizationSetBy = User
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 42bbd673-825c-54ec-8afd-e61b7abfa074
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation SummarizationSetBy = User
+
+	column Weekday
+		dataType: string
+		lineageTag: 33409dae-ddc1-58c2-9bf2-84e15dd91d4a
+		summarizeBy: none
+		sourceColumn: Weekday
+		sortByColumn: WeekdayNo
+
+		annotation SummarizationSetBy = User
+
+	column WeekdayNo
+		dataType: int64
+		formatString: 0
+		lineageTag: cbf83b79-fda3-5ecd-8367-b954c8785dea
+		summarizeBy: none
+		sourceColumn: WeekdayNo
+
+		annotation SummarizationSetBy = User
+
+	column Source
+		dataType: string
+		lineageTag: fea8ce6c-51c6-551f-a2b3-f260a2ad9655
+		summarizeBy: none
+		sourceColumn: Source
+
+		annotation SummarizationSetBy = User
+
+	column IsSimulated
+		dataType: boolean
+		lineageTag: 49ae1d58-bed2-524f-8087-cacae70e1d2a
+		summarizeBy: none
+		sourceColumn: IsSimulated
+
+		annotation SummarizationSetBy = User
+
+	partition dataco_orders = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "dataco_orders.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"OrderItemId", Int64.Type}, {"OrderId", Int64.Type}, {"OrderDate", type datetime}, {"ShipDate", type datetime}, {"ShippingMode", type text}, {"Market", type text}, {"OrderRegion", type text}, {"OrderCountry", type text}, {"Category", type text}, {"Department", type text}, {"CustomerSegment", type text}, {"PaymentType", type text}, {"ScheduledDays", Int64.Type}, {"RealDaysRealised", Int64.Type}, {"Late", Int64.Type}, {"DeliveryStatus", type text}, {"IsCancelled", type logical}, {"Sales", type number}, {"Quantity", Int64.Type}, {"Split", type text}, {"Year", Int64.Type}, {"Quarter", type text}, {"QuarterIndex", Int64.Type}, {"MonthStart", type date}, {"Weekday", type text}, {"WeekdayNo", Int64.Type}, {"Source", type text}, {"IsSimulated", type logical}}, "en-US")
+				in
+				    Typed
+

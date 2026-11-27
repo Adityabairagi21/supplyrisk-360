@@ -1,0 +1,79 @@
+table xai_contributions
+	lineageTag: d726670d-d50e-5273-b68b-16c5d79026fd
+
+	column Feature
+		dataType: string
+		lineageTag: c474488a-6854-5799-918a-698fe772576f
+		summarizeBy: none
+		sourceColumn: Feature
+
+		annotation SummarizationSetBy = User
+
+	column ShapValue
+		dataType: double
+		formatString: 0.000
+		lineageTag: 1ff83520-2692-5dde-8733-8d7ec57b70b7
+		summarizeBy: none
+		sourceColumn: ShapValue
+
+		annotation SummarizationSetBy = User
+
+	column ShapPts
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		lineageTag: bcbf2c3b-fbef-5a29-b292-ddd2e452c679
+		summarizeBy: none
+		sourceColumn: ShapPts
+
+		annotation SummarizationSetBy = User
+
+	column FeatureLabel
+		dataType: string
+		lineageTag: 81b171f3-4118-58c6-87fd-41a40a67d29c
+		summarizeBy: none
+		sourceColumn: FeatureLabel
+
+		annotation SummarizationSetBy = User
+
+	column FeatureValue
+		dataType: string
+		lineageTag: 1ffbe9c2-496b-5411-9562-0d0ee4956c7e
+		summarizeBy: none
+		sourceColumn: FeatureValue
+
+		annotation SummarizationSetBy = User
+
+	column RecordId
+		dataType: string
+		lineageTag: 148b1904-b0dd-5794-a597-76db6d786829
+		summarizeBy: none
+		sourceColumn: RecordId
+
+		annotation SummarizationSetBy = User
+
+	column TaskKey
+		dataType: string
+		lineageTag: 259aa650-d474-5699-9803-291c384a4e23
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	column FeatureType
+		dataType: string
+		lineageTag: 0b102a34-81eb-57e2-b7ee-97a5f02e3470
+		summarizeBy: none
+		sourceColumn: FeatureType
+
+		annotation SummarizationSetBy = User
+
+	partition xai_contributions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "xai_contributions.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Feature", type text}, {"ShapValue", type number}, {"ShapPts", type number}, {"FeatureLabel", type text}, {"FeatureValue", type text}, {"RecordId", type text}, {"TaskKey", type text}, {"FeatureType", type text}}, "en-US")
+				in
+				    Typed
+

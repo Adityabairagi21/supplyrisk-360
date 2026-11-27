@@ -1,0 +1,88 @@
+table ml_metrics
+	lineageTag: d9b73afc-3c92-5a13-9405-992aaf7beaea
+
+	column TaskKey
+		dataType: string
+		lineageTag: b5e2c41b-6706-5af3-8263-c88bdb48437d
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	column Dataset
+		dataType: string
+		lineageTag: ba355510-9978-5502-b3c9-12fea9cad302
+		summarizeBy: none
+		sourceColumn: Dataset
+
+		annotation SummarizationSetBy = User
+
+	column Model
+		dataType: string
+		lineageTag: ede35d2a-214a-57d7-92d7-bcc40c63fef3
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = User
+
+	column FeatureSet
+		dataType: string
+		lineageTag: 0fd94009-190a-5a5c-be62-e98246fcb3bd
+		summarizeBy: none
+		sourceColumn: FeatureSet
+
+		annotation SummarizationSetBy = User
+
+	column Strategy
+		dataType: string
+		lineageTag: aff605bf-5cf5-59f5-8939-d5b1a960815b
+		summarizeBy: none
+		sourceColumn: Strategy
+
+		annotation SummarizationSetBy = User
+
+	column Metric
+		dataType: string
+		lineageTag: b4567aa8-6772-5080-b53b-472535fb0efb
+		summarizeBy: none
+		sourceColumn: Metric
+		sortByColumn: MetricOrder
+
+		annotation SummarizationSetBy = User
+
+	column Value
+		dataType: double
+		formatString: 0.000
+		lineageTag: 8ecd8672-2c31-5889-9055-9d9eb6d95fb0
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = User
+
+	column Selected
+		dataType: boolean
+		lineageTag: 937fc894-de5e-5cfa-b6f7-7a72d1b31ad5
+		summarizeBy: none
+		sourceColumn: Selected
+
+		annotation SummarizationSetBy = User
+
+	column MetricOrder
+		dataType: int64
+		formatString: 0
+		lineageTag: fa18493f-fb59-5d3e-b888-d6b52d92c58c
+		summarizeBy: none
+		sourceColumn: MetricOrder
+
+		annotation SummarizationSetBy = User
+
+	partition ml_metrics = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "ml_metrics.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TaskKey", type text}, {"Dataset", type text}, {"Model", type text}, {"FeatureSet", type text}, {"Strategy", type text}, {"Metric", type text}, {"Value", type number}, {"Selected", type logical}, {"MetricOrder", Int64.Type}}, "en-US")
+				in
+				    Typed
+

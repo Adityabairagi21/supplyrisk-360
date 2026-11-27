@@ -1,0 +1,47 @@
+table ml_calibration
+	lineageTag: 0464e164-d82d-592c-b4cd-9ba1e8e5a876
+
+	column MeanPredicted
+		dataType: double
+		formatString: 0.000
+		lineageTag: 47ba5f7b-0ee4-557e-8c61-ef81a7da10a4
+		summarizeBy: none
+		sourceColumn: MeanPredicted
+
+		annotation SummarizationSetBy = User
+
+	column ObservedRate
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 9d61ffa6-9251-5d9b-b5c0-250b79cf3477
+		summarizeBy: none
+		sourceColumn: ObservedRate
+
+		annotation SummarizationSetBy = User
+
+	column Model
+		dataType: string
+		lineageTag: ecb571a0-852a-5e37-893d-aedf6ad13c42
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = User
+
+	column TaskKey
+		dataType: string
+		lineageTag: 9143da60-a1df-5ee5-9061-082587a36b7e
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	partition ml_calibration = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "ml_calibration.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"MeanPredicted", type number}, {"ObservedRate", type number}, {"Model", type text}, {"TaskKey", type text}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,17 @@
+# Exact versions the pipeline was verified with (Python 3.12.x, Windows 11). pip install -r requirements-lock.txt
+imbalanced-learn==0.14.2
+ipykernel==7.4.0
+joblib==1.6.0
+jupyter==1.1.1
+matplotlib==3.11.2
+nbconvert==7.17.2
+nbformat==5.11.1
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==26.0.1
+pytest==9.2.0
+scikit-learn==1.7.2
+scipy==1.18.1
+seaborn==0.13.2
+shap==0.54.1
+xgboost==3.4.1

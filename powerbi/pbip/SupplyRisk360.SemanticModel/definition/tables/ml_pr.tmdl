@@ -1,0 +1,47 @@
+table ml_pr
+	lineageTag: fbf711da-ba30-541e-a413-87364254c9e2
+
+	column Recall
+		dataType: double
+		formatString: 0.0%
+		lineageTag: e65e2bfd-d6bc-561e-a79f-032e9e10ae95
+		summarizeBy: none
+		sourceColumn: Recall
+
+		annotation SummarizationSetBy = User
+
+	column Precision
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 962b0473-cce7-5b2d-bf43-d2eaac63d7d6
+		summarizeBy: none
+		sourceColumn: Precision
+
+		annotation SummarizationSetBy = User
+
+	column Model
+		dataType: string
+		lineageTag: 0e8db9a4-0c7b-56d7-93a0-b224147ac02b
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = User
+
+	column TaskKey
+		dataType: string
+		lineageTag: 9080fcd4-2651-590d-8259-49acc8d8706c
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	partition ml_pr = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "ml_pr.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Recall", type number}, {"Precision", type number}, {"Model", type text}, {"TaskKey", type text}}, "en-US")
+				in
+				    Typed
+

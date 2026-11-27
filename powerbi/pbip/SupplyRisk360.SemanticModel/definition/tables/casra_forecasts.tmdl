@@ -1,0 +1,82 @@
+table casra_forecasts
+	lineageTag: 56b00d09-98e3-5ebe-9d12-786b1d402a6e
+
+	column Supplier
+		dataType: string
+		lineageTag: 5860f0be-996e-53c5-81f7-0a23d9ba9c92
+		summarizeBy: none
+		sourceColumn: Supplier
+
+		annotation SummarizationSetBy = User
+
+	column Date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: aee8a3dd-663f-58ae-b078-09d8c8de3d9e
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+	column ForecastFor
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: aeff73b2-58a1-5213-ad9c-72d9fc3e9806
+		summarizeBy: none
+		sourceColumn: ForecastFor
+
+		annotation SummarizationSetBy = User
+
+	column Probability
+		dataType: double
+		formatString: 0.0%
+		lineageTag: f68f867e-2273-5026-bfb2-baa52b339006
+		summarizeBy: none
+		sourceColumn: Probability
+
+		annotation SummarizationSetBy = User
+
+	column RiskTier
+		dataType: string
+		lineageTag: d8182133-8a2a-5f2b-9bcf-80506e8e0001
+		summarizeBy: none
+		sourceColumn: RiskTier
+
+		annotation SummarizationSetBy = User
+
+	column Actual
+		dataType: int64
+		formatString: 0
+		lineageTag: e87ee88b-2760-5378-bc2b-83d607983036
+		summarizeBy: none
+		sourceColumn: Actual
+
+		annotation SummarizationSetBy = User
+
+	column ActualScoreNextDay
+		dataType: double
+		formatString: 0.000
+		lineageTag: c2567b3b-2ba0-5fea-b298-ad98d80b0fa2
+		summarizeBy: none
+		sourceColumn: ActualScoreNextDay
+
+		annotation SummarizationSetBy = User
+
+	column IsSimulated
+		dataType: boolean
+		lineageTag: 4c12d570-13fc-5ef2-9de7-ce1273246b16
+		summarizeBy: none
+		sourceColumn: IsSimulated
+
+		annotation SummarizationSetBy = User
+
+	partition casra_forecasts = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "casra_forecasts.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Supplier", type text}, {"Date", type date}, {"ForecastFor", type date}, {"Probability", type number}, {"RiskTier", type text}, {"Actual", Int64.Type}, {"ActualScoreNextDay", type number}, {"IsSimulated", type logical}}, "en-US")
+				in
+				    Typed
+

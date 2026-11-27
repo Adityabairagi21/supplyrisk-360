@@ -1,0 +1,90 @@
+table ml_imbalance
+	lineageTag: 1401bd2b-b9c7-5888-a79f-6806f5d1a318
+
+	column TaskKey
+		dataType: string
+		lineageTag: 815613a3-af03-5033-a997-7c4874760f99
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	column FeatureSet
+		dataType: string
+		lineageTag: f91c7f0c-3a12-50f6-ac2b-baf2400ca373
+		summarizeBy: none
+		sourceColumn: FeatureSet
+
+		annotation SummarizationSetBy = User
+
+	column Model
+		dataType: string
+		lineageTag: d41aa4a8-a2e7-57cb-badd-5f7fff7fd410
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = User
+
+	column Strategy
+		dataType: string
+		lineageTag: 1b5c800c-f0ad-5b14-8e81-2dc1d5aad9b5
+		summarizeBy: none
+		sourceColumn: Strategy
+
+		annotation SummarizationSetBy = User
+
+	column TestPRAUC
+		dataType: double
+		formatString: 0.000
+		lineageTag: 5d65c82d-79d2-57a0-9bc4-2ea00491e69e
+		summarizeBy: none
+		sourceColumn: TestPRAUC
+
+		annotation SummarizationSetBy = User
+
+	column TestRecall
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 711887ad-f7c5-5715-a188-9a3efc9c3a0a
+		summarizeBy: none
+		sourceColumn: TestRecall
+
+		annotation SummarizationSetBy = User
+
+	column TestPrecision
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 5ed2cd2c-9c84-5a14-92cc-e29562d6678d
+		summarizeBy: none
+		sourceColumn: TestPrecision
+
+		annotation SummarizationSetBy = User
+
+	column TestF1
+		dataType: double
+		formatString: 0.000
+		lineageTag: 228fe38c-1dba-5a95-8ac9-f4524b65bdef
+		summarizeBy: none
+		sourceColumn: TestF1
+
+		annotation SummarizationSetBy = User
+
+	column TestBrier
+		dataType: double
+		formatString: 0.000
+		lineageTag: c66097f2-244d-53fa-8766-e89d2f5a24e2
+		summarizeBy: none
+		sourceColumn: TestBrier
+
+		annotation SummarizationSetBy = User
+
+	partition ml_imbalance = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "ml_imbalance.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TaskKey", type text}, {"FeatureSet", type text}, {"Model", type text}, {"Strategy", type text}, {"TestPRAUC", type number}, {"TestRecall", type number}, {"TestPrecision", type number}, {"TestF1", type number}, {"TestBrier", type number}}, "en-US")
+				in
+				    Typed
+

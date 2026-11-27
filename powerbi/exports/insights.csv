@@ -1,0 +1,15 @@
+InsightId,Page,Title,Text,Value
+I01,01,Weather is the sharpest risk signal,Hurricane shipments were disrupted 100% of the time (990 of 990); Clear shipments 37%.,1.0
+I02,01,Geopolitical exposure raises risk steadily,Disruption rises from 44% at geopolitical score 0–2 to 75% at 8–10.,0.312835
+I03,01,Transport mode barely matters here,Highest: Air 61.7%; lowest: Road 61.0% — a 0.7-pt spread.,0.617424
+I04,05,Shipment disruption: selected model,"Logistic Regression (baseline features, class weight): test ROC-AUC 0.807 [95% CI 0.777–0.833], PR-AUC 0.882 vs 0.604 for the base rate.",0.80678
+I05,05,Late delivery: selected model,"XGBoost (temporal features, smote): test ROC-AUC 0.781 [95% CI 0.776–0.786], PR-AUC 0.861 vs 0.577 for the base rate.",0.781068
+I06,05,Next-day supplier high-disruption: selected model,"Logistic Regression (temporal features, smote): test ROC-AUC 0.767 [95% CI 0.658–0.862], PR-AUC 0.588 vs 0.367 for the base rate.",0.767145
+I07,02,Shipment disruption: value of history features,Adding leakage-safe history features changed test ROC-AUC by -0.018 to -0.008 across the three models.,-0.013879
+I08,02,Late delivery: value of history features,Adding leakage-safe history features changed test ROC-AUC by -0.000 to +0.001 across the three models.,0.000649
+I09,02,Next-day supplier high-disruption: value of history features,Adding leakage-safe history features changed test ROC-AUC by -0.052 to +0.014 across the three models.,-0.013114
+I10,04,First Class ships late most often,First Class is late 100% of the time vs Standard Class 40% (DataCo).,1.0
+I11,03,Highest-risk supplier (simulated),"YG averages a 81% high-disruption score; rising in the last 14 days: YaHo, ArC, KMP, SZHA, SCT, ZSM.",0.8122
+I12,06,Shipment disruption: strongest model signal,"Weather condition shifts the predicted probability by 21.1 pts on average (association, not cause).",21.073225
+I13,06,Late delivery: strongest model signal,"Shipping mode shifts the predicted probability by 13.1 pts on average (association, not cause).",13.110741
+I14,06,Next-day supplier high-disruption: strongest model signal,"Semantic (NLP) score shifts the predicted probability by 22.3 pts on average (association, not cause).",22.32122

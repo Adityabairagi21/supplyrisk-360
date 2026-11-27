@@ -1,0 +1,71 @@
+table dim_task
+	lineageTag: 543578f7-5033-59f2-a222-033ebab4d68d
+
+	column TaskKey
+		dataType: string
+		lineageTag: 8a478163-bb9c-57df-8ea6-53c38f770632
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	column TaskName
+		dataType: string
+		lineageTag: 86505d24-337b-5f8d-9e36-d95bb334510c
+		summarizeBy: none
+		sourceColumn: TaskName
+		sortByColumn: SortOrder
+
+		annotation SummarizationSetBy = User
+
+	column Dataset
+		dataType: string
+		lineageTag: 1a86bf7a-97c5-5300-b32c-bfbebcb61490
+		summarizeBy: none
+		sourceColumn: Dataset
+
+		annotation SummarizationSetBy = User
+
+	column Question
+		dataType: string
+		lineageTag: 433899d6-0f1d-56ec-8801-840f738c9c61
+		summarizeBy: none
+		sourceColumn: Question
+
+		annotation SummarizationSetBy = User
+
+	column IsSimulated
+		dataType: boolean
+		lineageTag: a12738ea-963f-5e37-95bd-b52f1926050b
+		summarizeBy: none
+		sourceColumn: IsSimulated
+
+		annotation SummarizationSetBy = User
+
+	column SortOrder
+		dataType: int64
+		formatString: 0
+		lineageTag: 8a086be8-6ad0-51cf-aa3e-8a66a3d411fe
+		summarizeBy: none
+		sourceColumn: SortOrder
+
+		annotation SummarizationSetBy = User
+
+	column SelectedModel
+		dataType: string
+		lineageTag: e3e75117-876c-522d-aa60-0ce8055cb0d0
+		summarizeBy: none
+		sourceColumn: SelectedModel
+
+		annotation SummarizationSetBy = User
+
+	partition dim_task = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "dim_task.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TaskKey", type text}, {"TaskName", type text}, {"Dataset", type text}, {"Question", type text}, {"IsSimulated", type logical}, {"SortOrder", Int64.Type}, {"SelectedModel", type text}}, "en-US")
+				in
+				    Typed
+

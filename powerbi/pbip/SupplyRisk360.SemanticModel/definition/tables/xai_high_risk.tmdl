@@ -1,0 +1,79 @@
+table xai_high_risk
+	lineageTag: b0162065-0fa6-5c0f-aacc-971e3b889fef
+
+	column TopDrivers
+		dataType: string
+		lineageTag: 0075567a-c281-5634-ad5d-a85cc3684691
+		summarizeBy: none
+		sourceColumn: TopDrivers
+
+		annotation SummarizationSetBy = User
+
+	column Driver1
+		dataType: string
+		lineageTag: 42c28579-1d1a-5daa-b06a-74f2daacf157
+		summarizeBy: none
+		sourceColumn: Driver1
+
+		annotation SummarizationSetBy = User
+
+	column Driver1Pts
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 2366e940-e8e6-53be-9af1-d0247dac82b9
+		summarizeBy: none
+		sourceColumn: Driver1Pts
+
+		annotation SummarizationSetBy = User
+
+	column RecordId
+		dataType: string
+		lineageTag: 210b58db-73e1-5bab-aaf2-882ae97e1cd6
+		summarizeBy: none
+		sourceColumn: RecordId
+
+		annotation SummarizationSetBy = User
+
+	column Probability
+		dataType: double
+		formatString: 0.0%
+		lineageTag: cbb48671-c1bd-5d55-9715-16b029d74305
+		summarizeBy: none
+		sourceColumn: Probability
+
+		annotation SummarizationSetBy = User
+
+	column TaskKey
+		dataType: string
+		lineageTag: 1c3c6c83-9ee6-57ac-a7f7-7b0636cb806a
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	column RiskTier
+		dataType: string
+		lineageTag: cf239592-deb0-5da9-9a33-a1f869dcd156
+		summarizeBy: none
+		sourceColumn: RiskTier
+
+		annotation SummarizationSetBy = User
+
+	column ExplainedModel
+		dataType: string
+		lineageTag: b2c28d69-c50a-5d43-9fa7-687437e3eee2
+		summarizeBy: none
+		sourceColumn: ExplainedModel
+
+		annotation SummarizationSetBy = User
+
+	partition xai_high_risk = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "xai_high_risk.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TopDrivers", type text}, {"Driver1", type text}, {"Driver1Pts", type number}, {"RecordId", type text}, {"Probability", type number}, {"TaskKey", type text}, {"RiskTier", type text}, {"ExplainedModel", type text}}, "en-US")
+				in
+				    Typed
+

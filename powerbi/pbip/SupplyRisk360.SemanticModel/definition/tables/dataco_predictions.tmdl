@@ -1,0 +1,106 @@
+table dataco_predictions
+	lineageTag: d258163d-ce11-5b33-9828-0a702a10d028
+
+	column OrderItemId
+		dataType: int64
+		formatString: 0
+		lineageTag: 7ecb5b24-9af5-508c-9f9f-35b61f817910
+		summarizeBy: none
+		sourceColumn: OrderItemId
+
+		annotation SummarizationSetBy = User
+
+	column OrderDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn
+		lineageTag: 38692685-5fad-5dbd-a4b9-afc1c60c4e04
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+		annotation SummarizationSetBy = User
+
+	column ShippingMode
+		dataType: string
+		lineageTag: c0a620aa-b0cf-5082-8904-8759fc281ede
+		summarizeBy: none
+		sourceColumn: ShippingMode
+
+		annotation SummarizationSetBy = User
+
+	column OrderRegion
+		dataType: string
+		lineageTag: 4d1ad102-a377-5d1d-b311-d632c909822a
+		summarizeBy: none
+		sourceColumn: OrderRegion
+
+		annotation SummarizationSetBy = User
+
+	column Market
+		dataType: string
+		lineageTag: 6f34e7c0-f550-5f97-a0ce-b7bb1dd39af7
+		summarizeBy: none
+		sourceColumn: Market
+
+		annotation SummarizationSetBy = User
+
+	column Category
+		dataType: string
+		lineageTag: 19f462fd-f847-5e57-a8ad-a1b2ea92761a
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = User
+
+	column Probability
+		dataType: double
+		formatString: 0.0%
+		lineageTag: cddaca8c-2bc0-560f-a1c6-cd17d9659f31
+		summarizeBy: none
+		sourceColumn: Probability
+
+		annotation SummarizationSetBy = User
+
+	column RiskTier
+		dataType: string
+		lineageTag: ad9becdd-4eb5-568f-b9aa-2a59899f1e61
+		summarizeBy: none
+		sourceColumn: RiskTier
+
+		annotation SummarizationSetBy = User
+
+	column Predicted
+		dataType: int64
+		formatString: 0
+		lineageTag: ffa070c5-2189-5eb9-9fa1-76f6f58821d0
+		summarizeBy: none
+		sourceColumn: Predicted
+
+		annotation SummarizationSetBy = User
+
+	column Actual
+		dataType: int64
+		formatString: 0
+		lineageTag: 6ca2e345-d8d2-5966-8605-3d157c154b29
+		summarizeBy: none
+		sourceColumn: Actual
+
+		annotation SummarizationSetBy = User
+
+	column Model
+		dataType: string
+		lineageTag: 9f34252c-12b5-5fa8-ab7c-594f1c3aed83
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = User
+
+	partition dataco_predictions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "dataco_predictions.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"OrderItemId", Int64.Type}, {"OrderDate", type datetime}, {"ShippingMode", type text}, {"OrderRegion", type text}, {"Market", type text}, {"Category", type text}, {"Probability", type number}, {"RiskTier", type text}, {"Predicted", Int64.Type}, {"Actual", Int64.Type}, {"Model", type text}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,751 @@
+Shipment_ID,Date,Route,Transport_Mode,Product_Category,Weather_Condition,Probability,RiskTier,Predicted,Actual,Model
+SC-10630,2025-09-19,Los Angeles → Shanghai,Rail,Perishables,Storm,0.684774,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12453,2025-09-19,Rotterdam → Marseille,Road,Perishables,Storm,0.493691,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13331,2025-09-19,Los Angeles → Rotterdam,Sea,Electronics,Clear,0.256545,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11598,2025-09-20,Dubai → Busan,Rail,Electronics,Hurricane,0.959891,High,1,1,Logistic Regression · baseline features · class weight
+SC-13144,2025-09-20,Antwerp → Rotterdam,Rail,Electronics,Rain,0.120432,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13414,2025-09-20,Singapore → Dubai,Air,Textiles,Fog,0.621216,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14104,2025-09-20,Dubai → Hamburg,Road,Electronics,Storm,0.75757,High,1,0,Logistic Regression · baseline features · class weight
+SC-14197,2025-09-20,Busan → Dubai,Road,Pharmaceuticals,Fog,0.297193,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14233,2025-09-20,Hamburg → Shanghai,Rail,Automotive,Clear,0.331259,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14320,2025-09-20,Singapore → Busan,Road,Textiles,Rain,0.327367,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11490,2025-09-21,Hamburg → Antwerp,Air,Perishables,Fog,0.231483,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11794,2025-09-21,Dubai → Los Angeles,Air,Electronics,Rain,0.194431,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12026,2025-09-21,Singapore → Antwerp,Rail,Electronics,Rain,0.581007,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-12138,2025-09-21,Los Angeles → Rotterdam,Road,Pharmaceuticals,Storm,0.843401,High,1,1,Logistic Regression · baseline features · class weight
+SC-12291,2025-09-21,Singapore → Hamburg,Sea,Perishables,Storm,0.822063,High,1,1,Logistic Regression · baseline features · class weight
+SC-12710,2025-09-21,Busan → Marseille,Air,Perishables,Rain,0.220387,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12832,2025-09-21,Antwerp → Los Angeles,Road,Electronics,Fog,0.169551,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13456,2025-09-21,Shanghai → Marseille,Sea,Perishables,Rain,0.180232,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14755,2025-09-21,Antwerp → Busan,Sea,Electronics,Hurricane,0.945707,High,1,1,Logistic Regression · baseline features · class weight
+SC-10553,2025-09-22,Rotterdam → Busan,Road,Textiles,Hurricane,0.891201,High,1,1,Logistic Regression · baseline features · class weight
+SC-10811,2025-09-22,Dubai → Shanghai,Rail,Pharmaceuticals,Clear,0.142705,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11411,2025-09-22,Los Angeles → Dubai,Sea,Perishables,Fog,0.517794,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11990,2025-09-22,Busan → Marseille,Sea,Automotive,Hurricane,0.869728,High,1,1,Logistic Regression · baseline features · class weight
+SC-12365,2025-09-22,Busan → Marseille,Sea,Automotive,Clear,0.524514,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12585,2025-09-22,Shanghai → Rotterdam,Sea,Perishables,Clear,0.165142,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13562,2025-09-22,Singapore → Hamburg,Road,Electronics,Hurricane,0.918648,High,1,1,Logistic Regression · baseline features · class weight
+SC-13730,2025-09-22,Busan → Marseille,Rail,Electronics,Hurricane,0.97875,High,1,1,Logistic Regression · baseline features · class weight
+SC-13812,2025-09-22,Antwerp → Busan,Sea,Pharmaceuticals,Fog,0.297907,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12457,2025-09-23,Shanghai → Dubai,Sea,Electronics,Fog,0.257093,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13032,2025-09-23,Antwerp → Hamburg,Sea,Pharmaceuticals,Storm,0.858531,High,1,0,Logistic Regression · baseline features · class weight
+SC-13239,2025-09-23,Rotterdam → Marseille,Air,Perishables,Clear,0.200765,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14106,2025-09-23,Hamburg → Dubai,Sea,Pharmaceuticals,Fog,0.283418,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11214,2025-09-24,Antwerp → Shanghai,Sea,Electronics,Storm,0.677284,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-11641,2025-09-24,Rotterdam → Shanghai,Air,Pharmaceuticals,Fog,0.286383,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11716,2025-09-24,Hamburg → Rotterdam,Road,Pharmaceuticals,Rain,0.266134,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11902,2025-09-24,Shanghai → Busan,Air,Electronics,Fog,0.333063,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12317,2025-09-24,Los Angeles → Singapore,Air,Perishables,Hurricane,0.973719,High,1,1,Logistic Regression · baseline features · class weight
+SC-13029,2025-09-24,Singapore → Shanghai,Rail,Perishables,Storm,0.860321,High,1,1,Logistic Regression · baseline features · class weight
+SC-13451,2025-09-24,Shanghai → Singapore,Road,Pharmaceuticals,Clear,0.280605,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14863,2025-09-24,Dubai → Singapore,Road,Pharmaceuticals,Hurricane,0.986981,High,1,1,Logistic Regression · baseline features · class weight
+SC-10057,2025-09-25,Busan → Los Angeles,Sea,Textiles,Storm,0.827819,High,1,0,Logistic Regression · baseline features · class weight
+SC-10951,2025-09-25,Dubai → Singapore,Sea,Pharmaceuticals,Rain,0.160685,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13164,2025-09-25,Shanghai → Rotterdam,Road,Pharmaceuticals,Rain,0.37911,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14490,2025-09-25,Antwerp → Dubai,Air,Automotive,Rain,0.526739,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14988,2025-09-25,Antwerp → Dubai,Air,Automotive,Rain,0.163391,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10344,2025-09-26,Shanghai → Marseille,Sea,Electronics,Fog,0.473948,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-10581,2025-09-26,Hamburg → Busan,Air,Electronics,Rain,0.344204,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11251,2025-09-26,Rotterdam → Shanghai,Air,Textiles,Fog,0.447272,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-11374,2025-09-26,Rotterdam → Hamburg,Road,Automotive,Hurricane,0.868306,High,1,1,Logistic Regression · baseline features · class weight
+SC-12493,2025-09-26,Hamburg → Singapore,Rail,Electronics,Hurricane,0.885975,High,1,1,Logistic Regression · baseline features · class weight
+SC-13059,2025-09-26,Hamburg → Dubai,Sea,Perishables,Clear,0.283717,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13493,2025-09-26,Hamburg → Rotterdam,Sea,Pharmaceuticals,Clear,0.367162,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14105,2025-09-26,Busan → Shanghai,Road,Pharmaceuticals,Fog,0.270986,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10457,2025-09-27,Busan → Hamburg,Road,Perishables,Fog,0.168139,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10962,2025-09-27,Antwerp → Busan,Rail,Textiles,Rain,0.330361,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11310,2025-09-27,Rotterdam → Antwerp,Rail,Pharmaceuticals,Rain,0.415998,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-13248,2025-09-27,Busan → Los Angeles,Road,Pharmaceuticals,Clear,0.0928,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14427,2025-09-27,Antwerp → Dubai,Rail,Perishables,Fog,0.299544,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14715,2025-09-27,Singapore → Antwerp,Rail,Pharmaceuticals,Storm,0.68196,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10368,2025-09-28,Rotterdam → Los Angeles,Air,Perishables,Fog,0.179538,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10746,2025-09-28,Busan → Singapore,Road,Automotive,Rain,0.403408,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-11597,2025-09-28,Dubai → Antwerp,Rail,Perishables,Fog,0.465435,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-14928,2025-09-28,Rotterdam → Marseille,Air,Automotive,Clear,0.427724,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-10705,2025-09-29,Rotterdam → Antwerp,Air,Pharmaceuticals,Fog,0.34821,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11091,2025-09-29,Rotterdam → Singapore,Sea,Pharmaceuticals,Rain,0.433742,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-12010,2025-09-29,Singapore → Antwerp,Air,Automotive,Rain,0.558938,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13938,2025-09-29,Rotterdam → Shanghai,Sea,Perishables,Storm,0.532571,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14856,2025-09-29,Antwerp → Busan,Sea,Electronics,Rain,0.133571,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10532,2025-09-30,Antwerp → Busan,Air,Textiles,Fog,0.689453,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11200,2025-09-30,Rotterdam → Shanghai,Road,Textiles,Clear,0.4965,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-12422,2025-09-30,Dubai → Rotterdam,Air,Textiles,Rain,0.252468,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14459,2025-09-30,Rotterdam → Antwerp,Air,Electronics,Hurricane,0.912233,High,1,1,Logistic Regression · baseline features · class weight
+SC-14620,2025-09-30,Antwerp → Singapore,Air,Electronics,Hurricane,0.986717,High,1,1,Logistic Regression · baseline features · class weight
+SC-14824,2025-09-30,Rotterdam → Singapore,Sea,Textiles,Fog,0.367852,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11515,2025-10-01,Antwerp → Singapore,Rail,Perishables,Hurricane,0.971012,High,1,1,Logistic Regression · baseline features · class weight
+SC-11767,2025-10-01,Busan → Singapore,Rail,Automotive,Storm,0.548848,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-11910,2025-10-01,Hamburg → Rotterdam,Rail,Pharmaceuticals,Hurricane,0.986023,High,1,1,Logistic Regression · baseline features · class weight
+SC-12302,2025-10-01,Shanghai → Los Angeles,Road,Textiles,Rain,0.132488,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10168,2025-10-02,Singapore → Rotterdam,Road,Automotive,Rain,0.354935,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10967,2025-10-02,Busan → Dubai,Sea,Electronics,Fog,0.38679,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10996,2025-10-02,Rotterdam → Hamburg,Air,Automotive,Rain,0.260586,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11093,2025-10-02,Dubai → Antwerp,Rail,Pharmaceuticals,Hurricane,0.962436,High,1,1,Logistic Regression · baseline features · class weight
+SC-12289,2025-10-02,Rotterdam → Busan,Sea,Perishables,Fog,0.403453,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-13236,2025-10-02,Antwerp → Marseille,Sea,Pharmaceuticals,Rain,0.278791,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13674,2025-10-02,Shanghai → Busan,Air,Automotive,Clear,0.161748,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14358,2025-10-02,Busan → Antwerp,Rail,Automotive,Storm,0.661086,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10644,2025-10-03,Shanghai → Dubai,Sea,Electronics,Fog,0.2822,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11210,2025-10-03,Singapore → Hamburg,Road,Pharmaceuticals,Hurricane,0.986027,High,1,1,Logistic Regression · baseline features · class weight
+SC-12876,2025-10-03,Antwerp → Dubai,Air,Perishables,Rain,0.271796,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13647,2025-10-03,Hamburg → Antwerp,Road,Pharmaceuticals,Rain,0.479956,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-14775,2025-10-03,Shanghai → Los Angeles,Road,Textiles,Hurricane,0.945739,High,1,1,Logistic Regression · baseline features · class weight
+SC-10136,2025-10-04,Antwerp → Rotterdam,Air,Textiles,Hurricane,0.913996,High,1,1,Logistic Regression · baseline features · class weight
+SC-10777,2025-10-04,Shanghai → Marseille,Rail,Automotive,Fog,0.451174,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-11318,2025-10-04,Los Angeles → Singapore,Rail,Electronics,Fog,0.264319,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11769,2025-10-04,Hamburg → Rotterdam,Sea,Perishables,Hurricane,0.962746,High,1,1,Logistic Regression · baseline features · class weight
+SC-12321,2025-10-04,Singapore → Busan,Air,Pharmaceuticals,Clear,0.102658,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13603,2025-10-04,Rotterdam → Singapore,Rail,Automotive,Rain,0.300912,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13873,2025-10-04,Los Angeles → Hamburg,Air,Automotive,Clear,0.130824,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14442,2025-10-04,Busan → Los Angeles,Road,Perishables,Fog,0.236231,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10056,2025-10-05,Rotterdam → Marseille,Rail,Perishables,Rain,0.201746,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11316,2025-10-05,Hamburg → Singapore,Road,Electronics,Clear,0.313569,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11757,2025-10-05,Rotterdam → Dubai,Air,Pharmaceuticals,Hurricane,0.977442,High,1,1,Logistic Regression · baseline features · class weight
+SC-12057,2025-10-05,Dubai → Rotterdam,Air,Pharmaceuticals,Rain,0.535454,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-13727,2025-10-05,Hamburg → Antwerp,Air,Automotive,Fog,0.298964,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13801,2025-10-05,Singapore → Dubai,Rail,Textiles,Storm,0.86084,High,1,1,Logistic Regression · baseline features · class weight
+SC-10598,2025-10-06,Antwerp → Dubai,Rail,Pharmaceuticals,Storm,0.801196,High,1,0,Logistic Regression · baseline features · class weight
+SC-10937,2025-10-06,Los Angeles → Busan,Rail,Pharmaceuticals,Rain,0.24083,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12478,2025-10-06,Singapore → Marseille,Rail,Electronics,Fog,0.521167,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-12492,2025-10-06,Dubai → Marseille,Road,Pharmaceuticals,Fog,0.63597,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13406,2025-10-06,Shanghai → Rotterdam,Sea,Textiles,Fog,0.599453,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11106,2025-10-07,Shanghai → Los Angeles,Air,Textiles,Storm,0.69846,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-13018,2025-10-07,Antwerp → Busan,Sea,Pharmaceuticals,Clear,0.280653,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14067,2025-10-07,Shanghai → Los Angeles,Road,Pharmaceuticals,Hurricane,0.908076,High,1,1,Logistic Regression · baseline features · class weight
+SC-14124,2025-10-07,Singapore → Los Angeles,Sea,Electronics,Storm,0.867575,High,1,1,Logistic Regression · baseline features · class weight
+SC-14847,2025-10-07,Dubai → Rotterdam,Road,Pharmaceuticals,Storm,0.656246,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10233,2025-10-08,Dubai → Los Angeles,Air,Pharmaceuticals,Fog,0.336197,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11217,2025-10-08,Shanghai → Dubai,Air,Electronics,Clear,0.320564,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11776,2025-10-08,Shanghai → Antwerp,Road,Perishables,Storm,0.778916,High,1,1,Logistic Regression · baseline features · class weight
+SC-11837,2025-10-08,Antwerp → Rotterdam,Road,Automotive,Clear,0.369717,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12072,2025-10-08,Shanghai → Busan,Road,Electronics,Fog,0.503371,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14740,2025-10-08,Dubai → Hamburg,Road,Automotive,Rain,0.295733,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12018,2025-10-09,Singapore → Hamburg,Road,Perishables,Storm,0.783504,High,1,0,Logistic Regression · baseline features · class weight
+SC-13559,2025-10-09,Los Angeles → Antwerp,Road,Textiles,Rain,0.66678,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13601,2025-10-09,Hamburg → Rotterdam,Sea,Automotive,Hurricane,0.959569,High,1,1,Logistic Regression · baseline features · class weight
+SC-10580,2025-10-10,Dubai → Antwerp,Sea,Perishables,Clear,0.549392,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11224,2025-10-10,Dubai → Rotterdam,Air,Perishables,Storm,0.592412,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-11516,2025-10-10,Singapore → Shanghai,Air,Electronics,Fog,0.461039,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-11622,2025-10-10,Hamburg → Rotterdam,Air,Perishables,Fog,0.320242,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11737,2025-10-10,Los Angeles → Singapore,Rail,Automotive,Clear,0.292466,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13269,2025-10-10,Los Angeles → Shanghai,Rail,Automotive,Storm,0.744192,High,1,1,Logistic Regression · baseline features · class weight
+SC-13298,2025-10-10,Antwerp → Rotterdam,Road,Pharmaceuticals,Storm,0.639068,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13608,2025-10-10,Antwerp → Rotterdam,Air,Textiles,Fog,0.632731,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14757,2025-10-10,Rotterdam → Los Angeles,Air,Pharmaceuticals,Fog,0.394297,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10409,2025-10-11,Rotterdam → Antwerp,Air,Perishables,Clear,0.245003,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10416,2025-10-11,Rotterdam → Antwerp,Rail,Perishables,Rain,0.175589,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13149,2025-10-11,Hamburg → Busan,Rail,Perishables,Storm,0.810243,High,1,1,Logistic Regression · baseline features · class weight
+SC-13174,2025-10-11,Los Angeles → Dubai,Rail,Automotive,Fog,0.498994,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13825,2025-10-11,Hamburg → Antwerp,Sea,Electronics,Storm,0.804049,High,1,1,Logistic Regression · baseline features · class weight
+SC-14712,2025-10-11,Antwerp → Hamburg,Road,Automotive,Fog,0.341903,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14743,2025-10-11,Shanghai → Dubai,Air,Automotive,Fog,0.266059,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10073,2025-10-12,Shanghai → Los Angeles,Rail,Perishables,Rain,0.097645,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10086,2025-10-12,Antwerp → Dubai,Rail,Automotive,Fog,0.557076,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10802,2025-10-12,Busan → Shanghai,Sea,Pharmaceuticals,Rain,0.436386,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-11054,2025-10-12,Dubai → Los Angeles,Sea,Perishables,Hurricane,0.974932,High,1,1,Logistic Regression · baseline features · class weight
+SC-11381,2025-10-12,Antwerp → Shanghai,Air,Pharmaceuticals,Clear,0.350189,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11766,2025-10-12,Singapore → Dubai,Air,Textiles,Fog,0.34213,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12047,2025-10-12,Los Angeles → Singapore,Rail,Textiles,Hurricane,0.989193,High,1,1,Logistic Regression · baseline features · class weight
+SC-12285,2025-10-12,Hamburg → Rotterdam,Road,Pharmaceuticals,Hurricane,0.953667,High,1,1,Logistic Regression · baseline features · class weight
+SC-13480,2025-10-12,Antwerp → Rotterdam,Sea,Perishables,Clear,0.322604,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13622,2025-10-12,Hamburg → Shanghai,Road,Electronics,Fog,0.419575,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-14558,2025-10-12,Shanghai → Dubai,Air,Pharmaceuticals,Storm,0.793153,High,1,1,Logistic Regression · baseline features · class weight
+SC-11308,2025-10-13,Busan → Hamburg,Air,Perishables,Hurricane,0.934048,High,1,1,Logistic Regression · baseline features · class weight
+SC-13954,2025-10-13,Los Angeles → Hamburg,Rail,Textiles,Fog,0.319696,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14267,2025-10-13,Rotterdam → Shanghai,Sea,Perishables,Rain,0.437732,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-10423,2025-10-14,Busan → Singapore,Rail,Textiles,Fog,0.551301,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10640,2025-10-14,Dubai → Marseille,Air,Pharmaceuticals,Clear,0.37007,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12145,2025-10-14,Busan → Marseille,Sea,Automotive,Hurricane,0.971089,High,1,1,Logistic Regression · baseline features · class weight
+SC-13086,2025-10-14,Busan → Los Angeles,Air,Pharmaceuticals,Clear,0.23203,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13985,2025-10-14,Busan → Dubai,Road,Electronics,Storm,0.803035,High,1,1,Logistic Regression · baseline features · class weight
+SC-10917,2025-10-15,Dubai → Marseille,Road,Textiles,Hurricane,0.968229,High,1,1,Logistic Regression · baseline features · class weight
+SC-11259,2025-10-15,Los Angeles → Singapore,Rail,Electronics,Clear,0.362011,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11367,2025-10-15,Rotterdam → Marseille,Sea,Perishables,Hurricane,0.919602,High,1,1,Logistic Regression · baseline features · class weight
+SC-12223,2025-10-15,Antwerp → Shanghai,Air,Automotive,Hurricane,0.965076,High,1,1,Logistic Regression · baseline features · class weight
+SC-12593,2025-10-15,Shanghai → Hamburg,Road,Textiles,Fog,0.262468,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13030,2025-10-15,Singapore → Los Angeles,Air,Pharmaceuticals,Fog,0.437685,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-13322,2025-10-15,Rotterdam → Los Angeles,Road,Automotive,Storm,0.806952,High,1,1,Logistic Regression · baseline features · class weight
+SC-13773,2025-10-15,Dubai → Marseille,Sea,Textiles,Fog,0.52866,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14366,2025-10-15,Los Angeles → Dubai,Rail,Textiles,Storm,0.926363,High,1,1,Logistic Regression · baseline features · class weight
+SC-14677,2025-10-15,Antwerp → Shanghai,Sea,Automotive,Storm,0.731162,High,1,0,Logistic Regression · baseline features · class weight
+SC-10000,2025-10-16,Singapore → Los Angeles,Rail,Textiles,Hurricane,0.947394,High,1,1,Logistic Regression · baseline features · class weight
+SC-10170,2025-10-16,Busan → Singapore,Rail,Electronics,Hurricane,0.897124,High,1,1,Logistic Regression · baseline features · class weight
+SC-11275,2025-10-16,Dubai → Hamburg,Air,Pharmaceuticals,Hurricane,0.944311,High,1,1,Logistic Regression · baseline features · class weight
+SC-11438,2025-10-16,Rotterdam → Los Angeles,Air,Perishables,Storm,0.805949,High,1,1,Logistic Regression · baseline features · class weight
+SC-12009,2025-10-16,Dubai → Marseille,Road,Electronics,Clear,0.417917,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-12141,2025-10-16,Antwerp → Los Angeles,Road,Electronics,Rain,0.593947,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12318,2025-10-16,Busan → Hamburg,Road,Perishables,Storm,0.858063,High,1,1,Logistic Regression · baseline features · class weight
+SC-12664,2025-10-16,Busan → Shanghai,Sea,Electronics,Rain,0.360157,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12707,2025-10-16,Singapore → Los Angeles,Air,Pharmaceuticals,Clear,0.126151,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13440,2025-10-16,Los Angeles → Hamburg,Rail,Electronics,Hurricane,0.937174,High,1,1,Logistic Regression · baseline features · class weight
+SC-14225,2025-10-16,Shanghai → Singapore,Road,Automotive,Fog,0.242805,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14256,2025-10-16,Shanghai → Singapore,Sea,Pharmaceuticals,Clear,0.457674,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-14271,2025-10-16,Dubai → Los Angeles,Road,Pharmaceuticals,Rain,0.630981,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10094,2025-10-17,Hamburg → Singapore,Air,Textiles,Hurricane,0.97257,High,1,1,Logistic Regression · baseline features · class weight
+SC-11708,2025-10-17,Hamburg → Los Angeles,Air,Electronics,Fog,0.429716,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-12263,2025-10-17,Singapore → Busan,Road,Automotive,Rain,0.308388,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13409,2025-10-17,Antwerp → Busan,Road,Electronics,Clear,0.361155,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13809,2025-10-17,Shanghai → Singapore,Sea,Automotive,Hurricane,0.979643,High,1,1,Logistic Regression · baseline features · class weight
+SC-14640,2025-10-17,Antwerp → Singapore,Rail,Electronics,Storm,0.710716,High,1,0,Logistic Regression · baseline features · class weight
+SC-14821,2025-10-17,Shanghai → Dubai,Rail,Textiles,Hurricane,0.954298,High,1,1,Logistic Regression · baseline features · class weight
+SC-10155,2025-10-18,Rotterdam → Los Angeles,Rail,Textiles,Storm,0.803109,High,1,1,Logistic Regression · baseline features · class weight
+SC-10492,2025-10-18,Shanghai → Dubai,Air,Electronics,Storm,0.796159,High,1,1,Logistic Regression · baseline features · class weight
+SC-11944,2025-10-18,Singapore → Dubai,Rail,Perishables,Clear,0.147023,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12295,2025-10-18,Busan → Rotterdam,Road,Textiles,Rain,0.459492,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-12310,2025-10-18,Busan → Los Angeles,Rail,Pharmaceuticals,Clear,0.285574,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12640,2025-10-18,Los Angeles → Dubai,Air,Perishables,Storm,0.656337,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12790,2025-10-18,Los Angeles → Antwerp,Air,Perishables,Rain,0.575403,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-13714,2025-10-18,Singapore → Antwerp,Sea,Perishables,Rain,0.164276,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14997,2025-10-18,Antwerp → Busan,Rail,Pharmaceuticals,Clear,0.168718,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11437,2025-10-19,Hamburg → Los Angeles,Rail,Perishables,Rain,0.352034,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12254,2025-10-19,Shanghai → Los Angeles,Sea,Perishables,Storm,0.764449,High,1,1,Logistic Regression · baseline features · class weight
+SC-12324,2025-10-19,Hamburg → Marseille,Sea,Pharmaceuticals,Hurricane,0.961033,High,1,1,Logistic Regression · baseline features · class weight
+SC-12997,2025-10-19,Hamburg → Marseille,Road,Automotive,Fog,0.469697,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-13008,2025-10-19,Los Angeles → Dubai,Road,Textiles,Clear,0.32712,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14378,2025-10-19,Los Angeles → Dubai,Rail,Perishables,Hurricane,0.9477,High,1,1,Logistic Regression · baseline features · class weight
+SC-10114,2025-10-20,Antwerp → Dubai,Air,Textiles,Clear,0.190739,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10714,2025-10-20,Hamburg → Antwerp,Rail,Electronics,Clear,0.198023,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11496,2025-10-20,Singapore → Shanghai,Rail,Electronics,Fog,0.370048,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11600,2025-10-20,Rotterdam → Shanghai,Rail,Electronics,Clear,0.191117,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11765,2025-10-20,Antwerp → Rotterdam,Sea,Pharmaceuticals,Clear,0.154093,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11869,2025-10-20,Antwerp → Dubai,Sea,Textiles,Fog,0.560394,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12066,2025-10-20,Singapore → Los Angeles,Sea,Pharmaceuticals,Fog,0.366421,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12535,2025-10-20,Rotterdam → Dubai,Sea,Perishables,Clear,0.413925,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-12883,2025-10-20,Antwerp → Singapore,Road,Perishables,Fog,0.48294,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-13828,2025-10-20,Shanghai → Marseille,Rail,Perishables,Hurricane,0.97928,High,1,1,Logistic Regression · baseline features · class weight
+SC-14121,2025-10-20,Hamburg → Rotterdam,Sea,Pharmaceuticals,Hurricane,0.889888,High,1,1,Logistic Regression · baseline features · class weight
+SC-14608,2025-10-20,Hamburg → Busan,Sea,Textiles,Clear,0.412834,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-14902,2025-10-21,Shanghai → Marseille,Sea,Perishables,Storm,0.64283,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10361,2025-10-22,Antwerp → Busan,Sea,Perishables,Clear,0.159169,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11426,2025-10-22,Singapore → Antwerp,Sea,Perishables,Fog,0.368849,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11744,2025-10-22,Rotterdam → Busan,Road,Pharmaceuticals,Fog,0.287208,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11792,2025-10-22,Busan → Los Angeles,Air,Perishables,Clear,0.552913,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12160,2025-10-22,Dubai → Busan,Air,Automotive,Storm,0.767258,High,1,0,Logistic Regression · baseline features · class weight
+SC-13093,2025-10-22,Los Angeles → Dubai,Air,Textiles,Fog,0.276667,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13334,2025-10-22,Dubai → Busan,Rail,Electronics,Storm,0.640674,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-13483,2025-10-22,Singapore → Marseille,Road,Perishables,Clear,0.369619,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13746,2025-10-22,Rotterdam → Los Angeles,Air,Pharmaceuticals,Storm,0.517781,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14068,2025-10-22,Dubai → Marseille,Rail,Automotive,Storm,0.657305,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10266,2025-10-23,Busan → Singapore,Road,Pharmaceuticals,Rain,0.20353,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10855,2025-10-23,Los Angeles → Shanghai,Air,Automotive,Fog,0.30811,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11319,2025-10-23,Los Angeles → Hamburg,Road,Pharmaceuticals,Storm,0.824747,High,1,0,Logistic Regression · baseline features · class weight
+SC-11817,2025-10-23,Hamburg → Marseille,Air,Automotive,Clear,0.118911,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11877,2025-10-23,Busan → Los Angeles,Rail,Electronics,Storm,0.62725,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12615,2025-10-23,Antwerp → Busan,Sea,Electronics,Fog,0.398313,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12791,2025-10-23,Antwerp → Marseille,Rail,Electronics,Rain,0.30921,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13765,2025-10-23,Busan → Singapore,Sea,Automotive,Fog,0.502187,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14077,2025-10-23,Rotterdam → Marseille,Rail,Perishables,Storm,0.575553,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14521,2025-10-23,Dubai → Rotterdam,Air,Automotive,Rain,0.446361,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-11838,2025-10-24,Antwerp → Singapore,Road,Perishables,Hurricane,0.907603,High,1,1,Logistic Regression · baseline features · class weight
+SC-12091,2025-10-24,Singapore → Marseille,Air,Automotive,Hurricane,0.963968,High,1,1,Logistic Regression · baseline features · class weight
+SC-12915,2025-10-24,Antwerp → Dubai,Road,Pharmaceuticals,Rain,0.19885,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13330,2025-10-24,Los Angeles → Busan,Rail,Perishables,Hurricane,0.978688,High,1,1,Logistic Regression · baseline features · class weight
+SC-13336,2025-10-24,Dubai → Hamburg,Air,Automotive,Storm,0.833964,High,1,1,Logistic Regression · baseline features · class weight
+SC-14108,2025-10-24,Rotterdam → Busan,Road,Textiles,Storm,0.920647,High,1,1,Logistic Regression · baseline features · class weight
+SC-14585,2025-10-24,Singapore → Rotterdam,Air,Pharmaceuticals,Fog,0.516923,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14598,2025-10-24,Rotterdam → Los Angeles,Sea,Pharmaceuticals,Clear,0.332166,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14629,2025-10-24,Dubai → Rotterdam,Air,Automotive,Hurricane,0.975445,High,1,1,Logistic Regression · baseline features · class weight
+SC-14923,2025-10-24,Los Angeles → Singapore,Road,Pharmaceuticals,Clear,0.367303,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10083,2025-10-25,Rotterdam → Hamburg,Sea,Electronics,Rain,0.128498,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10794,2025-10-25,Busan → Los Angeles,Rail,Electronics,Rain,0.133215,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11004,2025-10-25,Singapore → Antwerp,Road,Pharmaceuticals,Fog,0.751497,High,1,0,Logistic Regression · baseline features · class weight
+SC-11121,2025-10-25,Hamburg → Marseille,Sea,Electronics,Rain,0.483267,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-11379,2025-10-25,Dubai → Antwerp,Sea,Perishables,Fog,0.637168,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-12653,2025-10-25,Shanghai → Busan,Air,Textiles,Hurricane,0.977203,High,1,1,Logistic Regression · baseline features · class weight
+SC-13391,2025-10-25,Los Angeles → Hamburg,Rail,Pharmaceuticals,Fog,0.683987,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-11385,2025-10-26,Singapore → Rotterdam,Rail,Pharmaceuticals,Storm,0.631239,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12957,2025-10-26,Shanghai → Los Angeles,Rail,Automotive,Fog,0.552114,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13670,2025-10-26,Los Angeles → Shanghai,Air,Pharmaceuticals,Fog,0.352104,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14227,2025-10-26,Hamburg → Dubai,Air,Perishables,Fog,0.349098,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14943,2025-10-26,Hamburg → Rotterdam,Air,Electronics,Storm,0.826159,High,1,1,Logistic Regression · baseline features · class weight
+SC-10023,2025-10-27,Busan → Shanghai,Air,Perishables,Hurricane,0.976639,High,1,1,Logistic Regression · baseline features · class weight
+SC-10214,2025-10-27,Singapore → Busan,Air,Perishables,Storm,0.756722,High,1,1,Logistic Regression · baseline features · class weight
+SC-10738,2025-10-27,Hamburg → Marseille,Sea,Textiles,Rain,0.339394,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11203,2025-10-27,Singapore → Rotterdam,Air,Electronics,Clear,0.573811,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-11978,2025-10-27,Shanghai → Singapore,Air,Electronics,Storm,0.498581,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12180,2025-10-27,Los Angeles → Singapore,Sea,Pharmaceuticals,Storm,0.892187,High,1,1,Logistic Regression · baseline features · class weight
+SC-13077,2025-10-27,Rotterdam → Hamburg,Road,Automotive,Hurricane,0.92705,High,1,1,Logistic Regression · baseline features · class weight
+SC-13659,2025-10-27,Singapore → Los Angeles,Sea,Automotive,Hurricane,0.976242,High,1,1,Logistic Regression · baseline features · class weight
+SC-13722,2025-10-27,Singapore → Shanghai,Air,Pharmaceuticals,Clear,0.626989,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-13826,2025-10-27,Antwerp → Marseille,Road,Electronics,Hurricane,0.974978,High,1,1,Logistic Regression · baseline features · class weight
+SC-10809,2025-10-28,Antwerp → Hamburg,Road,Automotive,Hurricane,0.9044,High,1,1,Logistic Regression · baseline features · class weight
+SC-11533,2025-10-28,Hamburg → Shanghai,Rail,Textiles,Rain,0.17609,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12313,2025-10-28,Rotterdam → Dubai,Road,Textiles,Storm,0.727209,High,1,0,Logistic Regression · baseline features · class weight
+SC-12610,2025-10-28,Hamburg → Marseille,Sea,Automotive,Clear,0.121004,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13254,2025-10-28,Hamburg → Shanghai,Road,Textiles,Storm,0.907596,High,1,1,Logistic Regression · baseline features · class weight
+SC-14298,2025-10-28,Antwerp → Dubai,Rail,Textiles,Rain,0.243595,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14818,2025-10-28,Rotterdam → Shanghai,Rail,Perishables,Storm,0.659886,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10288,2025-10-29,Rotterdam → Antwerp,Rail,Automotive,Fog,0.533199,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10740,2025-10-29,Dubai → Hamburg,Air,Perishables,Storm,0.663865,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-11048,2025-10-29,Busan → Shanghai,Road,Textiles,Fog,0.388078,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11178,2025-10-29,Los Angeles → Singapore,Sea,Textiles,Storm,0.818226,High,1,1,Logistic Regression · baseline features · class weight
+SC-11804,2025-10-29,Busan → Shanghai,Sea,Perishables,Fog,0.685278,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-12618,2025-10-29,Busan → Shanghai,Rail,Pharmaceuticals,Hurricane,0.982804,High,1,1,Logistic Regression · baseline features · class weight
+SC-14590,2025-10-29,Busan → Los Angeles,Sea,Perishables,Storm,0.816833,High,1,1,Logistic Regression · baseline features · class weight
+SC-14646,2025-10-29,Shanghai → Hamburg,Road,Automotive,Fog,0.157425,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12607,2025-10-30,Antwerp → Rotterdam,Rail,Pharmaceuticals,Fog,0.352497,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13503,2025-10-30,Busan → Rotterdam,Rail,Perishables,Clear,0.207922,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10265,2025-10-31,Singapore → Marseille,Rail,Textiles,Clear,0.27401,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10388,2025-10-31,Singapore → Marseille,Air,Electronics,Clear,0.266044,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12394,2025-10-31,Dubai → Los Angeles,Sea,Pharmaceuticals,Storm,0.684292,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12690,2025-10-31,Busan → Hamburg,Rail,Perishables,Fog,0.249785,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12803,2025-10-31,Singapore → Busan,Sea,Pharmaceuticals,Storm,0.586699,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13076,2025-10-31,Hamburg → Los Angeles,Rail,Pharmaceuticals,Hurricane,0.961952,High,1,1,Logistic Regression · baseline features · class weight
+SC-13542,2025-10-31,Antwerp → Dubai,Rail,Pharmaceuticals,Hurricane,0.961133,High,1,1,Logistic Regression · baseline features · class weight
+SC-14325,2025-10-31,Los Angeles → Antwerp,Sea,Automotive,Hurricane,0.981346,High,1,1,Logistic Regression · baseline features · class weight
+SC-14830,2025-10-31,Rotterdam → Shanghai,Road,Textiles,Hurricane,0.984572,High,1,1,Logistic Regression · baseline features · class weight
+SC-10565,2025-11-01,Los Angeles → Antwerp,Sea,Pharmaceuticals,Rain,0.265876,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11194,2025-11-01,Dubai → Antwerp,Rail,Electronics,Hurricane,0.987074,High,1,1,Logistic Regression · baseline features · class weight
+SC-11408,2025-11-01,Singapore → Rotterdam,Sea,Textiles,Clear,0.249238,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11532,2025-11-01,Shanghai → Busan,Air,Textiles,Fog,0.371645,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12992,2025-11-01,Antwerp → Shanghai,Air,Electronics,Storm,0.610872,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13664,2025-11-01,Singapore → Dubai,Air,Automotive,Clear,0.117653,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14480,2025-11-01,Los Angeles → Shanghai,Rail,Automotive,Rain,0.192109,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14696,2025-11-01,Singapore → Shanghai,Air,Perishables,Fog,0.489129,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14973,2025-11-01,Los Angeles → Shanghai,Sea,Textiles,Rain,0.626093,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10111,2025-11-02,Busan → Rotterdam,Air,Textiles,Clear,0.371855,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10607,2025-11-02,Hamburg → Busan,Air,Pharmaceuticals,Clear,0.477242,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-11754,2025-11-02,Antwerp → Hamburg,Air,Automotive,Rain,0.40769,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-11858,2025-11-02,Hamburg → Busan,Road,Perishables,Fog,0.588397,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12096,2025-11-02,Dubai → Los Angeles,Air,Textiles,Hurricane,0.972171,High,1,1,Logistic Regression · baseline features · class weight
+SC-12483,2025-11-02,Singapore → Hamburg,Air,Perishables,Storm,0.64709,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12573,2025-11-02,Singapore → Rotterdam,Road,Automotive,Rain,0.128127,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13587,2025-11-02,Busan → Shanghai,Air,Textiles,Fog,0.447293,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-13679,2025-11-02,Rotterdam → Busan,Sea,Perishables,Hurricane,0.981401,High,1,1,Logistic Regression · baseline features · class weight
+SC-13904,2025-11-02,Antwerp → Rotterdam,Rail,Automotive,Rain,0.131621,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14644,2025-11-02,Rotterdam → Hamburg,Air,Textiles,Rain,0.441711,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-14660,2025-11-02,Dubai → Singapore,Sea,Pharmaceuticals,Clear,0.575826,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-11584,2025-11-03,Hamburg → Singapore,Sea,Textiles,Clear,0.321575,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11848,2025-11-03,Rotterdam → Antwerp,Road,Perishables,Storm,0.75177,High,1,0,Logistic Regression · baseline features · class weight
+SC-12056,2025-11-03,Rotterdam → Los Angeles,Sea,Perishables,Storm,0.7052,High,1,1,Logistic Regression · baseline features · class weight
+SC-14155,2025-11-03,Los Angeles → Dubai,Rail,Perishables,Storm,0.689886,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10347,2025-11-04,Singapore → Rotterdam,Sea,Textiles,Clear,0.426726,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-11083,2025-11-04,Singapore → Antwerp,Rail,Electronics,Storm,0.903563,High,1,1,Logistic Regression · baseline features · class weight
+SC-11604,2025-11-04,Shanghai → Busan,Air,Textiles,Rain,0.286767,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11618,2025-11-04,Antwerp → Busan,Sea,Perishables,Clear,0.188001,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13111,2025-11-04,Dubai → Busan,Sea,Textiles,Rain,0.224502,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13326,2025-11-04,Shanghai → Marseille,Sea,Automotive,Fog,0.379686,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13410,2025-11-04,Rotterdam → Shanghai,Sea,Textiles,Hurricane,0.965624,High,1,1,Logistic Regression · baseline features · class weight
+SC-13845,2025-11-04,Shanghai → Dubai,Rail,Textiles,Fog,0.615464,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-13959,2025-11-04,Antwerp → Singapore,Rail,Automotive,Storm,0.870426,High,1,1,Logistic Regression · baseline features · class weight
+SC-14684,2025-11-04,Busan → Hamburg,Air,Automotive,Hurricane,0.908281,High,1,1,Logistic Regression · baseline features · class weight
+SC-10257,2025-11-05,Shanghai → Marseille,Sea,Pharmaceuticals,Fog,0.211637,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10575,2025-11-05,Singapore → Antwerp,Air,Pharmaceuticals,Fog,0.539045,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-11294,2025-11-05,Hamburg → Antwerp,Rail,Textiles,Clear,0.205938,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11492,2025-11-05,Shanghai → Marseille,Sea,Automotive,Hurricane,0.934961,High,1,1,Logistic Regression · baseline features · class weight
+SC-12301,2025-11-05,Los Angeles → Marseille,Sea,Electronics,Clear,0.311809,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13302,2025-11-05,Los Angeles → Hamburg,Air,Electronics,Clear,0.189888,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13756,2025-11-05,Singapore → Dubai,Road,Automotive,Rain,0.20014,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10198,2025-11-06,Shanghai → Rotterdam,Sea,Textiles,Rain,0.164912,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10484,2025-11-06,Antwerp → Hamburg,Air,Automotive,Rain,0.356871,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11151,2025-11-06,Busan → Rotterdam,Air,Electronics,Clear,0.270353,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11313,2025-11-06,Singapore → Marseille,Air,Automotive,Fog,0.273063,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13034,2025-11-06,Antwerp → Dubai,Sea,Perishables,Storm,0.880528,High,1,1,Logistic Regression · baseline features · class weight
+SC-10970,2025-11-07,Busan → Shanghai,Rail,Automotive,Fog,0.490146,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11464,2025-11-07,Antwerp → Los Angeles,Road,Textiles,Clear,0.183968,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12125,2025-11-07,Shanghai → Los Angeles,Rail,Textiles,Fog,0.461681,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-12830,2025-11-07,Busan → Dubai,Rail,Perishables,Clear,0.145685,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12866,2025-11-07,Antwerp → Busan,Road,Textiles,Clear,0.13521,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13161,2025-11-07,Busan → Shanghai,Rail,Perishables,Clear,0.459843,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-14340,2025-11-07,Rotterdam → Shanghai,Road,Automotive,Hurricane,0.969706,High,1,1,Logistic Regression · baseline features · class weight
+SC-14375,2025-11-07,Hamburg → Singapore,Road,Textiles,Rain,0.376034,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14655,2025-11-07,Busan → Shanghai,Road,Textiles,Fog,0.595417,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10064,2025-11-08,Shanghai → Rotterdam,Rail,Textiles,Clear,0.107974,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10310,2025-11-08,Shanghai → Dubai,Road,Pharmaceuticals,Fog,0.687126,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10790,2025-11-08,Hamburg → Los Angeles,Sea,Electronics,Hurricane,0.981548,High,1,1,Logistic Regression · baseline features · class weight
+SC-10998,2025-11-08,Dubai → Shanghai,Sea,Perishables,Rain,0.48078,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-11647,2025-11-08,Shanghai → Antwerp,Air,Electronics,Clear,0.322577,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11900,2025-11-08,Los Angeles → Hamburg,Rail,Textiles,Storm,0.646494,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12800,2025-11-08,Busan → Dubai,Rail,Perishables,Storm,0.914006,High,1,1,Logistic Regression · baseline features · class weight
+SC-14357,2025-11-08,Rotterdam → Busan,Rail,Electronics,Storm,0.881125,High,1,1,Logistic Regression · baseline features · class weight
+SC-14828,2025-11-08,Los Angeles → Marseille,Road,Electronics,Storm,0.87133,High,1,1,Logistic Regression · baseline features · class weight
+SC-14851,2025-11-08,Hamburg → Antwerp,Air,Textiles,Storm,0.659698,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14991,2025-11-08,Shanghai → Busan,Air,Textiles,Rain,0.535626,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10711,2025-11-09,Rotterdam → Shanghai,Sea,Automotive,Fog,0.59371,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11070,2025-11-09,Busan → Rotterdam,Air,Textiles,Rain,0.280471,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11435,2025-11-09,Rotterdam → Busan,Rail,Electronics,Hurricane,0.971769,High,1,1,Logistic Regression · baseline features · class weight
+SC-11860,2025-11-09,Antwerp → Busan,Road,Pharmaceuticals,Clear,0.276746,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12522,2025-11-09,Dubai → Busan,Road,Perishables,Fog,0.410992,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-13992,2025-11-09,Busan → Singapore,Road,Perishables,Fog,0.672495,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14215,2025-11-09,Shanghai → Marseille,Rail,Pharmaceuticals,Clear,0.144874,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14626,2025-11-09,Shanghai → Hamburg,Road,Electronics,Hurricane,0.909156,High,1,1,Logistic Regression · baseline features · class weight
+SC-14853,2025-11-09,Shanghai → Rotterdam,Sea,Textiles,Fog,0.395668,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10394,2025-11-10,Antwerp → Marseille,Road,Automotive,Storm,0.910487,High,1,1,Logistic Regression · baseline features · class weight
+SC-10534,2025-11-10,Singapore → Busan,Road,Pharmaceuticals,Clear,0.225989,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10579,2025-11-10,Dubai → Los Angeles,Air,Pharmaceuticals,Hurricane,0.974444,High,1,1,Logistic Regression · baseline features · class weight
+SC-10867,2025-11-10,Singapore → Antwerp,Road,Automotive,Hurricane,0.983425,High,1,1,Logistic Regression · baseline features · class weight
+SC-11177,2025-11-10,Los Angeles → Busan,Air,Electronics,Rain,0.338239,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11854,2025-11-10,Los Angeles → Shanghai,Road,Perishables,Hurricane,0.974291,High,1,1,Logistic Regression · baseline features · class weight
+SC-14922,2025-11-10,Dubai → Singapore,Road,Pharmaceuticals,Hurricane,0.97961,High,1,1,Logistic Regression · baseline features · class weight
+SC-14995,2025-11-10,Rotterdam → Dubai,Rail,Perishables,Fog,0.594737,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10530,2025-11-11,Shanghai → Hamburg,Rail,Electronics,Clear,0.150066,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10549,2025-11-11,Antwerp → Hamburg,Rail,Automotive,Storm,0.793574,High,1,1,Logistic Regression · baseline features · class weight
+SC-12032,2025-11-11,Rotterdam → Hamburg,Rail,Perishables,Fog,0.272762,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12724,2025-11-11,Shanghai → Los Angeles,Sea,Pharmaceuticals,Fog,0.45175,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-13327,2025-11-11,Antwerp → Busan,Road,Pharmaceuticals,Fog,0.245299,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13623,2025-11-11,Antwerp → Hamburg,Rail,Perishables,Clear,0.346452,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13669,2025-11-11,Dubai → Marseille,Rail,Electronics,Storm,0.908022,High,1,1,Logistic Regression · baseline features · class weight
+SC-11548,2025-11-12,Dubai → Antwerp,Sea,Perishables,Rain,0.40956,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-11572,2025-11-12,Shanghai → Dubai,Road,Electronics,Clear,0.443211,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-14236,2025-11-12,Dubai → Los Angeles,Air,Perishables,Clear,0.281452,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10452,2025-11-13,Rotterdam → Marseille,Rail,Textiles,Hurricane,0.986297,High,1,1,Logistic Regression · baseline features · class weight
+SC-10539,2025-11-13,Rotterdam → Shanghai,Sea,Electronics,Clear,0.293268,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11263,2025-11-13,Dubai → Antwerp,Rail,Electronics,Fog,0.470861,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-13031,2025-11-13,Hamburg → Los Angeles,Rail,Pharmaceuticals,Fog,0.47407,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-13844,2025-11-13,Singapore → Rotterdam,Sea,Perishables,Hurricane,0.975379,High,1,1,Logistic Regression · baseline features · class weight
+SC-10391,2025-11-14,Hamburg → Rotterdam,Air,Perishables,Hurricane,0.986649,High,1,1,Logistic Regression · baseline features · class weight
+SC-10624,2025-11-14,Busan → Rotterdam,Road,Textiles,Fog,0.427992,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-11666,2025-11-14,Los Angeles → Antwerp,Sea,Textiles,Hurricane,0.972021,High,1,1,Logistic Regression · baseline features · class weight
+SC-12211,2025-11-14,Hamburg → Antwerp,Road,Automotive,Fog,0.270725,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12695,2025-11-14,Rotterdam → Singapore,Rail,Pharmaceuticals,Storm,0.744289,High,1,1,Logistic Regression · baseline features · class weight
+SC-14398,2025-11-14,Busan → Dubai,Rail,Textiles,Storm,0.732407,High,1,1,Logistic Regression · baseline features · class weight
+SC-10699,2025-11-15,Hamburg → Busan,Road,Pharmaceuticals,Hurricane,0.959141,High,1,1,Logistic Regression · baseline features · class weight
+SC-10827,2025-11-15,Busan → Dubai,Sea,Textiles,Storm,0.801996,High,1,0,Logistic Regression · baseline features · class weight
+SC-11693,2025-11-15,Busan → Singapore,Sea,Electronics,Rain,0.224123,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12033,2025-11-15,Shanghai → Busan,Air,Pharmaceuticals,Rain,0.444774,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-13013,2025-11-15,Busan → Rotterdam,Sea,Pharmaceuticals,Clear,0.369682,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14401,2025-11-15,Antwerp → Dubai,Air,Pharmaceuticals,Rain,0.413164,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-10243,2025-11-16,Antwerp → Shanghai,Road,Automotive,Clear,0.452494,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-10354,2025-11-16,Dubai → Antwerp,Rail,Textiles,Rain,0.295254,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10467,2025-11-16,Rotterdam → Shanghai,Rail,Automotive,Rain,0.263758,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10751,2025-11-16,Antwerp → Dubai,Air,Electronics,Rain,0.497004,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-12590,2025-11-16,Los Angeles → Antwerp,Air,Perishables,Clear,0.259491,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12671,2025-11-16,Shanghai → Hamburg,Air,Electronics,Hurricane,0.965618,High,1,1,Logistic Regression · baseline features · class weight
+SC-14894,2025-11-16,Antwerp → Dubai,Sea,Pharmaceuticals,Fog,0.253665,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14982,2025-11-16,Los Angeles → Hamburg,Air,Automotive,Rain,0.46913,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-10079,2025-11-17,Singapore → Antwerp,Air,Pharmaceuticals,Hurricane,0.970044,High,1,1,Logistic Regression · baseline features · class weight
+SC-10525,2025-11-17,Rotterdam → Marseille,Rail,Textiles,Hurricane,0.93766,High,1,1,Logistic Regression · baseline features · class weight
+SC-11062,2025-11-17,Antwerp → Shanghai,Sea,Perishables,Rain,0.223291,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11401,2025-11-17,Los Angeles → Singapore,Road,Textiles,Storm,0.869032,High,1,1,Logistic Regression · baseline features · class weight
+SC-11568,2025-11-17,Shanghai → Marseille,Sea,Automotive,Storm,0.888803,High,1,1,Logistic Regression · baseline features · class weight
+SC-11872,2025-11-17,Hamburg → Dubai,Road,Textiles,Clear,0.132188,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11878,2025-11-17,Los Angeles → Hamburg,Sea,Perishables,Storm,0.561349,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-13437,2025-11-17,Antwerp → Rotterdam,Rail,Perishables,Rain,0.453159,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-14270,2025-11-17,Shanghai → Dubai,Road,Textiles,Clear,0.257816,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10213,2025-11-18,Busan → Los Angeles,Sea,Automotive,Rain,0.120491,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10360,2025-11-18,Shanghai → Busan,Road,Pharmaceuticals,Rain,0.486871,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-12144,2025-11-18,Busan → Antwerp,Road,Automotive,Storm,0.836746,High,1,0,Logistic Regression · baseline features · class weight
+SC-12884,2025-11-18,Busan → Rotterdam,Road,Electronics,Clear,0.134178,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12932,2025-11-18,Singapore → Los Angeles,Road,Perishables,Storm,0.713668,High,1,1,Logistic Regression · baseline features · class weight
+SC-14679,2025-11-18,Rotterdam → Hamburg,Air,Electronics,Rain,0.531575,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14890,2025-11-18,Dubai → Shanghai,Air,Automotive,Hurricane,0.908724,High,1,1,Logistic Regression · baseline features · class weight
+SC-10585,2025-11-19,Antwerp → Busan,Road,Automotive,Clear,0.158563,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11041,2025-11-19,Los Angeles → Shanghai,Sea,Perishables,Clear,0.521959,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11362,2025-11-19,Antwerp → Shanghai,Air,Electronics,Clear,0.562264,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11363,2025-11-19,Antwerp → Marseille,Air,Automotive,Hurricane,0.954208,High,1,1,Logistic Regression · baseline features · class weight
+SC-12395,2025-11-19,Antwerp → Hamburg,Rail,Electronics,Storm,0.907772,High,1,1,Logistic Regression · baseline features · class weight
+SC-12767,2025-11-19,Busan → Antwerp,Rail,Perishables,Fog,0.699508,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12842,2025-11-19,Rotterdam → Hamburg,Sea,Automotive,Storm,0.845551,High,1,1,Logistic Regression · baseline features · class weight
+SC-12861,2025-11-19,Shanghai → Dubai,Rail,Textiles,Storm,0.645309,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13459,2025-11-19,Busan → Rotterdam,Road,Automotive,Storm,0.671505,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10264,2025-11-20,Antwerp → Rotterdam,Sea,Textiles,Hurricane,0.97899,High,1,1,Logistic Regression · baseline features · class weight
+SC-12472,2025-11-20,Rotterdam → Hamburg,Sea,Pharmaceuticals,Rain,0.232395,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12816,2025-11-20,Antwerp → Dubai,Air,Automotive,Fog,0.372317,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12925,2025-11-20,Rotterdam → Antwerp,Road,Electronics,Storm,0.865903,High,1,1,Logistic Regression · baseline features · class weight
+SC-13295,2025-11-20,Busan → Rotterdam,Road,Electronics,Hurricane,0.970697,High,1,1,Logistic Regression · baseline features · class weight
+SC-13453,2025-11-20,Dubai → Hamburg,Sea,Perishables,Hurricane,0.865591,High,1,1,Logistic Regression · baseline features · class weight
+SC-13917,2025-11-20,Busan → Hamburg,Road,Textiles,Clear,0.453398,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-11037,2025-11-21,Shanghai → Busan,Sea,Electronics,Storm,0.863049,High,1,1,Logistic Regression · baseline features · class weight
+SC-11206,2025-11-21,Singapore → Dubai,Rail,Automotive,Clear,0.441373,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-11350,2025-11-21,Busan → Singapore,Sea,Electronics,Clear,0.168691,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11643,2025-11-21,Dubai → Hamburg,Road,Pharmaceuticals,Fog,0.412816,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-12660,2025-11-21,Singapore → Marseille,Rail,Textiles,Hurricane,0.954299,High,1,1,Logistic Regression · baseline features · class weight
+SC-13050,2025-11-21,Shanghai → Hamburg,Road,Textiles,Storm,0.552523,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13888,2025-11-21,Antwerp → Hamburg,Rail,Automotive,Rain,0.502495,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10335,2025-11-22,Hamburg → Rotterdam,Rail,Textiles,Storm,0.886536,High,1,1,Logistic Regression · baseline features · class weight
+SC-10570,2025-11-22,Antwerp → Los Angeles,Road,Textiles,Hurricane,0.976896,High,1,1,Logistic Regression · baseline features · class weight
+SC-11370,2025-11-22,Busan → Los Angeles,Sea,Perishables,Rain,0.314605,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11599,2025-11-22,Hamburg → Shanghai,Sea,Perishables,Clear,0.398681,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10008,2025-11-23,Dubai → Marseille,Air,Textiles,Clear,0.331681,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11349,2025-11-23,Hamburg → Busan,Air,Perishables,Storm,0.587407,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11916,2025-11-23,Dubai → Los Angeles,Air,Textiles,Fog,0.337649,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12533,2025-11-23,Los Angeles → Rotterdam,Sea,Perishables,Hurricane,0.982414,High,1,1,Logistic Regression · baseline features · class weight
+SC-12561,2025-11-23,Rotterdam → Dubai,Road,Electronics,Storm,0.742453,High,1,1,Logistic Regression · baseline features · class weight
+SC-13596,2025-11-23,Hamburg → Dubai,Rail,Perishables,Storm,0.593101,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14773,2025-11-23,Busan → Hamburg,Road,Pharmaceuticals,Rain,0.635905,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14996,2025-11-23,Dubai → Shanghai,Air,Perishables,Clear,0.128096,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10551,2025-11-24,Hamburg → Rotterdam,Road,Automotive,Storm,0.633428,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10770,2025-11-24,Rotterdam → Shanghai,Rail,Electronics,Rain,0.313363,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11267,2025-11-24,Rotterdam → Hamburg,Air,Electronics,Clear,0.286033,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13128,2025-11-24,Singapore → Shanghai,Sea,Automotive,Hurricane,0.947748,High,1,1,Logistic Regression · baseline features · class weight
+SC-13335,2025-11-24,Hamburg → Busan,Sea,Electronics,Fog,0.611214,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-13393,2025-11-24,Antwerp → Dubai,Air,Pharmaceuticals,Storm,0.726516,High,1,0,Logistic Regression · baseline features · class weight
+SC-13715,2025-11-24,Shanghai → Rotterdam,Sea,Perishables,Hurricane,0.963163,High,1,1,Logistic Regression · baseline features · class weight
+SC-14044,2025-11-24,Hamburg → Dubai,Air,Perishables,Hurricane,0.964934,High,1,1,Logistic Regression · baseline features · class weight
+SC-14426,2025-11-24,Antwerp → Rotterdam,Air,Pharmaceuticals,Fog,0.262668,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14587,2025-11-24,Busan → Singapore,Road,Perishables,Hurricane,0.988798,High,1,1,Logistic Regression · baseline features · class weight
+SC-14618,2025-11-24,Antwerp → Shanghai,Road,Electronics,Rain,0.569493,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14914,2025-11-24,Busan → Los Angeles,Road,Electronics,Clear,0.109394,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11312,2025-11-25,Los Angeles → Antwerp,Rail,Electronics,Rain,0.148829,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11661,2025-11-25,Shanghai → Dubai,Road,Perishables,Hurricane,0.919433,High,1,1,Logistic Regression · baseline features · class weight
+SC-11662,2025-11-25,Hamburg → Marseille,Air,Perishables,Hurricane,0.988392,High,1,1,Logistic Regression · baseline features · class weight
+SC-11844,2025-11-25,Singapore → Antwerp,Air,Textiles,Fog,0.542876,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-11929,2025-11-25,Busan → Shanghai,Sea,Textiles,Rain,0.558391,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12154,2025-11-25,Rotterdam → Singapore,Air,Pharmaceuticals,Rain,0.450298,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-14955,2025-11-25,Busan → Singapore,Road,Automotive,Clear,0.562597,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14977,2025-11-25,Shanghai → Marseille,Rail,Textiles,Hurricane,0.93385,High,1,1,Logistic Regression · baseline features · class weight
+SC-10495,2025-11-26,Hamburg → Dubai,Sea,Textiles,Rain,0.435191,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-10700,2025-11-26,Los Angeles → Antwerp,Rail,Electronics,Clear,0.21389,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11834,2025-11-26,Rotterdam → Hamburg,Sea,Textiles,Fog,0.447064,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-12149,2025-11-26,Los Angeles → Hamburg,Road,Pharmaceuticals,Storm,0.585324,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12168,2025-11-26,Busan → Shanghai,Air,Pharmaceuticals,Clear,0.558268,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12877,2025-11-26,Hamburg → Marseille,Sea,Electronics,Rain,0.239009,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13356,2025-11-26,Busan → Hamburg,Rail,Pharmaceuticals,Storm,0.62985,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13581,2025-11-26,Los Angeles → Dubai,Road,Textiles,Hurricane,0.963932,High,1,1,Logistic Regression · baseline features · class weight
+SC-10138,2025-11-27,Hamburg → Antwerp,Road,Pharmaceuticals,Clear,0.225272,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10150,2025-11-27,Dubai → Hamburg,Air,Automotive,Storm,0.850029,High,1,0,Logistic Regression · baseline features · class weight
+SC-12258,2025-11-27,Dubai → Los Angeles,Rail,Textiles,Rain,0.543633,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-12423,2025-11-27,Shanghai → Singapore,Rail,Automotive,Hurricane,0.987131,High,1,1,Logistic Regression · baseline features · class weight
+SC-12727,2025-11-27,Dubai → Hamburg,Sea,Textiles,Hurricane,0.940024,High,1,1,Logistic Regression · baseline features · class weight
+SC-12750,2025-11-27,Singapore → Los Angeles,Sea,Electronics,Rain,0.368279,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13159,2025-11-27,Busan → Dubai,Air,Perishables,Clear,0.471991,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-13691,2025-11-27,Los Angeles → Shanghai,Rail,Textiles,Storm,0.865967,High,1,1,Logistic Regression · baseline features · class weight
+SC-14694,2025-11-27,Rotterdam → Hamburg,Sea,Pharmaceuticals,Fog,0.456045,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-11314,2025-11-28,Antwerp → Busan,Sea,Perishables,Fog,0.262128,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11763,2025-11-28,Los Angeles → Hamburg,Air,Electronics,Clear,0.334436,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12496,2025-11-28,Shanghai → Rotterdam,Air,Perishables,Clear,0.243007,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12534,2025-11-28,Hamburg → Antwerp,Rail,Electronics,Clear,0.550288,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-12601,2025-11-28,Hamburg → Dubai,Air,Pharmaceuticals,Clear,0.326408,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13827,2025-11-28,Antwerp → Marseille,Rail,Electronics,Storm,0.865255,High,1,1,Logistic Regression · baseline features · class weight
+SC-14492,2025-11-28,Antwerp → Rotterdam,Rail,Automotive,Rain,0.529643,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14560,2025-11-28,Los Angeles → Dubai,Rail,Textiles,Fog,0.318686,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14657,2025-11-28,Hamburg → Busan,Air,Pharmaceuticals,Fog,0.65805,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14721,2025-11-28,Shanghai → Dubai,Road,Automotive,Hurricane,0.921273,High,1,1,Logistic Regression · baseline features · class weight
+SC-10152,2025-11-29,Los Angeles → Hamburg,Air,Perishables,Hurricane,0.987406,High,1,1,Logistic Regression · baseline features · class weight
+SC-10450,2025-11-29,Los Angeles → Antwerp,Road,Perishables,Storm,0.78997,High,1,1,Logistic Regression · baseline features · class weight
+SC-11244,2025-11-29,Hamburg → Singapore,Road,Textiles,Clear,0.338217,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12209,2025-11-29,Rotterdam → Singapore,Sea,Textiles,Hurricane,0.978315,High,1,1,Logistic Regression · baseline features · class weight
+SC-13284,2025-11-29,Busan → Singapore,Road,Electronics,Clear,0.435231,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-13643,2025-11-29,Hamburg → Los Angeles,Air,Automotive,Storm,0.636173,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14594,2025-11-29,Busan → Hamburg,Sea,Perishables,Fog,0.337034,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10082,2025-11-30,Rotterdam → Shanghai,Sea,Perishables,Fog,0.35264,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11252,2025-11-30,Dubai → Hamburg,Air,Pharmaceuticals,Hurricane,0.934973,High,1,1,Logistic Regression · baseline features · class weight
+SC-12799,2025-11-30,Los Angeles → Singapore,Road,Pharmaceuticals,Storm,0.883763,High,1,1,Logistic Regression · baseline features · class weight
+SC-13786,2025-11-30,Dubai → Hamburg,Sea,Perishables,Hurricane,0.90362,High,1,1,Logistic Regression · baseline features · class weight
+SC-14093,2025-11-30,Rotterdam → Shanghai,Road,Pharmaceuticals,Rain,0.204985,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14439,2025-11-30,Antwerp → Busan,Rail,Pharmaceuticals,Fog,0.644288,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10782,2025-12-01,Singapore → Marseille,Road,Perishables,Rain,0.315231,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11218,2025-12-01,Singapore → Hamburg,Road,Electronics,Storm,0.87745,High,1,1,Logistic Regression · baseline features · class weight
+SC-13074,2025-12-01,Singapore → Marseille,Road,Perishables,Clear,0.162448,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13107,2025-12-01,Singapore → Dubai,Air,Pharmaceuticals,Rain,0.24991,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14634,2025-12-01,Dubai → Los Angeles,Rail,Automotive,Fog,0.332128,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14963,2025-12-01,Shanghai → Antwerp,Sea,Textiles,Clear,0.499378,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10098,2025-12-02,Antwerp → Busan,Air,Electronics,Hurricane,0.969352,High,1,1,Logistic Regression · baseline features · class weight
+SC-11874,2025-12-02,Shanghai → Rotterdam,Air,Textiles,Hurricane,0.96543,High,1,1,Logistic Regression · baseline features · class weight
+SC-12068,2025-12-02,Shanghai → Singapore,Rail,Electronics,Rain,0.440836,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-12328,2025-12-02,Hamburg → Busan,Road,Perishables,Rain,0.603834,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12993,2025-12-02,Rotterdam → Busan,Road,Pharmaceuticals,Hurricane,0.969726,High,1,1,Logistic Regression · baseline features · class weight
+SC-13216,2025-12-02,Dubai → Antwerp,Road,Pharmaceuticals,Fog,0.54522,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-13506,2025-12-02,Los Angeles → Marseille,Sea,Perishables,Rain,0.333207,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14511,2025-12-02,Busan → Dubai,Road,Textiles,Fog,0.281706,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10938,2025-12-03,Singapore → Busan,Rail,Pharmaceuticals,Clear,0.254134,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11299,2025-12-03,Dubai → Singapore,Rail,Automotive,Fog,0.498662,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11423,2025-12-03,Rotterdam → Marseille,Air,Automotive,Hurricane,0.970428,High,1,1,Logistic Regression · baseline features · class weight
+SC-11502,2025-12-03,Rotterdam → Singapore,Air,Automotive,Rain,0.325993,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12701,2025-12-03,Busan → Dubai,Rail,Pharmaceuticals,Rain,0.140423,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14028,2025-12-03,Dubai → Antwerp,Sea,Textiles,Storm,0.679876,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14066,2025-12-03,Dubai → Los Angeles,Air,Electronics,Storm,0.59931,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14675,2025-12-03,Rotterdam → Singapore,Sea,Perishables,Fog,0.355611,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14846,2025-12-03,Dubai → Hamburg,Air,Perishables,Storm,0.539998,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10408,2025-12-04,Busan → Singapore,Rail,Pharmaceuticals,Storm,0.665326,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10524,2025-12-04,Antwerp → Shanghai,Rail,Perishables,Hurricane,0.957645,High,1,1,Logistic Regression · baseline features · class weight
+SC-10993,2025-12-04,Antwerp → Dubai,Road,Electronics,Rain,0.441086,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-11552,2025-12-04,Busan → Singapore,Air,Textiles,Clear,0.188432,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13731,2025-12-04,Dubai → Rotterdam,Sea,Textiles,Clear,0.525124,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14299,2025-12-04,Hamburg → Shanghai,Rail,Textiles,Clear,0.475462,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-14413,2025-12-04,Busan → Shanghai,Sea,Perishables,Fog,0.337263,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14798,2025-12-04,Dubai → Marseille,Sea,Automotive,Clear,0.457627,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-10095,2025-12-05,Busan → Dubai,Sea,Automotive,Rain,0.255899,Low,0,1,Logistic Regression · baseline features · class weight
+SC-10608,2025-12-05,Shanghai → Rotterdam,Rail,Perishables,Hurricane,0.965136,High,1,1,Logistic Regression · baseline features · class weight
+SC-12477,2025-12-05,Rotterdam → Hamburg,Road,Automotive,Hurricane,0.976295,High,1,1,Logistic Regression · baseline features · class weight
+SC-13349,2025-12-05,Dubai → Shanghai,Air,Textiles,Rain,0.270505,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14884,2025-12-05,Dubai → Antwerp,Sea,Pharmaceuticals,Fog,0.514834,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14986,2025-12-05,Hamburg → Dubai,Road,Perishables,Hurricane,0.946221,High,1,1,Logistic Regression · baseline features · class weight
+SC-10981,2025-12-06,Hamburg → Singapore,Road,Pharmaceuticals,Clear,0.487006,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11018,2025-12-06,Dubai → Busan,Sea,Electronics,Fog,0.724173,High,1,1,Logistic Regression · baseline features · class weight
+SC-12333,2025-12-06,Los Angeles → Shanghai,Air,Electronics,Clear,0.512998,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-13133,2025-12-06,Antwerp → Rotterdam,Road,Pharmaceuticals,Storm,0.799623,High,1,1,Logistic Regression · baseline features · class weight
+SC-13555,2025-12-06,Dubai → Singapore,Road,Textiles,Rain,0.625908,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13657,2025-12-06,Busan → Dubai,Rail,Perishables,Clear,0.420851,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-14241,2025-12-06,Busan → Singapore,Air,Electronics,Hurricane,0.906451,High,1,1,Logistic Regression · baseline features · class weight
+SC-14575,2025-12-06,Antwerp → Dubai,Rail,Pharmaceuticals,Rain,0.164973,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10208,2025-12-07,Hamburg → Marseille,Air,Textiles,Hurricane,0.923621,High,1,1,Logistic Regression · baseline features · class weight
+SC-10889,2025-12-07,Busan → Dubai,Road,Electronics,Fog,0.62748,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11277,2025-12-07,Shanghai → Antwerp,Air,Automotive,Rain,0.337035,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11415,2025-12-07,Busan → Hamburg,Road,Electronics,Fog,0.343012,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11718,2025-12-07,Dubai → Hamburg,Rail,Automotive,Fog,0.259596,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12132,2025-12-07,Dubai → Shanghai,Air,Pharmaceuticals,Hurricane,0.974533,High,1,1,Logistic Regression · baseline features · class weight
+SC-12550,2025-12-07,Busan → Antwerp,Rail,Automotive,Clear,0.26755,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12705,2025-12-07,Busan → Singapore,Air,Electronics,Fog,0.713842,High,1,1,Logistic Regression · baseline features · class weight
+SC-14833,2025-12-07,Dubai → Singapore,Rail,Electronics,Storm,0.892334,High,1,1,Logistic Regression · baseline features · class weight
+SC-14940,2025-12-07,Dubai → Antwerp,Air,Textiles,Clear,0.2383,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10434,2025-12-08,Rotterdam → Antwerp,Road,Textiles,Storm,0.775197,High,1,1,Logistic Regression · baseline features · class weight
+SC-10776,2025-12-08,Antwerp → Shanghai,Sea,Perishables,Clear,0.572956,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10853,2025-12-08,Hamburg → Rotterdam,Rail,Pharmaceuticals,Storm,0.859328,High,1,1,Logistic Regression · baseline features · class weight
+SC-12509,2025-12-08,Rotterdam → Marseille,Air,Automotive,Rain,0.526798,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13358,2025-12-08,Shanghai → Hamburg,Sea,Perishables,Fog,0.201722,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13754,2025-12-08,Hamburg → Singapore,Air,Textiles,Clear,0.569082,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14498,2025-12-08,Los Angeles → Singapore,Air,Automotive,Clear,0.248259,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10864,2025-12-09,Busan → Marseille,Road,Automotive,Storm,0.792595,High,1,1,Logistic Regression · baseline features · class weight
+SC-12108,2025-12-09,Rotterdam → Antwerp,Rail,Electronics,Hurricane,0.976284,High,1,1,Logistic Regression · baseline features · class weight
+SC-13101,2025-12-09,Antwerp → Marseille,Air,Electronics,Hurricane,0.975964,High,1,1,Logistic Regression · baseline features · class weight
+SC-13314,2025-12-09,Dubai → Antwerp,Road,Electronics,Fog,0.766814,High,1,0,Logistic Regression · baseline features · class weight
+SC-11201,2025-12-10,Singapore → Hamburg,Sea,Electronics,Clear,0.425137,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-11909,2025-12-10,Hamburg → Marseille,Sea,Automotive,Storm,0.456981,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-12536,2025-12-10,Los Angeles → Hamburg,Sea,Automotive,Hurricane,0.905133,High,1,1,Logistic Regression · baseline features · class weight
+SC-12692,2025-12-10,Singapore → Marseille,Sea,Perishables,Clear,0.518741,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13292,2025-12-10,Antwerp → Rotterdam,Sea,Electronics,Hurricane,0.949545,High,1,1,Logistic Regression · baseline features · class weight
+SC-14278,2025-12-10,Los Angeles → Antwerp,Sea,Pharmaceuticals,Hurricane,0.939046,High,1,1,Logistic Regression · baseline features · class weight
+SC-10661,2025-12-11,Busan → Rotterdam,Air,Textiles,Rain,0.177904,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11067,2025-12-11,Hamburg → Los Angeles,Air,Perishables,Storm,0.610364,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11229,2025-12-11,Busan → Hamburg,Road,Perishables,Clear,0.428749,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-11605,2025-12-11,Hamburg → Dubai,Air,Perishables,Hurricane,0.959495,High,1,1,Logistic Regression · baseline features · class weight
+SC-12198,2025-12-11,Antwerp → Hamburg,Sea,Electronics,Hurricane,0.895278,High,1,1,Logistic Regression · baseline features · class weight
+SC-13468,2025-12-11,Hamburg → Los Angeles,Sea,Electronics,Rain,0.190699,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13482,2025-12-11,Shanghai → Dubai,Air,Pharmaceuticals,Hurricane,0.981027,High,1,1,Logistic Regression · baseline features · class weight
+SC-13699,2025-12-11,Singapore → Los Angeles,Road,Perishables,Hurricane,0.976065,High,1,1,Logistic Regression · baseline features · class weight
+SC-13955,2025-12-11,Los Angeles → Rotterdam,Air,Electronics,Clear,0.534552,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14232,2025-12-11,Singapore → Shanghai,Sea,Electronics,Storm,0.725093,High,1,1,Logistic Regression · baseline features · class weight
+SC-14493,2025-12-11,Rotterdam → Dubai,Road,Perishables,Storm,0.662123,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14778,2025-12-11,Los Angeles → Shanghai,Air,Electronics,Rain,0.267249,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13260,2025-12-12,Shanghai → Antwerp,Sea,Perishables,Storm,0.699301,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13268,2025-12-12,Los Angeles → Marseille,Road,Perishables,Rain,0.1907,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13613,2025-12-12,Singapore → Shanghai,Sea,Textiles,Storm,0.773569,High,1,1,Logistic Regression · baseline features · class weight
+SC-14845,2025-12-12,Shanghai → Busan,Sea,Textiles,Storm,0.552067,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10614,2025-12-13,Dubai → Marseille,Road,Perishables,Hurricane,0.985269,High,1,1,Logistic Regression · baseline features · class weight
+SC-10677,2025-12-13,Hamburg → Antwerp,Road,Electronics,Hurricane,0.980567,High,1,1,Logistic Regression · baseline features · class weight
+SC-11985,2025-12-13,Los Angeles → Rotterdam,Rail,Perishables,Clear,0.102486,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12070,2025-12-13,Singapore → Shanghai,Road,Textiles,Fog,0.387891,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12581,2025-12-13,Busan → Antwerp,Air,Automotive,Storm,0.678418,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12945,2025-12-13,Los Angeles → Antwerp,Rail,Pharmaceuticals,Rain,0.268161,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13695,2025-12-13,Rotterdam → Busan,Road,Textiles,Hurricane,0.946613,High,1,1,Logistic Regression · baseline features · class weight
+SC-14510,2025-12-13,Antwerp → Dubai,Rail,Electronics,Fog,0.46476,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-14947,2025-12-13,Hamburg → Shanghai,Air,Automotive,Clear,0.121629,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10308,2025-12-14,Shanghai → Dubai,Road,Pharmaceuticals,Rain,0.489564,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10543,2025-12-14,Shanghai → Marseille,Road,Textiles,Clear,0.513627,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10601,2025-12-14,Dubai → Busan,Rail,Automotive,Storm,0.893789,High,1,1,Logistic Regression · baseline features · class weight
+SC-10780,2025-12-14,Busan → Singapore,Rail,Pharmaceuticals,Storm,0.517066,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11402,2025-12-14,Singapore → Rotterdam,Rail,Perishables,Rain,0.378768,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12888,2025-12-14,Dubai → Los Angeles,Rail,Textiles,Clear,0.385296,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13071,2025-12-14,Singapore → Rotterdam,Rail,Perishables,Rain,0.600188,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13381,2025-12-14,Los Angeles → Busan,Air,Perishables,Rain,0.22003,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14031,2025-12-14,Shanghai → Rotterdam,Sea,Textiles,Rain,0.407229,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-14336,2025-12-14,Singapore → Rotterdam,Air,Electronics,Rain,0.391594,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14397,2025-12-14,Rotterdam → Los Angeles,Road,Electronics,Clear,0.350675,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10033,2025-12-15,Shanghai → Antwerp,Rail,Automotive,Rain,0.589449,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10915,2025-12-15,Antwerp → Dubai,Rail,Perishables,Fog,0.347952,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11165,2025-12-15,Dubai → Rotterdam,Road,Textiles,Fog,0.656843,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-13049,2025-12-15,Hamburg → Antwerp,Rail,Automotive,Rain,0.546247,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13624,2025-12-15,Shanghai → Marseille,Air,Pharmaceuticals,Rain,0.665107,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14169,2025-12-15,Los Angeles → Dubai,Sea,Automotive,Rain,0.435422,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-11102,2025-12-16,Dubai → Shanghai,Air,Textiles,Fog,0.516593,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11859,2025-12-16,Rotterdam → Antwerp,Road,Electronics,Storm,0.734309,High,1,1,Logistic Regression · baseline features · class weight
+SC-13831,2025-12-16,Singapore → Busan,Rail,Pharmaceuticals,Rain,0.433748,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-10756,2025-12-17,Los Angeles → Marseille,Road,Perishables,Hurricane,0.974439,High,1,1,Logistic Regression · baseline features · class weight
+SC-11020,2025-12-17,Shanghai → Dubai,Air,Automotive,Rain,0.301609,Low,0,1,Logistic Regression · baseline features · class weight
+SC-11291,2025-12-17,Rotterdam → Dubai,Air,Textiles,Storm,0.628006,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13676,2025-12-17,Shanghai → Singapore,Air,Textiles,Clear,0.631328,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11383,2025-12-18,Antwerp → Marseille,Sea,Automotive,Storm,0.757681,High,1,1,Logistic Regression · baseline features · class weight
+SC-12222,2025-12-18,Rotterdam → Dubai,Sea,Perishables,Clear,0.541116,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-12500,2025-12-18,Rotterdam → Marseille,Air,Automotive,Hurricane,0.923933,High,1,1,Logistic Regression · baseline features · class weight
+SC-12779,2025-12-18,Hamburg → Busan,Sea,Textiles,Rain,0.464341,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-13977,2025-12-18,Dubai → Marseille,Road,Automotive,Fog,0.440159,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-13999,2025-12-18,Rotterdam → Singapore,Rail,Automotive,Fog,0.504874,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14174,2025-12-18,Rotterdam → Hamburg,Rail,Electronics,Clear,0.138882,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14458,2025-12-18,Los Angeles → Singapore,Road,Pharmaceuticals,Fog,0.399408,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14858,2025-12-18,Shanghai → Los Angeles,Air,Perishables,Storm,0.871364,High,1,1,Logistic Regression · baseline features · class weight
+SC-14987,2025-12-18,Dubai → Hamburg,Road,Pharmaceuticals,Fog,0.612501,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10024,2025-12-19,Dubai → Shanghai,Road,Perishables,Clear,0.159053,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10081,2025-12-19,Busan → Hamburg,Sea,Pharmaceuticals,Hurricane,0.955686,High,1,1,Logistic Regression · baseline features · class weight
+SC-10471,2025-12-19,Singapore → Hamburg,Sea,Electronics,Rain,0.541993,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10841,2025-12-19,Antwerp → Hamburg,Air,Textiles,Clear,0.500898,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11530,2025-12-19,Antwerp → Singapore,Road,Textiles,Rain,0.559485,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-12720,2025-12-19,Dubai → Busan,Road,Textiles,Storm,0.888984,High,1,1,Logistic Regression · baseline features · class weight
+SC-13319,2025-12-19,Shanghai → Marseille,Air,Electronics,Hurricane,0.932576,High,1,1,Logistic Regression · baseline features · class weight
+SC-13589,2025-12-19,Dubai → Marseille,Rail,Electronics,Rain,0.244712,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13806,2025-12-19,Shanghai → Busan,Air,Automotive,Hurricane,0.982598,High,1,1,Logistic Regression · baseline features · class weight
+SC-13851,2025-12-19,Busan → Los Angeles,Air,Electronics,Clear,0.144961,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14246,2025-12-19,Busan → Shanghai,Air,Automotive,Storm,0.854676,High,1,1,Logistic Regression · baseline features · class weight
+SC-14842,2025-12-19,Antwerp → Shanghai,Air,Pharmaceuticals,Clear,0.426693,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-10878,2025-12-20,Los Angeles → Busan,Sea,Electronics,Rain,0.128888,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10990,2025-12-20,Los Angeles → Rotterdam,Road,Automotive,Rain,0.331469,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11610,2025-12-20,Singapore → Hamburg,Air,Textiles,Storm,0.677733,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-11873,2025-12-20,Hamburg → Busan,Air,Perishables,Fog,0.681934,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13088,2025-12-20,Shanghai → Hamburg,Air,Automotive,Hurricane,0.920515,High,1,1,Logistic Regression · baseline features · class weight
+SC-10385,2025-12-21,Busan → Los Angeles,Air,Electronics,Storm,0.799018,High,1,1,Logistic Regression · baseline features · class weight
+SC-11225,2025-12-21,Busan → Hamburg,Road,Perishables,Storm,0.848974,High,1,1,Logistic Regression · baseline features · class weight
+SC-11689,2025-12-21,Shanghai → Hamburg,Rail,Automotive,Hurricane,0.950597,High,1,1,Logistic Regression · baseline features · class weight
+SC-12193,2025-12-21,Antwerp → Hamburg,Road,Automotive,Clear,0.270062,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12703,2025-12-21,Busan → Los Angeles,Road,Perishables,Rain,0.360391,Low,0,0,Logistic Regression · baseline features · class weight
+SC-12733,2025-12-21,Los Angeles → Shanghai,Air,Perishables,Hurricane,0.965825,High,1,1,Logistic Regression · baseline features · class weight
+SC-12843,2025-12-21,Singapore → Shanghai,Sea,Pharmaceuticals,Storm,0.635967,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-12947,2025-12-21,Antwerp → Dubai,Road,Pharmaceuticals,Clear,0.359191,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13425,2025-12-21,Rotterdam → Los Angeles,Air,Perishables,Clear,0.161485,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13575,2025-12-21,Singapore → Dubai,Rail,Automotive,Fog,0.405187,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-13681,2025-12-21,Antwerp → Shanghai,Sea,Automotive,Hurricane,0.963558,High,1,1,Logistic Regression · baseline features · class weight
+SC-14173,2025-12-21,Antwerp → Hamburg,Road,Automotive,Storm,0.710307,High,1,0,Logistic Regression · baseline features · class weight
+SC-14876,2025-12-21,Hamburg → Singapore,Sea,Automotive,Rain,0.126281,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10061,2025-12-22,Hamburg → Singapore,Road,Perishables,Hurricane,0.922243,High,1,1,Logistic Regression · baseline features · class weight
+SC-12548,2025-12-22,Singapore → Dubai,Rail,Pharmaceuticals,Clear,0.470913,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-12551,2025-12-22,Shanghai → Marseille,Road,Pharmaceuticals,Fog,0.255444,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13421,2025-12-22,Dubai → Los Angeles,Air,Electronics,Storm,0.597584,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14030,2025-12-22,Hamburg → Antwerp,Sea,Electronics,Clear,0.526157,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14207,2025-12-22,Singapore → Hamburg,Air,Textiles,Fog,0.70819,High,1,1,Logistic Regression · baseline features · class weight
+SC-14214,2025-12-22,Busan → Rotterdam,Sea,Perishables,Clear,0.253558,Low,0,0,Logistic Regression · baseline features · class weight
+SC-14322,2025-12-22,Hamburg → Busan,Road,Electronics,Hurricane,0.96312,High,1,1,Logistic Regression · baseline features · class weight
+SC-14551,2025-12-22,Dubai → Singapore,Road,Perishables,Hurricane,0.890111,High,1,1,Logistic Regression · baseline features · class weight
+SC-14976,2025-12-22,Antwerp → Marseille,Air,Automotive,Fog,0.258158,Low,0,0,Logistic Regression · baseline features · class weight
+SC-10428,2025-12-23,Antwerp → Marseille,Air,Textiles,Fog,0.732107,High,1,0,Logistic Regression · baseline features · class weight
+SC-11126,2025-12-23,Los Angeles → Dubai,Road,Pharmaceuticals,Rain,0.602968,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-11174,2025-12-23,Rotterdam → Busan,Sea,Automotive,Storm,0.841568,High,1,1,Logistic Regression · baseline features · class weight
+SC-11987,2025-12-23,Antwerp → Los Angeles,Sea,Textiles,Storm,0.642098,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12516,2025-12-23,Shanghai → Dubai,Sea,Perishables,Rain,0.471344,Medium,0,1,Logistic Regression · baseline features · class weight
+SC-13454,2025-12-23,Hamburg → Marseille,Sea,Electronics,Storm,0.869797,High,1,1,Logistic Regression · baseline features · class weight
+SC-10663,2025-12-24,Dubai → Marseille,Road,Perishables,Fog,0.425091,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-10988,2025-12-24,Singapore → Antwerp,Rail,Pharmaceuticals,Fog,0.608782,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10232,2025-12-25,Busan → Rotterdam,Rail,Electronics,Fog,0.590265,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-10804,2025-12-25,Hamburg → Busan,Rail,Pharmaceuticals,Rain,0.329905,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11821,2025-12-25,Shanghai → Marseille,Air,Electronics,Fog,0.418696,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-12900,2025-12-25,Shanghai → Rotterdam,Air,Textiles,Clear,0.184771,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13021,2025-12-25,Shanghai → Marseille,Air,Textiles,Rain,0.319975,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13849,2025-12-25,Dubai → Hamburg,Air,Automotive,Storm,0.827602,High,1,0,Logistic Regression · baseline features · class weight
+SC-14230,2025-12-25,Rotterdam → Busan,Sea,Textiles,Hurricane,0.949267,High,1,1,Logistic Regression · baseline features · class weight
+SC-10519,2025-12-26,Dubai → Antwerp,Road,Electronics,Rain,0.480191,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-10907,2025-12-26,Busan → Shanghai,Rail,Automotive,Fog,0.187877,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11864,2025-12-26,Antwerp → Rotterdam,Air,Perishables,Storm,0.718443,High,1,0,Logistic Regression · baseline features · class weight
+SC-12465,2025-12-26,Busan → Singapore,Road,Automotive,Fog,0.516509,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13288,2025-12-26,Antwerp → Dubai,Air,Electronics,Storm,0.830877,High,1,1,Logistic Regression · baseline features · class weight
+SC-14269,2025-12-26,Antwerp → Rotterdam,Rail,Automotive,Storm,0.84854,High,1,1,Logistic Regression · baseline features · class weight
+SC-14669,2025-12-26,Singapore → Marseille,Rail,Perishables,Fog,0.569496,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-11109,2025-12-27,Antwerp → Singapore,Rail,Automotive,Fog,0.23094,Low,0,0,Logistic Regression · baseline features · class weight
+SC-11707,2025-12-27,Dubai → Busan,Rail,Automotive,Rain,0.605637,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-12213,2025-12-27,Shanghai → Rotterdam,Air,Electronics,Hurricane,0.887388,High,1,1,Logistic Regression · baseline features · class weight
+SC-12221,2025-12-27,Busan → Marseille,Road,Pharmaceuticals,Rain,0.340923,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12277,2025-12-27,Shanghai → Antwerp,Road,Electronics,Fog,0.52,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14535,2025-12-27,Antwerp → Singapore,Road,Automotive,Hurricane,0.963165,High,1,1,Logistic Regression · baseline features · class weight
+SC-14607,2025-12-27,Los Angeles → Marseille,Rail,Automotive,Storm,0.691597,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-13387,2025-12-28,Hamburg → Busan,Rail,Pharmaceuticals,Hurricane,0.85615,High,1,1,Logistic Regression · baseline features · class weight
+SC-13509,2025-12-28,Singapore → Dubai,Air,Electronics,Storm,0.739857,High,1,1,Logistic Regression · baseline features · class weight
+SC-13557,2025-12-28,Antwerp → Shanghai,Sea,Pharmaceuticals,Hurricane,0.975139,High,1,1,Logistic Regression · baseline features · class weight
+SC-10856,2025-12-29,Shanghai → Rotterdam,Road,Textiles,Storm,0.883492,High,1,1,Logistic Regression · baseline features · class weight
+SC-11949,2025-12-29,Singapore → Marseille,Sea,Automotive,Fog,0.316177,Low,0,1,Logistic Regression · baseline features · class weight
+SC-12220,2025-12-29,Busan → Shanghai,Rail,Textiles,Rain,0.17801,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13173,2025-12-29,Busan → Rotterdam,Road,Pharmaceuticals,Clear,0.13598,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13593,2025-12-29,Singapore → Los Angeles,Air,Electronics,Rain,0.545427,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-13970,2025-12-29,Busan → Singapore,Sea,Pharmaceuticals,Hurricane,0.950979,High,1,1,Logistic Regression · baseline features · class weight
+SC-14038,2025-12-29,Singapore → Busan,Rail,Textiles,Rain,0.604888,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14645,2025-12-29,Los Angeles → Rotterdam,Air,Perishables,Clear,0.506813,Medium,1,0,Logistic Regression · baseline features · class weight
+SC-14817,2025-12-29,Antwerp → Los Angeles,Rail,Perishables,Hurricane,0.984227,High,1,1,Logistic Regression · baseline features · class weight
+SC-11505,2025-12-30,Dubai → Hamburg,Sea,Electronics,Hurricane,0.95663,High,1,1,Logistic Regression · baseline features · class weight
+SC-11519,2025-12-30,Singapore → Marseille,Rail,Pharmaceuticals,Clear,0.148935,Low,0,1,Logistic Regression · baseline features · class weight
+SC-13119,2025-12-30,Busan → Los Angeles,Road,Textiles,Hurricane,0.975039,High,1,1,Logistic Regression · baseline features · class weight
+SC-13802,2025-12-30,Dubai → Los Angeles,Sea,Pharmaceuticals,Rain,0.313655,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13871,2025-12-30,Rotterdam → Los Angeles,Road,Electronics,Storm,0.567994,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-14606,2025-12-30,Hamburg → Dubai,Sea,Perishables,Hurricane,0.983238,High,1,1,Logistic Regression · baseline features · class weight
+SC-10210,2025-12-31,Singapore → Shanghai,Road,Automotive,Clear,0.541528,Medium,1,1,Logistic Regression · baseline features · class weight
+SC-10649,2025-12-31,Dubai → Antwerp,Road,Textiles,Hurricane,0.934708,High,1,1,Logistic Regression · baseline features · class weight
+SC-12206,2025-12-31,Singapore → Rotterdam,Air,Perishables,Fog,0.477657,Medium,0,0,Logistic Regression · baseline features · class weight
+SC-12443,2025-12-31,Los Angeles → Rotterdam,Road,Textiles,Fog,0.225331,Low,0,0,Logistic Regression · baseline features · class weight
+SC-13167,2025-12-31,Rotterdam → Los Angeles,Rail,Automotive,Fog,0.26796,Low,0,1,Logistic Regression · baseline features · class weight
+SC-14128,2025-12-31,Dubai → Shanghai,Sea,Pharmaceuticals,Storm,0.913033,High,1,1,Logistic Regression · baseline features · class weight
+SC-14673,2025-12-31,Los Angeles → Antwerp,Air,Pharmaceuticals,Clear,0.443829,Medium,0,0,Logistic Regression · baseline features · class weight

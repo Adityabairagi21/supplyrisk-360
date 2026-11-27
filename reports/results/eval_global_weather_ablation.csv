@@ -1,0 +1,3 @@
+model,test_roc_auc_with_weather,test_roc_auc_without_weather,test_pr_auc_with_weather,test_pr_auc_without_weather
+Logistic Regression,0.8067800893407957,0.6115533554827153,0.8819987536620925,0.6833583979968993
+XGBoost,0.7989311808296357,0.600738808244327,0.8764494180211623,0.6785019725584379

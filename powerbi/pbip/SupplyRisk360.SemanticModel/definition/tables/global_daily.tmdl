@@ -1,0 +1,85 @@
+table global_daily
+	lineageTag: 9b6fbfe3-4754-54a2-8f62-aec28459804c
+
+	column Date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 8d216ea4-9125-59d4-a16b-892da8341534
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+	column Events
+		dataType: int64
+		formatString: 0
+		lineageTag: 1bd3f59a-498c-573b-8447-679b80fbfdd6
+		summarizeBy: none
+		sourceColumn: Events
+
+		annotation SummarizationSetBy = User
+
+	column Volume
+		dataType: int64
+		formatString: 0
+		lineageTag: ebec2043-ab24-53d4-af37-27b55359cedf
+		summarizeBy: none
+		sourceColumn: Volume
+
+		annotation SummarizationSetBy = User
+
+	column Rate
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 3267cf51-e6fb-5207-9ac7-fe65b100ec12
+		summarizeBy: none
+		sourceColumn: Rate
+
+		annotation SummarizationSetBy = User
+
+	column Roll7Rate
+		dataType: double
+		formatString: 0.0%
+		lineageTag: c120810c-0733-53eb-95d9-44c7bd100ee1
+		summarizeBy: none
+		sourceColumn: Roll7Rate
+
+		annotation SummarizationSetBy = User
+
+	column Roll7Volume
+		dataType: double
+		formatString: 0.000
+		lineageTag: c1cc34a6-9121-534b-9767-9074d0de024e
+		summarizeBy: none
+		sourceColumn: Roll7Volume
+
+		annotation SummarizationSetBy = User
+
+	column Roll30Rate
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 406654eb-ef81-5c87-9e78-70db61ae31d1
+		summarizeBy: none
+		sourceColumn: Roll30Rate
+
+		annotation SummarizationSetBy = User
+
+	column Roll30Volume
+		dataType: double
+		formatString: 0.000
+		lineageTag: 4c187a33-8a40-558d-86fe-4b451e81b2b6
+		summarizeBy: none
+		sourceColumn: Roll30Volume
+
+		annotation SummarizationSetBy = User
+
+	partition global_daily = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "global_daily.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Date", type date}, {"Events", Int64.Type}, {"Volume", Int64.Type}, {"Rate", type number}, {"Roll7Rate", type number}, {"Roll7Volume", type number}, {"Roll30Rate", type number}, {"Roll30Volume", type number}}, "en-US")
+				in
+				    Typed
+

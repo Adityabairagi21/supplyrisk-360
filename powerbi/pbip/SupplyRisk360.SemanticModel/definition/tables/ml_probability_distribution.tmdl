@@ -1,0 +1,65 @@
+table ml_probability_distribution
+	lineageTag: c7e9b436-2548-58bc-87b1-c521a9daa4e8
+
+	column TaskKey
+		dataType: string
+		lineageTag: 55a497df-8fcc-5363-8d05-4c306e556676
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	column Model
+		dataType: string
+		lineageTag: 71ca8da2-a37c-5197-a5a6-63e0badd1376
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = User
+
+	column BinStart
+		dataType: double
+		formatString: 0.000
+		lineageTag: a9c47666-791a-57c8-9213-312bb49861a9
+		summarizeBy: none
+		sourceColumn: BinStart
+
+		annotation SummarizationSetBy = User
+
+	column BinEnd
+		dataType: double
+		formatString: 0.000
+		lineageTag: b41a4dfa-2534-5690-86a0-8c40e11394b6
+		summarizeBy: none
+		sourceColumn: BinEnd
+
+		annotation SummarizationSetBy = User
+
+	column ActualNegative
+		dataType: int64
+		formatString: 0
+		lineageTag: 1e760a90-fa2a-59dd-b418-986b2b8a932c
+		summarizeBy: none
+		sourceColumn: ActualNegative
+
+		annotation SummarizationSetBy = User
+
+	column ActualPositive
+		dataType: int64
+		formatString: 0
+		lineageTag: 04709a6d-be25-525b-97ab-e62eafcb1436
+		summarizeBy: none
+		sourceColumn: ActualPositive
+
+		annotation SummarizationSetBy = User
+
+	partition ml_probability_distribution = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "ml_probability_distribution.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TaskKey", type text}, {"Model", type text}, {"BinStart", type number}, {"BinEnd", type number}, {"ActualNegative", Int64.Type}, {"ActualPositive", Int64.Type}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,81 @@
+table casra_indicators
+	lineageTag: e0433d19-873c-5307-b75f-2fb8dcda5335
+
+	column Date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 51dc7b8c-6a6d-5228-89e6-d87c1266b29e
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+	column Supplier
+		dataType: string
+		lineageTag: 599ec869-ca19-5937-8112-47c5fddefca6
+		summarizeBy: none
+		sourceColumn: Supplier
+
+		annotation SummarizationSetBy = User
+
+	column RiskScore
+		dataType: double
+		formatString: 0.0%
+		lineageTag: b19b1ccd-7bef-5fa0-a742-a76561740b20
+		summarizeBy: none
+		sourceColumn: RiskScore
+
+		annotation SummarizationSetBy = User
+
+	column DowntimeHours
+		dataType: double
+		formatString: 0.000
+		lineageTag: f391f647-419d-5e2a-a1f4-96dd1b1f15cc
+		summarizeBy: none
+		sourceColumn: DowntimeHours
+
+		annotation SummarizationSetBy = User
+
+	column IndicatorCode
+		dataType: string
+		lineageTag: dc9045e7-edf7-51a5-8596-e032b0974b4b
+		summarizeBy: none
+		sourceColumn: IndicatorCode
+
+		annotation SummarizationSetBy = User
+
+	column Active
+		dataType: int64
+		formatString: 0
+		lineageTag: bcc546b5-c5d1-548a-86a1-16d04f6870ce
+		summarizeBy: none
+		sourceColumn: Active
+
+		annotation SummarizationSetBy = User
+
+	column Indicator
+		dataType: string
+		lineageTag: a625366b-85e0-503f-b37e-fdb519a0b67e
+		summarizeBy: none
+		sourceColumn: Indicator
+
+		annotation SummarizationSetBy = User
+
+	column IsSimulated
+		dataType: boolean
+		lineageTag: 897d6c9d-9713-5d04-aaf7-8eadbeb90ed9
+		summarizeBy: none
+		sourceColumn: IsSimulated
+
+		annotation SummarizationSetBy = User
+
+	partition casra_indicators = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "casra_indicators.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Date", type date}, {"Supplier", type text}, {"RiskScore", type number}, {"DowntimeHours", type number}, {"IndicatorCode", type text}, {"Active", Int64.Type}, {"Indicator", type text}, {"IsSimulated", type logical}}, "en-US")
+				in
+				    Typed
+

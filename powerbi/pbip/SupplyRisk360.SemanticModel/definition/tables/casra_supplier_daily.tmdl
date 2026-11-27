@@ -1,0 +1,145 @@
+table casra_supplier_daily
+	lineageTag: 069e7ccf-24e7-554d-907e-d3513685ab8e
+
+	column Date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: a8556e7a-1991-5afd-a7d6-e1b75eb7d134
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+	column Supplier
+		dataType: string
+		lineageTag: 301e5190-ccb6-5c44-b039-9479b12873ec
+		summarizeBy: none
+		sourceColumn: Supplier
+
+		annotation SummarizationSetBy = User
+
+	column KGScore
+		dataType: double
+		formatString: 0.000
+		lineageTag: 4333b478-ac42-568f-b86e-9ee34183b279
+		summarizeBy: none
+		sourceColumn: KGScore
+
+		annotation SummarizationSetBy = User
+
+	column EmbeddingScore
+		dataType: double
+		formatString: 0.000
+		lineageTag: ca1913df-f0dc-5ba7-a67a-136491386973
+		summarizeBy: none
+		sourceColumn: EmbeddingScore
+
+		annotation SummarizationSetBy = User
+
+	column twitter_alert
+		dataType: int64
+		formatString: 0
+		lineageTag: b437deb3-8852-5274-8949-50ce05005286
+		summarizeBy: none
+		sourceColumn: twitter_alert
+
+		annotation SummarizationSetBy = User
+
+	column weather_risk
+		dataType: int64
+		formatString: 0
+		lineageTag: 302bf3f4-7b2c-5b7f-b53f-8c4e55c6ff55
+		summarizeBy: none
+		sourceColumn: weather_risk
+
+		annotation SummarizationSetBy = User
+
+	column economic_risk
+		dataType: int64
+		formatString: 0
+		lineageTag: 6f9e42ae-6851-593b-9876-3628bd6a7351
+		summarizeBy: none
+		sourceColumn: economic_risk
+
+		annotation SummarizationSetBy = User
+
+	column geo_risk
+		dataType: int64
+		formatString: 0
+		lineageTag: 15d3e306-e516-573d-a920-d072d50e434b
+		summarizeBy: none
+		sourceColumn: geo_risk
+
+		annotation SummarizationSetBy = User
+
+	column tech_risk
+		dataType: int64
+		formatString: 0
+		lineageTag: 1a44e00d-aab0-5078-92bc-9fc63aa8ccd0
+		summarizeBy: none
+		sourceColumn: tech_risk
+
+		annotation SummarizationSetBy = User
+
+	column DowntimeHours
+		dataType: double
+		formatString: 0.000
+		lineageTag: dda3e734-cada-5596-9225-e3d90f990888
+		summarizeBy: none
+		sourceColumn: DowntimeHours
+
+		annotation SummarizationSetBy = User
+
+	column RiskScore
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 1e8d564c-73a6-556d-85c4-1a8929a94b29
+		summarizeBy: none
+		sourceColumn: RiskScore
+
+		annotation SummarizationSetBy = User
+
+	column RiskScore7d
+		dataType: double
+		formatString: 0.0%
+		lineageTag: c92c1858-3b66-54f8-b6a2-7648155ae016
+		summarizeBy: none
+		sourceColumn: RiskScore7d
+
+		annotation SummarizationSetBy = User
+
+	column AlertsActive
+		dataType: int64
+		formatString: 0
+		lineageTag: 40199c60-decc-5d6f-80a1-103ef1662f3e
+		summarizeBy: none
+		sourceColumn: AlertsActive
+
+		annotation SummarizationSetBy = User
+
+	column RiskTier
+		dataType: string
+		lineageTag: 67a32018-ce17-5179-9fe1-34b99faf391e
+		summarizeBy: none
+		sourceColumn: RiskTier
+
+		annotation SummarizationSetBy = User
+
+	column IsSimulated
+		dataType: boolean
+		lineageTag: 38dc2cab-6ca1-5f7c-9adb-f2b5938537ff
+		summarizeBy: none
+		sourceColumn: IsSimulated
+
+		annotation SummarizationSetBy = User
+
+	partition casra_supplier_daily = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "casra_supplier_daily.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Date", type date}, {"Supplier", type text}, {"KGScore", type number}, {"EmbeddingScore", type number}, {"twitter_alert", Int64.Type}, {"weather_risk", Int64.Type}, {"economic_risk", Int64.Type}, {"geo_risk", Int64.Type}, {"tech_risk", Int64.Type}, {"DowntimeHours", type number}, {"RiskScore", type number}, {"RiskScore7d", type number}, {"AlertsActive", Int64.Type}, {"RiskTier", type text}, {"IsSimulated", type logical}}, "en-US")
+				in
+				    Typed
+

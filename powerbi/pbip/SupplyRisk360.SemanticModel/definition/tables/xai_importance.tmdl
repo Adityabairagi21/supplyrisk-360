@@ -1,0 +1,81 @@
+table xai_importance
+	lineageTag: bd77d029-ff58-5d4c-8a71-cb441f6df900
+
+	column Feature
+		dataType: string
+		lineageTag: 90ce0e08-7bd3-5d62-8e69-3fae736a8cb1
+		summarizeBy: none
+		sourceColumn: Feature
+
+		annotation SummarizationSetBy = User
+
+	column MeanAbsShap
+		dataType: double
+		formatString: 0.000
+		lineageTag: df7b8ccf-42b1-5eb8-a41c-b3b355369260
+		summarizeBy: none
+		sourceColumn: MeanAbsShap
+
+		annotation SummarizationSetBy = User
+
+	column FeatureLabel
+		dataType: string
+		lineageTag: 3ace259d-0f4b-5db8-8420-442010adab05
+		summarizeBy: none
+		sourceColumn: FeatureLabel
+
+		annotation SummarizationSetBy = User
+
+	column FeatureType
+		dataType: string
+		lineageTag: 334fe5b9-a431-57dc-9207-64a93a89b0f5
+		summarizeBy: none
+		sourceColumn: FeatureType
+
+		annotation SummarizationSetBy = User
+
+	column Rank
+		dataType: int64
+		formatString: 0
+		lineageTag: ecdaf9d1-87fe-54e3-8855-e1caeef5ccbd
+		summarizeBy: none
+		sourceColumn: Rank
+
+		annotation SummarizationSetBy = User
+
+	column Share
+		dataType: double
+		formatString: 0.0%
+		lineageTag: c41f7de3-04de-59b6-bcd2-2c66c6ebc612
+		summarizeBy: none
+		sourceColumn: Share
+
+		annotation SummarizationSetBy = User
+
+	column TaskKey
+		dataType: string
+		lineageTag: 507be3d2-86be-508c-8ec8-17e6b6aa1ca1
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	column MeanAbsShapPts
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		lineageTag: dad27215-5f8e-5946-b517-0ec54caef015
+		summarizeBy: none
+		sourceColumn: MeanAbsShapPts
+
+		annotation SummarizationSetBy = User
+
+	partition xai_importance = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "xai_importance.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Feature", type text}, {"MeanAbsShap", type number}, {"FeatureLabel", type text}, {"FeatureType", type text}, {"Rank", Int64.Type}, {"Share", type number}, {"TaskKey", type text}, {"MeanAbsShapPts", type number}}, "en-US")
+				in
+				    Typed
+

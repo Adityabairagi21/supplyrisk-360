@@ -1,0 +1,105 @@
+table global_predictions
+	lineageTag: 0a8c2ac8-85f3-526a-8747-7f51c9a09805
+
+	column Shipment_ID
+		dataType: string
+		lineageTag: f48c82bf-b490-5807-8267-1b848f3d5ccf
+		summarizeBy: none
+		sourceColumn: Shipment_ID
+
+		annotation SummarizationSetBy = User
+
+	column Date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 6c5c71ee-fc6b-5259-bf6f-c4e61bbeeb64
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+	column Route
+		dataType: string
+		lineageTag: 9bf48c70-e16d-5caa-83cf-1f575d3b68c4
+		summarizeBy: none
+		sourceColumn: Route
+
+		annotation SummarizationSetBy = User
+
+	column Transport_Mode
+		dataType: string
+		lineageTag: dffca9cb-8777-5d7c-9c6a-094515d0da6a
+		summarizeBy: none
+		sourceColumn: Transport_Mode
+
+		annotation SummarizationSetBy = User
+
+	column Product_Category
+		dataType: string
+		lineageTag: af5f15ad-f618-59dc-991a-f0d94250834d
+		summarizeBy: none
+		sourceColumn: Product_Category
+
+		annotation SummarizationSetBy = User
+
+	column Weather_Condition
+		dataType: string
+		lineageTag: 18089041-4b85-52a3-bd12-0105866ce2a4
+		summarizeBy: none
+		sourceColumn: Weather_Condition
+
+		annotation SummarizationSetBy = User
+
+	column Probability
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 4a9754fe-b7d5-50a7-88dd-c9cc452a8ca3
+		summarizeBy: none
+		sourceColumn: Probability
+
+		annotation SummarizationSetBy = User
+
+	column RiskTier
+		dataType: string
+		lineageTag: 9010ffd1-f075-52c1-a757-aad08fc1cbb1
+		summarizeBy: none
+		sourceColumn: RiskTier
+
+		annotation SummarizationSetBy = User
+
+	column Predicted
+		dataType: int64
+		formatString: 0
+		lineageTag: 5ef5a383-a932-5ad3-bbf5-7e7e8fcf4369
+		summarizeBy: none
+		sourceColumn: Predicted
+
+		annotation SummarizationSetBy = User
+
+	column Actual
+		dataType: int64
+		formatString: 0
+		lineageTag: 9c2ff851-7269-5c5c-bf62-3240fc6c0818
+		summarizeBy: none
+		sourceColumn: Actual
+
+		annotation SummarizationSetBy = User
+
+	column Model
+		dataType: string
+		lineageTag: efa3db86-a027-5904-a142-0e049e841d01
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = User
+
+	partition global_predictions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "global_predictions.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Shipment_ID", type text}, {"Date", type date}, {"Route", type text}, {"Transport_Mode", type text}, {"Product_Category", type text}, {"Weather_Condition", type text}, {"Probability", type number}, {"RiskTier", type text}, {"Predicted", Int64.Type}, {"Actual", Int64.Type}, {"Model", type text}}, "en-US")
+				in
+				    Typed
+

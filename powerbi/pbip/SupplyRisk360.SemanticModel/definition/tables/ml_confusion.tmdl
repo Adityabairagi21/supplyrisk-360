@@ -1,0 +1,54 @@
+table ml_confusion
+	lineageTag: 03d4c0c4-dfd2-5669-8c00-bf58a3bfff7a
+
+	column Actual
+		dataType: string
+		lineageTag: 373d9200-6b51-526c-8bcc-038463952ec1
+		summarizeBy: none
+		sourceColumn: Actual
+
+		annotation SummarizationSetBy = User
+
+	column Predicted
+		dataType: string
+		lineageTag: 04ea4b25-09d4-57a5-b207-7b3d99ea2c0c
+		summarizeBy: none
+		sourceColumn: Predicted
+
+		annotation SummarizationSetBy = User
+
+	column Count
+		dataType: int64
+		formatString: 0
+		lineageTag: 6832f5aa-74dc-5cd9-a934-e22eb06380b4
+		summarizeBy: none
+		sourceColumn: Count
+
+		annotation SummarizationSetBy = User
+
+	column TaskKey
+		dataType: string
+		lineageTag: 0a6bd6a8-7b7b-58ac-9e46-7c87b728b892
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	column Model
+		dataType: string
+		lineageTag: ebadf267-c494-5abc-a88f-1c1de6e21120
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = User
+
+	partition ml_confusion = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "ml_confusion.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Actual", type text}, {"Predicted", type text}, {"Count", Int64.Type}, {"TaskKey", type text}, {"Model", type text}}, "en-US")
+				in
+				    Typed
+

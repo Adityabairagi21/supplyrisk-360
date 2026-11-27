@@ -1,0 +1,223 @@
+table ml_experiments
+	lineageTag: 1800f0e2-29c5-51c1-bf91-648249f6a418
+
+	column TaskKey
+		dataType: string
+		lineageTag: cf5c3c4e-f1d5-53c7-a290-acf4b9a11e49
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	column FeatureSet
+		dataType: string
+		lineageTag: c5d22c48-fb6b-5680-b8bb-b287f36eb3fc
+		summarizeBy: none
+		sourceColumn: FeatureSet
+
+		annotation SummarizationSetBy = User
+
+	column Model
+		dataType: string
+		lineageTag: 8bffdb09-83f7-574e-8189-74383aa5df75
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = User
+
+	column Strategy
+		dataType: string
+		lineageTag: e13f47d8-12b5-51f1-b238-5c231f60cf61
+		summarizeBy: none
+		sourceColumn: Strategy
+
+		annotation SummarizationSetBy = User
+
+	column Params
+		dataType: string
+		lineageTag: b9cff784-1c85-5cbb-8099-1500e5d78271
+		summarizeBy: none
+		sourceColumn: Params
+
+		annotation SummarizationSetBy = User
+
+	column Threshold
+		dataType: double
+		formatString: 0.000
+		lineageTag: b7abff9a-7877-55d0-956f-8a21d9cb902c
+		summarizeBy: none
+		sourceColumn: Threshold
+
+		annotation SummarizationSetBy = User
+
+	column ValROCAUC
+		dataType: double
+		formatString: 0.000
+		lineageTag: 8334c740-8d9b-5aeb-9884-afd80ac8e8af
+		summarizeBy: none
+		sourceColumn: ValROCAUC
+
+		annotation SummarizationSetBy = User
+
+	column ValPRAUC
+		dataType: double
+		formatString: 0.000
+		lineageTag: 05fd7ea5-5c6e-5440-ad3f-90a20b8b72a3
+		summarizeBy: none
+		sourceColumn: ValPRAUC
+
+		annotation SummarizationSetBy = User
+
+	column TestAccuracy
+		dataType: double
+		formatString: 0.000
+		lineageTag: ec767e1a-604d-5f72-ae0b-2f700f88d3d5
+		summarizeBy: none
+		sourceColumn: TestAccuracy
+
+		annotation SummarizationSetBy = User
+
+	column TestPrecision
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 78a1c03d-8816-5435-ad14-b1969aaf507f
+		summarizeBy: none
+		sourceColumn: TestPrecision
+
+		annotation SummarizationSetBy = User
+
+	column TestRecall
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 08dfb912-eef9-50c4-af30-85115fbe8f47
+		summarizeBy: none
+		sourceColumn: TestRecall
+
+		annotation SummarizationSetBy = User
+
+	column TestF1
+		dataType: double
+		formatString: 0.000
+		lineageTag: e83db35f-c0a2-5f2a-ac52-6f7f95da0f92
+		summarizeBy: none
+		sourceColumn: TestF1
+
+		annotation SummarizationSetBy = User
+
+	column TestROCAUC
+		dataType: double
+		formatString: 0.000
+		lineageTag: 8061cf3e-b946-5712-97c7-0ec6a27f4b9b
+		summarizeBy: none
+		sourceColumn: TestROCAUC
+
+		annotation SummarizationSetBy = User
+
+	column TestPRAUC
+		dataType: double
+		formatString: 0.000
+		lineageTag: 496bad5a-a60b-5e98-983c-235f4355192c
+		summarizeBy: none
+		sourceColumn: TestPRAUC
+
+		annotation SummarizationSetBy = User
+
+	column TestBrier
+		dataType: double
+		formatString: 0.000
+		lineageTag: 93376ae2-2f03-50e1-86f2-9bb68ec51518
+		summarizeBy: none
+		sourceColumn: TestBrier
+
+		annotation SummarizationSetBy = User
+
+	column TestROCAUC_CI_Low
+		dataType: double
+		formatString: 0.000
+		lineageTag: b3b3d015-dd39-58ca-a3ab-ddaf0cc83a1b
+		summarizeBy: none
+		sourceColumn: TestROCAUC_CI_Low
+
+		annotation SummarizationSetBy = User
+
+	column TestROCAUC_CI_High
+		dataType: double
+		formatString: 0.000
+		lineageTag: 20289204-e9f1-5362-8cef-89eb942cdde4
+		summarizeBy: none
+		sourceColumn: TestROCAUC_CI_High
+
+		annotation SummarizationSetBy = User
+
+	column TestPRAUC_CI_Low
+		dataType: double
+		formatString: 0.000
+		lineageTag: d922bdb8-b8b8-5593-8c2e-b5788c25fabf
+		summarizeBy: none
+		sourceColumn: TestPRAUC_CI_Low
+
+		annotation SummarizationSetBy = User
+
+	column TestPRAUC_CI_High
+		dataType: double
+		formatString: 0.000
+		lineageTag: bbabf1db-7543-58df-ab60-9e0ede4e1f8e
+		summarizeBy: none
+		sourceColumn: TestPRAUC_CI_High
+
+		annotation SummarizationSetBy = User
+
+	column n_train
+		dataType: int64
+		formatString: 0
+		lineageTag: 1e15aa61-3f68-55f5-8ab2-da060c90761f
+		summarizeBy: none
+		sourceColumn: n_train
+
+		annotation SummarizationSetBy = User
+
+	column n_val
+		dataType: int64
+		formatString: 0
+		lineageTag: 2cf4e04e-c8c0-5cbe-bed1-17774088f3c6
+		summarizeBy: none
+		sourceColumn: n_val
+
+		annotation SummarizationSetBy = User
+
+	column n_test
+		dataType: int64
+		formatString: 0
+		lineageTag: e52300c9-4b88-5cf3-b15a-0d92215722db
+		summarizeBy: none
+		sourceColumn: n_test
+
+		annotation SummarizationSetBy = User
+
+	column test_positive_rate
+		dataType: double
+		formatString: 0.000
+		lineageTag: a8d7983d-51d5-5313-ad11-4d50b74a44b2
+		summarizeBy: none
+		sourceColumn: test_positive_rate
+
+		annotation SummarizationSetBy = User
+
+	column Selected
+		dataType: boolean
+		lineageTag: 068d2e84-dde9-50cb-87b7-2bf9ccbcdb20
+		summarizeBy: none
+		sourceColumn: Selected
+
+		annotation SummarizationSetBy = User
+
+	partition ml_experiments = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "ml_experiments.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"TaskKey", type text}, {"FeatureSet", type text}, {"Model", type text}, {"Strategy", type text}, {"Params", type text}, {"Threshold", type number}, {"ValROCAUC", type number}, {"ValPRAUC", type number}, {"TestAccuracy", type number}, {"TestPrecision", type number}, {"TestRecall", type number}, {"TestF1", type number}, {"TestROCAUC", type number}, {"TestPRAUC", type number}, {"TestBrier", type number}, {"TestROCAUC_CI_Low", type number}, {"TestROCAUC_CI_High", type number}, {"TestPRAUC_CI_Low", type number}, {"TestPRAUC_CI_High", type number}, {"n_train", Int64.Type}, {"n_val", Int64.Type}, {"n_test", Int64.Type}, {"test_positive_rate", type number}, {"Selected", type logical}}, "en-US")
+				in
+				    Typed
+

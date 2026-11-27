@@ -1,0 +1,75 @@
+table dataco_daily_by_mode
+	lineageTag: 93a7fd6d-f14e-5667-af21-968763d86ce7
+
+	column Date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 7cbc018a-d8b8-5ecb-8e55-707e882def28
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+	column ShippingMode
+		dataType: string
+		lineageTag: 0ff01f60-bb54-5c2c-923f-7a0fede5c923
+		summarizeBy: none
+		sourceColumn: ShippingMode
+
+		annotation SummarizationSetBy = User
+
+	column Events
+		dataType: double
+		formatString: 0.000
+		lineageTag: aa2c106a-e3fb-5e9f-8e1c-1ef08c68897a
+		summarizeBy: none
+		sourceColumn: Events
+
+		annotation SummarizationSetBy = User
+
+	column Volume
+		dataType: double
+		formatString: 0.000
+		lineageTag: 059bd5ea-ff32-5f88-8297-7df60a33594d
+		summarizeBy: none
+		sourceColumn: Volume
+
+		annotation SummarizationSetBy = User
+
+	column Rate
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 82f43b01-324a-5c5d-b088-11f5fddc208f
+		summarizeBy: none
+		sourceColumn: Rate
+
+		annotation SummarizationSetBy = User
+
+	column Roll30Rate
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 72063c48-b77d-5466-81a4-5df108088067
+		summarizeBy: none
+		sourceColumn: Roll30Rate
+
+		annotation SummarizationSetBy = User
+
+	column Roll30Volume
+		dataType: double
+		formatString: 0.000
+		lineageTag: 0d713368-59fd-5de9-b704-ed01ffb3cf8c
+		summarizeBy: none
+		sourceColumn: Roll30Volume
+
+		annotation SummarizationSetBy = User
+
+	partition dataco_daily_by_mode = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "dataco_daily_by_mode.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Date", type date}, {"ShippingMode", type text}, {"Events", type number}, {"Volume", type number}, {"Rate", type number}, {"Roll30Rate", type number}, {"Roll30Volume", type number}}, "en-US")
+				in
+				    Typed
+

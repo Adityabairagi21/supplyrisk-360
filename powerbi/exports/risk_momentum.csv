@@ -1,0 +1,37 @@
+Segment,RecentRate,RecentN,PriorRate,PriorN,ChangePts,ZScore,Signal,SegmentType,AsOf,TaskKey
+Air,0.578125,64.0,0.597633,169,-1.950814,-0.269655,No significant change,Transport_Mode,2025-12-31,global
+Rail,0.592593,54.0,0.635802,162,-4.320988,-0.562534,No significant change,Transport_Mode,2025-12-31,global
+Road,0.603175,63.0,0.611511,139,-0.833619,-0.11232,No significant change,Transport_Mode,2025-12-31,global
+Sea,0.709091,55.0,0.560811,148,14.82801,2.015083,Increasing,Transport_Mode,2025-12-31,global
+Antwerp,0.548387,31.0,0.59,100,-4.16129,-0.407891,No significant change,Origin_Port,2025-12-31,global
+Busan,0.605263,38.0,0.64557,79,-4.030646,-0.420597,No significant change,Origin_Port,2025-12-31,global
+Dubai,0.5625,32.0,0.585714,70,-2.321429,-0.219778,No significant change,Origin_Port,2025-12-31,global
+Hamburg,0.72,25.0,0.64,75,8.0,0.758098,No significant change,Origin_Port,2025-12-31,global
+Los Angeles,0.5,26.0,0.629032,62,-12.903226,-1.115539,No significant change,Origin_Port,2025-12-31,global
+Rotterdam,0.777778,27.0,0.506494,77,27.128427,2.761935,Increasing,Origin_Port,2025-12-31,global
+Shanghai,0.75,32.0,0.643678,87,10.632184,1.153517,No significant change,Origin_Port,2025-12-31,global
+Singapore,0.48,25.0,0.573529,68,-9.352941,-0.80257,No significant change,Origin_Port,2025-12-31,global
+Automotive,0.693878,49.0,0.60396,101,8.991715,1.098253,No significant change,Product_Category,2025-12-31,global
+Electronics,0.603774,53.0,0.581967,122,2.180637,0.27031,No significant change,Product_Category,2025-12-31,global
+Perishables,0.660714,56.0,0.604317,139,5.639774,0.745483,No significant change,Product_Category,2025-12-31,global
+Pharmaceuticals,0.527778,36.0,0.548872,133,-2.10944,-0.225062,No significant change,Product_Category,2025-12-31,global
+Textiles,0.571429,42.0,0.674797,123,-10.336818,-1.184544,No significant change,Product_Category,2025-12-31,global
+First Class,1.0,310.0,1.0,909,0.0,,No significant change,Shipping Mode,2018-01-31,dataco
+Same Day,0.446429,112.0,0.545732,328,-9.930314,-1.824508,No significant change,Shipping Mode,2018-01-31,dataco
+Second Class,0.811414,403.0,0.806959,1207,0.445499,0.197509,No significant change,Shipping Mode,2018-01-31,dataco
+Standard Class,0.404679,1154.0,0.402455,3747,0.222408,0.134621,No significant change,Shipping Mode,2018-01-31,dataco
+Eastern Asia,0.607798,436.0,0.55817,765,4.962823,1.68341,No significant change,Order Region,2018-01-31,dataco
+Oceania,0.595331,514.0,0.567602,784,2.77287,0.991735,No significant change,Order Region,2018-01-31,dataco
+South Asia,0.556561,442.0,0.583624,574,-2.706261,-0.863721,No significant change,Order Region,2018-01-31,dataco
+Southeast Asia,0.574106,587.0,0.57622,984,-0.211389,-0.081992,No significant change,Order Region,2018-01-31,dataco
+Pacific Asia,0.583123,1979.0,0.570969,3107,1.215401,0.855837,No significant change,Market,2018-01-31,dataco
+Crafts,0.706349,126.0,0.548193,332,15.815644,3.233609,Increasing,Category Name,2018-01-31,dataco
+DVDs,0.554545,110.0,0.567335,349,-1.278979,-0.235518,No significant change,Category Name,2018-01-31,dataco
+Garden,0.630435,92.0,0.566845,374,6.358986,1.126064,No significant change,Category Name,2018-01-31,dataco
+Health and Beauty,0.584746,118.0,0.583333,228,0.141243,0.025271,No significant change,Category Name,2018-01-31,dataco
+Music,0.577778,135.0,0.602837,282,-2.50591,-0.486235,No significant change,Category Name,2018-01-31,dataco
+Pet Supplies,0.59751,241.0,0.632035,231,-3.452426,-0.771085,No significant change,Category Name,2018-01-31,dataco
+Sporting Goods,0.631313,198.0,0.532847,137,9.846642,1.799999,No significant change,Category Name,2018-01-31,dataco
+Toys,0.541667,264.0,0.61157,242,-6.990358,-1.594488,No significant change,Category Name,2018-01-31,dataco
+Video Games,0.565141,568.0,0.53211,218,3.303075,0.832368,No significant change,Category Name,2018-01-31,dataco
+Women's Clothing,0.422222,90.0,0.58427,267,-16.204744,-2.69321,Decreasing,Category Name,2018-01-31,dataco

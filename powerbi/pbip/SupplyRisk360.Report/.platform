@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "SupplyRisk360"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d9be0dbc-de72-57f0-86b4-c79992c7c7b9"
+  }
+}

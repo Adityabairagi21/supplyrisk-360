@@ -1,0 +1,37 @@
+Actual,Predicted,Count,TaskKey,Model
+No disruption,No disruption,210,global,Logistic Regression
+No disruption,Disruption,87,global,Logistic Regression
+Disruption,No disruption,130,global,Logistic Regression
+Disruption,Disruption,323,global,Logistic Regression
+No disruption,No disruption,215,global,Random Forest
+No disruption,Disruption,82,global,Random Forest
+Disruption,No disruption,138,global,Random Forest
+Disruption,Disruption,315,global,Random Forest
+No disruption,No disruption,217,global,XGBoost
+No disruption,Disruption,80,global,XGBoost
+Disruption,No disruption,147,global,XGBoost
+Disruption,Disruption,306,global,XGBoost
+No disruption,No disruption,9840,dataco,Logistic Regression
+No disruption,Disruption,1202,dataco,Logistic Regression
+Disruption,No disruption,6340,dataco,Logistic Regression
+Disruption,Disruption,8710,dataco,Logistic Regression
+No disruption,No disruption,10020,dataco,Random Forest
+No disruption,Disruption,1022,dataco,Random Forest
+Disruption,No disruption,6122,dataco,Random Forest
+Disruption,Disruption,8928,dataco,Random Forest
+No disruption,No disruption,9998,dataco,XGBoost
+No disruption,Disruption,1044,dataco,XGBoost
+Disruption,No disruption,6098,dataco,XGBoost
+Disruption,Disruption,8952,dataco,XGBoost
+No disruption,No disruption,40,casra,Logistic Regression
+No disruption,Disruption,17,casra,Logistic Regression
+Disruption,No disruption,9,casra,Logistic Regression
+Disruption,Disruption,24,casra,Logistic Regression
+No disruption,No disruption,46,casra,Random Forest
+No disruption,Disruption,11,casra,Random Forest
+Disruption,No disruption,16,casra,Random Forest
+Disruption,Disruption,17,casra,Random Forest
+No disruption,No disruption,46,casra,XGBoost
+No disruption,Disruption,11,casra,XGBoost
+Disruption,No disruption,20,casra,XGBoost
+Disruption,Disruption,13,casra,XGBoost

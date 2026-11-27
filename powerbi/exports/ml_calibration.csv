@@ -1,0 +1,91 @@
+MeanPredicted,ObservedRate,Model,TaskKey
+0.152269,0.173333,Logistic Regression,global
+0.247011,0.36,Logistic Regression,global
+0.318734,0.44,Logistic Regression,global
+0.398498,0.44,Logistic Regression,global
+0.483748,0.6,Logistic Regression,global
+0.571215,0.573333,Logistic Regression,global
+0.6769,0.626667,Logistic Regression,global
+0.834449,0.826667,Logistic Regression,global
+0.932271,1.0,Logistic Regression,global
+0.976716,1.0,Logistic Regression,global
+0.252094,0.173333,Random Forest,global
+0.328806,0.373333,Random Forest,global
+0.377679,0.373333,Random Forest,global
+0.417023,0.466667,Random Forest,global
+0.455507,0.56,Random Forest,global
+0.508359,0.6,Random Forest,global
+0.613849,0.693333,Random Forest,global
+0.770309,0.813333,Random Forest,global
+0.904052,0.986667,Random Forest,global
+0.933655,1.0,Random Forest,global
+0.179261,0.2,XGBoost,global
+0.326157,0.24,XGBoost,global
+0.414901,0.48,XGBoost,global
+0.483006,0.573333,XGBoost,global
+0.569021,0.573333,XGBoost,global
+0.653104,0.613333,XGBoost,global
+0.770267,0.506667,XGBoost,global
+0.921351,0.853333,XGBoost,global
+0.987915,1.0,XGBoost,global
+0.993659,1.0,XGBoost,global
+0.311507,0.382375,Logistic Regression,dataco
+0.357847,0.392488,Logistic Regression,dataco
+0.377123,0.386355,Logistic Regression,dataco
+0.39509,0.379839,Logistic Regression,dataco
+0.415693,0.387505,Logistic Regression,dataco
+0.439629,0.409352,Logistic Regression,dataco
+0.614361,0.727865,Logistic Regression,dataco
+0.793855,0.790341,Logistic Regression,dataco
+0.915036,0.911844,Logistic Regression,dataco
+0.999671,1.0,Logistic Regression,dataco
+0.285653,0.298467,Random Forest,dataco
+0.333728,0.384822,Random Forest,dataco
+0.344827,0.380606,Random Forest,dataco
+0.355156,0.406669,Random Forest,dataco
+0.367046,0.385205,Random Forest,dataco
+0.386937,0.410119,Random Forest,dataco
+0.656378,0.736681,Random Forest,dataco
+0.752112,0.814872,Random Forest,dataco
+0.892393,0.950932,Random Forest,dataco
+0.999464,1.0,Random Forest,dataco
+0.26993,0.287739,XGBoost,dataco
+0.350776,0.385205,XGBoost,dataco
+0.363172,0.386738,XGBoost,dataco
+0.374588,0.395554,XGBoost,dataco
+0.387758,0.413185,XGBoost,dataco
+0.410301,0.402836,XGBoost,dataco
+0.697692,0.735914,XGBoost,dataco
+0.789501,0.790724,XGBoost,dataco
+0.94272,0.970103,XGBoost,dataco
+0.999694,1.0,XGBoost,dataco
+0.045011,0.0,Logistic Regression,casra
+0.085116,0.111111,Logistic Regression,casra
+0.163775,0.333333,Logistic Regression,casra
+0.232172,0.111111,Logistic Regression,casra
+0.33442,0.222222,Logistic Regression,casra
+0.424511,0.444444,Logistic Regression,casra
+0.489793,0.444444,Logistic Regression,casra
+0.550696,0.666667,Logistic Regression,casra
+0.612998,0.777778,Logistic Regression,casra
+0.745763,0.555556,Logistic Regression,casra
+0.016519,0.111111,Random Forest,casra
+0.045183,0.222222,Random Forest,casra
+0.077831,0.111111,Random Forest,casra
+0.162088,0.222222,Random Forest,casra
+0.216575,0.444444,Random Forest,casra
+0.260061,0.444444,Random Forest,casra
+0.302972,0.333333,Random Forest,casra
+0.388461,0.666667,Random Forest,casra
+0.469706,0.444444,Random Forest,casra
+0.513615,0.666667,Random Forest,casra
+0.003061,0.0,XGBoost,casra
+0.008815,0.222222,XGBoost,casra
+0.025085,0.111111,XGBoost,casra
+0.065351,0.444444,XGBoost,casra
+0.108648,0.666667,XGBoost,casra
+0.219147,0.111111,XGBoost,casra
+0.391104,0.444444,XGBoost,casra
+0.649584,0.333333,XGBoost,casra
+0.81071,0.777778,XGBoost,casra
+0.93723,0.555556,XGBoost,casra

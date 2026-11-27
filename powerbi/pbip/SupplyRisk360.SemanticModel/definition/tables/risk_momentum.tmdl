@@ -1,0 +1,107 @@
+table risk_momentum
+	lineageTag: c4e1957a-901b-53ab-92b8-e13c084a1fab
+
+	column Segment
+		dataType: string
+		lineageTag: ba6bdfb7-726e-57a0-9026-53ae15590a6e
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = User
+
+	column RecentRate
+		dataType: double
+		formatString: 0.0%
+		lineageTag: cb0a8792-2b55-5c9b-a221-97e950e652db
+		summarizeBy: none
+		sourceColumn: RecentRate
+
+		annotation SummarizationSetBy = User
+
+	column RecentN
+		dataType: double
+		formatString: 0.000
+		lineageTag: 330c21a4-eb3d-549d-9c46-f93f49dc1d52
+		summarizeBy: none
+		sourceColumn: RecentN
+
+		annotation SummarizationSetBy = User
+
+	column PriorRate
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 1496445d-de94-5595-ae95-4f70c0b4c310
+		summarizeBy: none
+		sourceColumn: PriorRate
+
+		annotation SummarizationSetBy = User
+
+	column PriorN
+		dataType: int64
+		formatString: 0
+		lineageTag: 6448cf17-b644-55e2-ad3c-5e4ab7b1ed7b
+		summarizeBy: none
+		sourceColumn: PriorN
+
+		annotation SummarizationSetBy = User
+
+	column ChangePts
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		lineageTag: f8a53087-4ef9-5372-ba2d-fe8ad6802e62
+		summarizeBy: none
+		sourceColumn: ChangePts
+
+		annotation SummarizationSetBy = User
+
+	column ZScore
+		dataType: double
+		formatString: 0.000
+		lineageTag: 4faecaed-30eb-59bb-bd75-2a609e49eac6
+		summarizeBy: none
+		sourceColumn: ZScore
+
+		annotation SummarizationSetBy = User
+
+	column Signal
+		dataType: string
+		lineageTag: 056f0b64-fbcc-5ce8-b5fe-ffae55ea834c
+		summarizeBy: none
+		sourceColumn: Signal
+
+		annotation SummarizationSetBy = User
+
+	column SegmentType
+		dataType: string
+		lineageTag: 138cbb94-72b4-5411-bff9-90bd02d05733
+		summarizeBy: none
+		sourceColumn: SegmentType
+
+		annotation SummarizationSetBy = User
+
+	column AsOf
+		dataType: string
+		lineageTag: 6d3057a0-c413-5408-aada-06fa0e0f20f5
+		summarizeBy: none
+		sourceColumn: AsOf
+
+		annotation SummarizationSetBy = User
+
+	column TaskKey
+		dataType: string
+		lineageTag: c18765af-cbde-59d9-8a26-7960b5a784f7
+		summarizeBy: none
+		sourceColumn: TaskKey
+
+		annotation SummarizationSetBy = User
+
+	partition risk_momentum = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportsPath & "risk_momentum.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Segment", type text}, {"RecentRate", type number}, {"RecentN", type number}, {"PriorRate", type number}, {"PriorN", Int64.Type}, {"ChangePts", type number}, {"ZScore", type number}, {"Signal", type text}, {"SegmentType", type text}, {"AsOf", type text}, {"TaskKey", type text}}, "en-US")
+				in
+				    Typed
+

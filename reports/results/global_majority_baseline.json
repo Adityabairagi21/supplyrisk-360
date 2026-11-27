@@ -1,0 +1,12 @@
+{
+  "accuracy": 0.604,
+  "precision": 0.604,
+  "recall": 1.0,
+  "f1": 0.7531172069825436,
+  "roc_auc": 0.5,
+  "pr_auc": 0.604,
+  "brier": 0.23922249814122074,
+  "threshold": 0.5,
+  "n": 750,
+  "positive_rate": 0.604
+}

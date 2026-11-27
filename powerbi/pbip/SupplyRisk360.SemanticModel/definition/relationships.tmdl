@@ -1,0 +1,68 @@
+relationship 979097aa-5c9c-5f7b-bfc9-2b189e4d894a
+	fromColumn: global_predictions.Shipment_ID
+	toColumn: global_shipments.Shipment_ID
+
+relationship 3197d30b-0b93-5ec5-a391-aaeba6b48226
+	fromColumn: casra_supplier_daily.Supplier
+	toColumn: casra_supplier_summary.Supplier
+
+relationship c425c909-8edd-5599-9359-e56e84ba66b3
+	fromColumn: casra_indicators.Supplier
+	toColumn: casra_supplier_summary.Supplier
+
+relationship 1ef594c4-e3c8-5340-89eb-5f8a3b93e704
+	fromColumn: casra_forecasts.Supplier
+	toColumn: casra_supplier_summary.Supplier
+
+relationship 0320405c-012a-5926-9f97-d711d37196e9
+	fromColumn: ml_experiments.TaskKey
+	toColumn: dim_task.TaskKey
+
+relationship 24667e3b-249e-56ca-a156-e10159361f0b
+	fromColumn: ml_metrics.TaskKey
+	toColumn: dim_task.TaskKey
+
+relationship 0d73901b-860e-5b45-a3eb-623857c86401
+	fromColumn: ml_roc.TaskKey
+	toColumn: dim_task.TaskKey
+
+relationship a3f7f9ad-765a-5d88-a462-1bbacaa14432
+	fromColumn: ml_pr.TaskKey
+	toColumn: dim_task.TaskKey
+
+relationship be6be838-e839-5630-9d04-e084176c7416
+	fromColumn: ml_calibration.TaskKey
+	toColumn: dim_task.TaskKey
+
+relationship ce49f44f-408f-5ecf-bc86-26c1d91b0d2f
+	fromColumn: ml_confusion.TaskKey
+	toColumn: dim_task.TaskKey
+
+relationship 17bf0e45-f6dc-572e-94fb-3849b024765b
+	fromColumn: ml_probability_distribution.TaskKey
+	toColumn: dim_task.TaskKey
+
+relationship 828c776a-3c89-528c-a3f7-b6fce638547a
+	fromColumn: ml_imbalance.TaskKey
+	toColumn: dim_task.TaskKey
+
+relationship 748789bb-8217-507c-b421-de83e8a5d570
+	fromColumn: ml_feature_sets.TaskKey
+	toColumn: dim_task.TaskKey
+
+relationship 0321f843-8fc9-5e65-8713-b4df092208ff
+	fromColumn: xai_importance.TaskKey
+	toColumn: dim_task.TaskKey
+
+relationship 80756c11-2076-53a5-93f4-3966f5f2e7e1
+	fromColumn: xai_high_risk.TaskKey
+	toColumn: dim_task.TaskKey
+
+relationship 9426e8cb-b4a7-5ced-a6b4-b134ffc7674c
+	fromColumn: xai_contributions.TaskKey
+	toColumn: dim_task.TaskKey
+
+relationship aaaad951-c41c-5669-85a3-8a4cdd1093bc
+	fromColumn: risk_momentum.TaskKey
+	toColumn: dim_task.TaskKey
+

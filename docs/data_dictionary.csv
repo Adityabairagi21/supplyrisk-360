@@ -1,0 +1,80 @@
+column,role,reason,dataset
+Shipment_ID,dropped,"Row identifier, no predictive meaning.",Global
+Date,timestamp,Event time used for chronological split and history,Global
+Origin_Port,feature (categorical),Known at prediction time,Global
+Destination_Port,feature (categorical),Known at prediction time,Global
+Transport_Mode,feature (categorical),Known at prediction time,Global
+Product_Category,feature (categorical),Known at prediction time,Global
+Distance_km,feature (numeric),Known at prediction time,Global
+Weight_MT,feature (numeric),Known at prediction time,Global
+Fuel_Price_Index,feature (numeric),Known at prediction time,Global
+Geopolitical_Risk_Score,feature (numeric),Known at prediction time,Global
+Weather_Condition,feature (categorical),Known at prediction time,Global
+Carrier_Reliability_Score,feature (numeric),Known at prediction time,Global
+Lead_Time_Days,EXCLUDED: leakage,"Realised lead time: per-km lead time is ~2.4x higher for disrupted shipments in every mode, i.e. it is measured after the outcome. Used only to date when each shipment's outcome became known (Date + Lead_Time_Days).",Global
+Disruption_Occurred,target,Prediction label,Global
+Type,feature (categorical),Known at prediction time,DataCo
+Days for shipping (real),EXCLUDED: leakage,Actual shipping days; label is defined as real > scheduled.,DataCo
+Days for shipment (scheduled),feature (numeric),Known at prediction time,DataCo
+Benefit per order,EXCLUDED: leakage,"Realised profit, booked after fulfilment.",DataCo
+Sales per customer,EXCLUDED: leakage,Customer-level aggregate over the whole period (includes future orders).,DataCo
+Delivery Status,EXCLUDED: leakage,Encodes the label exactly (Late delivery <=> label 1).,DataCo
+Late_delivery_risk,target,Prediction label,DataCo
+Category Id,dropped,Duplicate of Category Name.,DataCo
+Category Name,feature (categorical),Known at prediction time,DataCo
+Customer City,dropped,High cardinality; region/market kept.,DataCo
+Customer Country,dropped,Store country (2 values).,DataCo
+Customer Email,dropped,PII (masked).,DataCo
+Customer Fname,dropped,PII.,DataCo
+Customer Id,dropped,Identifier.,DataCo
+Customer Lname,dropped,PII.,DataCo
+Customer Password,dropped,PII (masked).,DataCo
+Customer Segment,feature (categorical),Known at prediction time,DataCo
+Customer State,dropped,High cardinality.,DataCo
+Customer Street,dropped,PII.,DataCo
+Customer Zipcode,dropped,Quasi-identifier.,DataCo
+Department Id,dropped,Duplicate of Department Name.,DataCo
+Department Name,feature (categorical),Known at prediction time,DataCo
+Latitude,dropped,"Store location, not destination; not used as a feature.",DataCo
+Longitude,dropped,"Store location, not destination; not used as a feature.",DataCo
+Market,feature (categorical),Known at prediction time,DataCo
+Order City,dropped,High cardinality.,DataCo
+Order Country,dropped,164 values; Order Region kept instead.,DataCo
+Order Customer Id,dropped,Identifier.,DataCo
+order date (DateOrders),timestamp,Event time used for chronological split and history,DataCo
+Order Id,dropped,Identifier.,DataCo
+Order Item Cardprod Id,dropped,Identifier.,DataCo
+Order Item Discount,dropped,Collinear with discount rate x price.,DataCo
+Order Item Discount Rate,feature (numeric),Known at prediction time,DataCo
+Order Item Id,dropped,Identifier.,DataCo
+Order Item Product Price,feature (numeric),Known at prediction time,DataCo
+Order Item Profit Ratio,EXCLUDED: leakage,"Realised profit ratio, booked after fulfilment.",DataCo
+Order Item Quantity,feature (numeric),Known at prediction time,DataCo
+Sales,feature (numeric),Known at prediction time,DataCo
+Order Item Total,dropped,Collinear with Sales.,DataCo
+Order Profit Per Order,EXCLUDED: leakage,"Realised profit, booked after fulfilment.",DataCo
+Order Region,feature (categorical),Known at prediction time,DataCo
+Order State,dropped,High cardinality.,DataCo
+Order Status,EXCLUDED: leakage,Current order state (CANCELED / SUSPECTED_FRAUD are always label 0); not known at order time.,DataCo
+Order Zipcode,dropped,86% missing.,DataCo
+Product Card Id,dropped,Identifier (Product Name kept for analytics only).,DataCo
+Product Category Id,dropped,Duplicate of Category Name.,DataCo
+Product Description,dropped,100% missing.,DataCo
+Product Image,dropped,"URL, no signal.",DataCo
+Product Name,dropped,"Kept for analytics, not a feature (catalogue changes in 2017).",DataCo
+Product Price,dropped,Duplicate of item price.,DataCo
+Product Status,EXCLUDED: leakage,"Stock status snapshot at extraction time, not at order time.",DataCo
+shipping date (DateOrders),EXCLUDED: leakage,Equals order date + real shipping days; known only after the outcome. Used only as the outcome-known timestamp.,DataCo
+Shipping Mode,feature (categorical),Known at prediction time,DataCo
+date,timestamp,Event time used for chronological split and history,CaSRA (simulated)
+supplier,feature (categorical),Known at prediction time,CaSRA (simulated)
+kg_score,feature (numeric),Known at prediction time,CaSRA (simulated)
+Em_Score,feature (numeric),Known at prediction time,CaSRA (simulated)
+twitter_alert,feature (numeric),Known at prediction time,CaSRA (simulated)
+weather_risk,feature (numeric),Known at prediction time,CaSRA (simulated)
+economic_risk,feature (numeric),Known at prediction time,CaSRA (simulated)
+geo_risk,feature (numeric),Known at prediction time,CaSRA (simulated)
+tech_risk,feature (numeric),Known at prediction time,CaSRA (simulated)
+downtime_hours,feature (numeric),Known at prediction time,CaSRA (simulated)
+high_disruption_p,analytics only,"Kept for dashboards, not a model input",CaSRA (simulated)
+is_simulated,analytics only,"Kept for dashboards, not a model input",CaSRA (simulated)
